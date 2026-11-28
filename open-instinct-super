@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+// Copyright (c) the project owner
+try {
+  const { runCli } = await import("./packages/super-cli/dist/index.js");
+  await runCli(process.argv.slice(2));
+} catch (error) {
+  console.error(error?.code === "ERR_MODULE_NOT_FOUND" ? "Build the workspace packages first; see docs/QUICKSTART.md." : error instanceof Error ? error.message : "Command failed");
+  process.exitCode = 1;
+}

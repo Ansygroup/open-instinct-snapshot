@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ADR 0001: Append-Only Event Stream as the Single Source of Truth for Multi-Agent Orchestration</title><style>:root{color-scheme:light;font:16px/1.66 system-ui;color:#13223b;background:#f3f5fa}body{margin:0}.bar{background:#142b49;color:white}.bar>div{max-width:76rem;margin:auto;padding:1.15rem 1.5rem}.bar strong{letter-spacing:.02em;font-size:1.3rem}.bar p{margin:.35rem 0}.bar select{font:inherit;margin-inline-start:.5rem}.bar nav{display:flex;gap:.7rem 1.3rem;flex-wrap:wrap;margin-top:.7rem}.bar a{color:#e1f2ff}.bar a[aria-current]{font-weight:bold;text-decoration-thickness:3px}article{max-width:74rem;margin:1.5rem auto;padding:1.4rem 1.6rem;background:white;border:1px solid #e0e6ef;border-radius:.65rem}h1,h2,h3{line-height:1.2}pre,.table{overflow:auto}pre{padding:1rem;background:#eef3fb;border-radius:.4rem}code{color:#284568;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{text-align:start;padding:.4rem .55rem;border-bottom:1px solid #dce5f1;vertical-align:top}th{background:#edf2fb}a{color:#194f9a}blockquote{border-inline-start:.25rem solid #6991c4;margin-inline:0;padding-inline:1rem}footer{max-width:74rem;margin:1rem auto;padding:0 1.5rem;color:#54637a}</style></head><body><header class="bar"><div><strong>Open Instinct Super</strong><p><label><span id="language-label">Language</span><select aria-labelledby="language-label"><option value="en">en</option><option value="ar">ar</option><option value="es">es</option><option value="fr">fr</option><option value="hi">hi</option><option value="pt">pt</option><option value="de">de</option></select></label></p><nav aria-label="Navigation"><a data-nav="0" href="../../../index.html">Quickstart</a><a data-nav="1" href="../OWNER-POLICY.html">Owner policy</a><a data-nav="2" href="../ROUND-6-LOCAL-CHECKS.html">Local checks</a><a data-nav="3" href="../SUPER-ROADMAP.html">Roadmap</a><a data-nav="4" href="../LIVE-EVAL-PLAN.html">Live eval plan</a></nav></div></header><article lang="en" dir="ltr">
+<h1 id="adr-0001-append-only-event-stream-as-the-single-source-of-truth-for-multi-agent-orchestration">ADR 0001: Append-Only Event Stream as the Single Source of Truth for Multi-Agent Orchestration</h1>
+<ul>
+<li><strong>Status:</strong> Accepted (Round 3)</li>
+<li><strong>Date:</strong> 2026-11-27</li>
+<li><strong>Package:</strong> <code>@open-instinct/agent-orchestra</code></li>
+</ul>
+<h2 id="context">Context</h2>
+<p>Single-loop personal agents stall when a turn requires parallel research, multi-role delegation (<code>planner</code>, <code>researcher</code>, <code>executor</code>, <code>critic</code>), mid-flight safety guardrails, strict per-branch cost/latency ceilings, and deterministic replay for regression evaluation and skill learning.</p>
+<p>Mutable in-memory state scattered across promises makes it impossible to:</p>
+<ol>
+<li>Resume an interrupted workflow from a crash or pending human approval without re-running completed branches.</li>
+<li>Replay historical runs deterministically to evaluate prompt, router, or skill changes (<code>skill-lab</code> in Round 4).</li>
+<li>Audit exact causality, wall-clock timings, token/cost usage, and cancellation propagation across concurrent sub-agents.</li>
+</ol>
+<h2 id="decision">Decision</h2>
+<p><code>@open-instinct/agent-orchestra</code> models every multi-agent run as an <strong>append-only, monotonically sequenced event stream</strong> (<code>OrchestraEventLog</code>) of actions and observations:</p>
+<ol>
+<li><strong>Single Source of Truth (<code>seq: 1..N</code>):</strong></li>
+</ol>
+<ul>
+<li>Every user input, routing choice, agent step, model request/response, tool invocation/observation, guardrail check/trip, agent-to-agent handoff, fan-out branch spawn, branch budget breach, cancellation signal, scratchpad mutation, span start/end, and checkpoint is recorded as an immutable <code>OrchestraEvent</code>.</li>
+<li>Current state (<code>OrchestraProjectedState</code>: active agent, final output, scratchpad values, branch outcomes, cumulative budgets, open/closed tracing spans) is a pure fold (<code>replayEventLog(events)</code>) over the event log.</li>
+</ul>
+<ol>
+<li><strong>Checkpoints &amp; Deterministic Resume:</strong></li>
+</ol>
+<ul>
+<li>A <code>CheckpointSnapshot</code> captures the event cursor (<code>lastSeq</code>), serialized typed scratchpad slots, remaining run/branch budgets, and pending work queue.</li>
+<li>Resuming from a checkpoint replays events <code>1..lastSeq</code> (or hydrates the snapshot directly), skips already-settled branches/steps, and continues execution identically to an uninterrupted run.</li>
+</ul>
+<ol>
+<li><strong>Parallel Input/Output Guardrails:</strong></li>
+</ol>
+<ul>
+<li>Input guardrails execute concurrently (<code>Promise.all</code>) alongside the primary model call; if any input guardrail trips, an <code>AbortController</code> cancels the in-flight model call immediately before side effects or output emission. Output guardrails run in parallel on model output before accepting a step.</li>
+</ul>
+<ol>
+<li><strong>Fan-Out / Join with Per-Branch Budgets &amp; Cancellation:</strong></li>
+</ol>
+<ul>
+<li>Parallel branches execute with isolated child <code>AbortSignal</code>s and independent <code>BranchBudget</code> envelopes (<code>maxTokens</code>, <code>maxToolCalls</code>, <code>maxWallTimeMs</code>, <code>maxCostUsd</code>).</li>
+<li>Exceeding any ceiling emits <code>budget.exhausted</code> and aborts that branch cleanly without corrupting sibling branches (or aborts siblings when <code>failFast: true</code>).</li>
+</ul>
+<ol>
+<li><strong>Virtual Clock &amp; <code>FakeModel</code> Harness:</strong></li>
+</ol>
+<ul>
+<li>All timestamps and timeouts flow through an injected <code>Clock</code> port (<code>SystemClock</code> in production, <code>VirtualClock</code> in tests), enabling deterministic testing of parallel latency, timeouts, and span durations in milliseconds without real <code>sleep</code> delays.</li>
+</ul>
+<h2 id="prior-art-idea-citations-zero-code-copied">Prior Art &amp; Idea Citations (Zero Code Copied)</h2>
+<ul>
+<li><strong>Append-only action/observation event stream:</strong> Inspired by OpenHands (<code>https://github.com/All-Hands-AI/OpenHands</code>, MIT License).</li>
+<li><strong>Checkpoints, state projection, and resumable graph execution:</strong> Inspired by LangGraph.js (<code>https://github.com/langchain-ai/langgraphjs</code>, MIT License).</li>
+<li><strong>Agent handoffs, parallel input/output guardrails, and structured tracing spans:</strong> Inspired by OpenAI Agents JS (<code>https://github.com/openai/openai-agents-js</code>, MIT License).</li>
+<li><strong>Role-driven multi-agent decomposition (<code>planner</code>, <code>researcher</code>, <code>executor</code>, <code>critic</code>):</strong> Inspired by CrewAI (<code>https://github.com/crewAIInc/crewAI</code>, MIT License).</li>
+</ul>
+<h2 id="consequences">Consequences</h2>
+<ul>
+<li><strong>Positive:</strong> 100% deterministic state reconstruction (<code>replayEventLog</code>), zero-flake virtual-time tests, exact cost/token attribution per branch, and a clean event substrate for Round 4&#39;s <code>eval-harness</code>, <code>skill-lab</code>, and live web console graph.</li>
+<li><strong>Negative / Trade-off:</strong> Every state transition must be serializable as JSON; large binary payloads belong in external artifact references rather than inline event payloads.</li>
+</ul>
+</article><footer>Documentation is in English. The language selector changes navigation labels only.</footer><script>const labels={"en":["Quickstart","Owner policy","Local checks","Roadmap","Live eval plan","Navigation","Language"],"ar":["البدء السريع","سياسة المالك","الفحوصات المحلية","خارطة الطريق","خطة التقييم","التنقل","اللغة"],"es":["Inicio rápido","Política del propietario","Comprobaciones locales","Hoja de ruta","Plan de evaluación","Navegación","Idioma"],"fr":["Démarrage rapide","Politique du propriétaire","Vérifications locales","Feuille de route","Plan d’évaluation","Navigation","Langue"],"hi":["त्वरित शुरुआत","स्वामी नीति","स्थानीय जाँच","कार्ययोजना","मूल्यांकन योजना","नेविगेशन","भाषा"],"pt":["Início rápido","Política do proprietário","Verificações locais","Roteiro","Plano de avaliação","Navegação","Idioma"],"de":["Schnellstart","Eigentümerrichtlinie","Lokale Prüfungen","Fahrplan","Evaluierungsplan","Navigation","Sprache"]};const s=document.querySelector('select');const n=document.querySelector('nav');const b=document.querySelector('.bar');function apply(lang){if(!Object.hasOwn(labels,lang))lang='en';s.value=lang;const t=labels[lang];b.lang=lang;b.dir=lang==='ar'?'rtl':'ltr';n.setAttribute('aria-label',t[5]);document.querySelector('#language-label').textContent=t[6];for(const a of document.querySelectorAll('[data-nav]')){a.textContent=t[Number(a.dataset.nav)];const url=new URL(a.href);url.searchParams.set('nav',lang);a.href=url.href}}apply(new URL(location.href).searchParams.get('nav')||'en');s.addEventListener('change',()=>{apply(s.value);const url=new URL(location.href);url.searchParams.set('nav',s.value);try{history.replaceState(null,'',url)}catch{}});</script></body></html>

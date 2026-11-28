@@ -1,0 +1,7 @@
+Copyright (c) the project owner. All rights reserved.
+
+This package (@open-instinct/agent-orchestra) is proprietary ("UNLICENSED") and was authored
+from scratch for Open Instinct without copying code from external repositories.
+Architectural concepts reference ADR 0001 (docs/adr/0001-orchestra-event-stream.md) and
+permissively licensed routing & permission-broker ideas studied from:
+- milind-soni/OpenMausBot (https://github.com/milind-soni/OpenMausBot, Apache-2.0)

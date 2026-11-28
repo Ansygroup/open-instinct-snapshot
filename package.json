@@ -1,0 +1,57 @@
+{
+  "name": "open-instinct",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Instinct: a personal agent you text on iMessage, with its own computer and a trusted network of other agents. Built on Pi, Inkbox, Maritime and Composio.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "packageManager": "pnpm@10.6.1",
+  "scripts": {
+    "build": "node tools/build-workspace-serial.mjs",
+    "build:serial": "node tools/build-workspace-serial.mjs",
+    "typecheck": "pnpm run build && pnpm -r --filter \"./packages/*\" run typecheck",
+    "test": "node tools/ensure-workspace-build.mjs && node --test tools/generate-module-map.test.mjs tools/eval-memory-retrieval-round31-heldout.test.mjs tools/eval-memory-retrieval-round32-heldout.test.mjs tools/eval-memory-retrieval-round34-heldout.test.mjs tools/eval-memory-retrieval-round35-hard-challenge.test.mjs tools/verify-memory-retrieval-round36-split.test.mjs tools/eval-memory-retrieval-round36-tuning.test.mjs tools/eval-memory-retrieval-round36-validation.test.mjs tools/eval-memory-retrieval-round37-lexical-tuning.test.mjs tools/eval-memory-retrieval-round37-lexical-validation.test.mjs tools/health-check-quickstart.test.mjs tools/run-pnpm.test.mjs tools/executed-docs.test.mjs tools/scan-privacy-content.test.mjs && node tools/run-workspace-tests.mjs",
+    "lint": "pnpm -r --filter \"./packages/*\" run lint",
+    "dev": "pnpm --filter @open-instinct/cli run dev",
+    "smoke": "pnpm --filter @open-instinct/server run smoke",
+    "clean": "pnpm -r --filter './packages/*' exec rm -rf dist",
+    "instinct": "node packages/cli/dist/bin.js",
+    "check:arch": "node tools/check-architecture.mjs",
+    "check:bench": "node tools/check-bench.mjs",
+    "check:skills": "node tools/check-skills.mjs",
+    "eval:memory": "node tools/eval-memory-retrieval.mjs",
+    "eval:memory-round30": "node tools/eval-memory-retrieval-round30.mjs",
+    "eval:memory-round31-heldout": "node tools/eval-memory-retrieval-round31-heldout.mjs",
+    "eval:memory-round32-heldout": "node tools/eval-memory-retrieval-round32-heldout.mjs",
+    "eval:memory-round34-heldout": "node tools/eval-memory-retrieval-round34-heldout.mjs",
+    "eval:memory-round35-hard-challenge": "node tools/eval-memory-retrieval-round35-hard-challenge.mjs",
+    "eval:memory-round36-tuning": "node tools/eval-memory-retrieval-round36-tuning.mjs",
+    "eval:memory-round36-validation": "node tools/eval-memory-retrieval-round36-validation.mjs",
+    "eval:memory-round37-lexical-tuning": "node tools/eval-memory-retrieval-round37-lexical-tuning.mjs",
+    "eval:memory-round37-lexical-validation": "node tools/eval-memory-retrieval-round37-lexical-validation.mjs",
+    "eval:skill-triggers": "node tools/eval-skill-trigger-selection.mjs",
+    "bench:memory": "node tools/bench-memory-retrieval.mjs",
+    "health:quickstart": "node tools/health-check-quickstart.mjs",
+    "test:quickstart-health": "node --test tools/health-check-quickstart.test.mjs",
+    "test:privacy": "node --test tools/scan-privacy-content.test.mjs",
+    "verify-all": "node tools/verify-all.mjs",
+    "check": "pnpm run check:skills && node tools/check-architecture.mjs && pnpm run build && pnpm run test && pnpm run smoke"
+  },
+  "devDependencies": {
+    "@open-instinct/cli": "workspace:*",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "pnpm": {
+    "patchedDependencies": {
+      "@inkbox/sdk@0.7.13": "patches/@inkbox__sdk@0.7.13.patch"
+    }
+  },
+  "bin": {
+    "open-instinct-super": "./open-instinct-super"
+  }
+}
