@@ -1,0 +1,205 @@
+{
+  "toleranceFractionDefault": 0.2,
+  "metrics": {
+    "perf.ttlCache.hit": {
+      "maxMeanMs": 0.05,
+      "maxP95Ms": 0.1
+    },
+    "perf.parallelTools.8x_concurrency4_overhead": {
+      "maxMeanMs": 2.5,
+      "maxP95Ms": 6.0
+    },
+    "perf.backpressureStream.256_tokens": {
+      "maxMeanMs": 3.0,
+      "maxP95Ms": 6.0
+    },
+    "languageUx.detectLanguage": {
+      "maxMeanMs": 0.3,
+      "maxP95Ms": 1.0
+    },
+    "languageUx.parseApprovalVerdict": {
+      "maxMeanMs": 0.15,
+      "maxP95Ms": 0.5
+    },
+    "orchestra.replayEventLog.200_events": {
+      "maxMeanMs": 1.5,
+      "maxP95Ms": 4.0
+    },
+    "orchestra.spanTree.build.111_spans": {
+      "maxMeanMs": 5.0,
+      "maxP95Ms": 15.0
+    },
+    "orchestra.traceBundle.replay.111_spans": {
+      "maxMeanMs": 25.0,
+      "maxP95Ms": 60.0
+    },
+    "ownerPolicy.evaluate.20_rules": {
+      "maxMeanMs": 0.05,
+      "maxP95Ms": 0.15
+    },
+    "outcomeLedger.verifyAndClose": {
+      "maxMeanMs": 0.15,
+      "maxP95Ms": 0.4
+    },
+    "orchestra.messageAdmission": {
+      "maxMeanMs": 0.05,
+      "maxP95Ms": 0.15
+    },
+    "regretModel.predict.100_training_rows": {
+      "maxMeanMs": 0.1,
+      "maxP95Ms": 0.25
+    },
+    "skillLab.compare.10_pairs": {
+      "maxMeanMs": 1,
+      "maxP95Ms": 2
+    },
+    "apiMcp.list.20_tools": {
+      "maxMeanMs": 0.15,
+      "maxP95Ms": 0.4
+    },
+    "toolCatalog.search.100_tools": {
+      "maxMeanMs": 0.4,
+      "maxP95Ms": 1.0
+    },
+    "toolRuntime.docsLookup.100_docs": {
+      "maxMeanMs": 0.5,
+      "maxP95Ms": 1.5
+    },
+    "toolRuntime.browserInspect.100_elements": {
+      "maxMeanMs": 0.6,
+      "maxP95Ms": 2.0
+    },
+    "toolRuntime.uiAssert.20x100": {
+      "maxMeanMs": 2.0,
+      "maxP95Ms": 6.0
+    },
+    "toolRuntime.auditRedaction.12_fields": {
+      "maxMeanMs": 0.75,
+      "maxP95Ms": 2.0
+    },
+    "memoryEvolve.plainRecall.100_facts": {
+      "maxMeanMs": 10.0,
+      "maxP95Ms": 25.0
+    },
+    "webConsole.render.20_agents": {
+      "maxMeanMs": 0.15,
+      "maxP95Ms": 0.4
+    },
+    "outcomeLedger.journal.append": {
+      "maxMeanMs": 6,
+      "maxP95Ms": 15
+    },
+    "outcomeLedger.journal.replay": {
+      "maxMeanMs": 3,
+      "maxP95Ms": 8
+    },
+    "httpAdapters.parseSse.24_deltas": {
+      "maxMeanMs": 1,
+      "maxP95Ms": 3
+    },
+    "evalHarness.shadowPair": {
+      "maxMeanMs": 1,
+      "maxP95Ms": 3
+    },
+    "regretModel.calibrate.500_rows": {
+      "maxMeanMs": 0.5,
+      "maxP95Ms": 1.5
+    },
+    "webConsole.refresh.20_agents": {
+      "maxMeanMs": 1,
+      "maxP95Ms": 3
+    },
+    "outcomeLedger.idempotentWake": {
+      "maxMeanMs": 0.35,
+      "maxP95Ms": 0.8
+    },
+    "outcomeLedger.replay.snapshot_plus_5": {
+      "maxMeanMs": 2,
+      "maxP95Ms": 5
+    },
+    "apiMcp.ownerChallengeAndDecision": {
+      "maxMeanMs": 0.4,
+      "maxP95Ms": 1
+    },
+    "pluginSkills.load.fixture": {
+      "maxMeanMs": 0.75,
+      "maxP95Ms": 2
+    },
+    "pluginSkills.signaturePayload": {
+      "maxMeanMs": 0.18,
+      "maxP95Ms": 0.5
+    },
+    "evalHarness.redact.fixture": {
+      "maxMeanMs": 0.2,
+      "maxP95Ms": 0.6
+    },
+    "outcomeLedger.effectReceiptReplay": {
+      "maxMeanMs": 0.15,
+      "maxP95Ms": 0.35
+    },
+    "perf.fanOut.8_items.1_workers": {
+      "maxMeanMs": 2,
+      "maxP95Ms": 5
+    },
+    "perf.fanOut.8_items.2_workers": {
+      "maxMeanMs": 2,
+      "maxP95Ms": 5
+    },
+    "perf.fanOut.8_items.4_workers": {
+      "maxMeanMs": 2,
+      "maxP95Ms": 5
+    },
+    "perf.fanOut.8_items.8_workers": {
+      "maxMeanMs": 2,
+      "maxP95Ms": 5
+    },
+    "orchestra.eventLog.append.1024_bounded": {
+      "maxMeanMs": 10,
+      "maxP95Ms": 25
+    },
+    "perf.backpressureStream.waiterCap.128": {
+      "maxMeanMs": 5,
+      "maxP95Ms": 12
+    },
+    "perf.concurrencyLimiter.waiterCap.128": {
+      "maxMeanMs": 3,
+      "maxP95Ms": 8
+    },
+    "perf.isolatedWorker.echo": {
+      "maxMeanMs": 100,
+      "maxP95Ms": 250
+    },
+    "superCli.stateLoad.1000_audit_rows": {
+      "maxMeanMs": 25,
+      "maxP95Ms": 50
+    },
+    "finance.sma.50000": {
+      "maxMeanMs": 25,
+      "maxP95Ms": 100
+    },
+    "finance.ema.50000": {
+      "maxMeanMs": 25,
+      "maxP95Ms": 100
+    },
+    "finance.rsi.50000": {
+      "maxMeanMs": 50,
+      "maxP95Ms": 200
+    },
+    "finance.macd.50000": {
+      "maxMeanMs": 100,
+      "maxP95Ms": 400
+    },
+    "finance.atr.50000": {
+      "maxMeanMs": 100,
+      "maxP95Ms": 400
+    },
+    "finance.bollingerBands.50000": {
+      "maxMeanMs": 150,
+      "maxP95Ms": 600
+    },
+    "finance.smaBacktest.50000": {
+      "maxMeanMs": 2500,
+      "maxP95Ms": 10000
+    }
+  }
+}

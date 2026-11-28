@@ -1,0 +1,746 @@
+{
+  "measuredAgainst": {
+    "implementation": "Unchanged MemoryStore.query ranking plus analysis-only key-term coverage post-filter",
+    "scorerSourceCommit": "29011d8f8882bfca72febdbcd72a2db2ba66343f",
+    "tuningSourceCommit": "42c301c533bd24a0aa534ba07bcbf6391c0d8f3c",
+    "tuningResultCommit": "02132e15474fbe4afab27345e25f46b5e7167b79",
+    "splitFreezeCommit": "16e0ddb1636e26c7921f1edcd3a02ca90a3e7b3b",
+    "sourceCommitAtValidation": "a8584c6143cf07e457eb52cb2488f613793873dc",
+    "splitManifestSha256": "17a19ca0b069d5f44909e6c441c067511861f15018d0db1e350dad0a3071c985",
+    "testedRule": {
+      "minKeyTermCoverage": 0
+    },
+    "runtime": "Node v22.19.0",
+    "validationEvaluations": 1,
+    "validationUse": "Scored frozen validation refs once with the committed tuning threshold; no grid search, refit, or threshold change was performed on validation."
+  },
+  "validation": {
+    "syntheticOnly": true,
+    "fixtureCount": 3,
+    "queryCount": 46,
+    "aggregate": {
+      "positive": {
+        "recallAt1": {
+          "baseline": {
+            "hits": 27,
+            "total": 30,
+            "rate": 0.9
+          },
+          "candidate": {
+            "hits": 27,
+            "total": 30,
+            "rate": 0.9
+          },
+          "changeHits": 0,
+          "changeRate": 0
+        },
+        "candidateAbstentions": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0
+        }
+      },
+      "negative": {
+        "abstentions": {
+          "baseline": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "candidate": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "changeHits": 0,
+          "changeRate": 0
+        }
+      }
+    },
+    "perRound": [
+      {
+        "round": 32,
+        "queryCount": 10,
+        "metrics": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 4,
+                "total": 6,
+                "rate": 0.6667
+              },
+              "candidate": {
+                "hits": 4,
+                "total": 6,
+                "rate": 0.6667
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            },
+            "candidateAbstentions": {
+              "hits": 0,
+              "total": 6,
+              "rate": 0
+            }
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 1,
+                "total": 4,
+                "rate": 0.25
+              },
+              "candidate": {
+                "hits": 1,
+                "total": 4,
+                "rate": 0.25
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            }
+          }
+        },
+        "positiveKeyTermCoverage": {
+          "n": 6,
+          "min": 0,
+          "median": 0,
+          "max": 0.3333
+        },
+        "negativeKeyTermCoverage": {
+          "n": 3,
+          "min": 0.3333,
+          "median": 0.6667,
+          "max": 0.6667
+        },
+        "cases": [
+          {
+            "round": 32,
+            "ref": "index:1",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 32,
+            "ref": "index:3",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 32,
+            "ref": "index:5",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 32,
+            "ref": "index:7",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 32,
+            "ref": "index:9",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 32,
+            "ref": "index:11",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 32,
+            "ref": "index:13",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.666667
+          },
+          {
+            "round": 32,
+            "ref": "index:15",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.666667
+          },
+          {
+            "round": 32,
+            "ref": "index:17",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 32,
+            "ref": "index:19",
+            "expectedPositive": false,
+            "baselineHasTop": false,
+            "baselineTop1": false,
+            "baselineAbstained": true,
+            "candidateAccepted": false,
+            "candidateAbstained": true,
+            "keyTermCoverage": 0
+          }
+        ]
+      },
+      {
+        "round": 34,
+        "queryCount": 18,
+        "metrics": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1
+              },
+              "candidate": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            },
+            "candidateAbstentions": {
+              "hits": 0,
+              "total": 12,
+              "rate": 0
+            }
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "candidate": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            }
+          }
+        },
+        "positiveKeyTermCoverage": {
+          "n": 12,
+          "min": 0,
+          "median": 0.3333,
+          "max": 1
+        },
+        "negativeKeyTermCoverage": {
+          "n": 6,
+          "min": 0,
+          "median": 0.3333,
+          "max": 0.3333
+        },
+        "cases": [
+          {
+            "round": 34,
+            "ref": "index:1",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:3",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:5",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:7",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:9",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:11",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:13",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:15",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.666667
+          },
+          {
+            "round": 34,
+            "ref": "index:17",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:19",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 1
+          },
+          {
+            "round": 34,
+            "ref": "index:21",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:23",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:25",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:27",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:29",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:31",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:33",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 34,
+            "ref": "index:35",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          }
+        ]
+      },
+      {
+        "round": 35,
+        "queryCount": 18,
+        "metrics": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "candidate": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            },
+            "candidateAbstentions": {
+              "hits": 0,
+              "total": 12,
+              "rate": 0
+            }
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "candidate": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            }
+          }
+        },
+        "positiveKeyTermCoverage": {
+          "n": 12,
+          "min": 0.2,
+          "median": 0.5,
+          "max": 1
+        },
+        "negativeKeyTermCoverage": {
+          "n": 6,
+          "min": 0,
+          "median": 0.25,
+          "max": 0.5
+        },
+        "cases": [
+          {
+            "round": 35,
+            "ref": "long-02",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.75
+          },
+          {
+            "round": 35,
+            "ref": "long-04",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.25
+          },
+          {
+            "round": 35,
+            "ref": "long-06",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.4
+          },
+          {
+            "round": 35,
+            "ref": "typo-01",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 35,
+            "ref": "typo-03",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.75
+          },
+          {
+            "round": 35,
+            "ref": "typo-06",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.2
+          },
+          {
+            "round": 35,
+            "ref": "mixed-02",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 1
+          },
+          {
+            "round": 35,
+            "ref": "mixed-04",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.8
+          },
+          {
+            "round": 35,
+            "ref": "mixed-05",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.75
+          },
+          {
+            "round": 35,
+            "ref": "near-02",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.75
+          },
+          {
+            "round": 35,
+            "ref": "near-03",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.5
+          },
+          {
+            "round": 35,
+            "ref": "near-06",
+            "expectedPositive": true,
+            "baselineHasTop": true,
+            "baselineTop1": true,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.25
+          },
+          {
+            "round": 35,
+            "ref": "neg-02",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.333333
+          },
+          {
+            "round": 35,
+            "ref": "neg-04",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.4
+          },
+          {
+            "round": 35,
+            "ref": "neg-06",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.5
+          },
+          {
+            "round": 35,
+            "ref": "neg-08",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.25
+          },
+          {
+            "round": 35,
+            "ref": "neg-10",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0.2
+          },
+          {
+            "round": 35,
+            "ref": "neg-12",
+            "expectedPositive": false,
+            "baselineHasTop": true,
+            "baselineTop1": false,
+            "baselineAbstained": false,
+            "candidateAccepted": true,
+            "candidateAbstained": false,
+            "keyTermCoverage": 0
+          }
+        ]
+      }
+    ],
+    "disposition": "Rejected; the tuning-selected threshold was the no-op control and validation showed no abstention improvement. No retrieval production code or config was changed.",
+    "limits": [
+      "Validation contains 30 positive and 16 negative queries across three manually authored synthetic fixtures; this is not production evidence.",
+      "Query assignments are disjoint from tuning, but the halves share each fixture's synthetic fact bank; repeated positive targets remain together.",
+      "Key-term overlap is a lexical diagnostic, not a calibrated confidence estimate. No independent annotator or inter-rater review was available."
+    ]
+  }
+}

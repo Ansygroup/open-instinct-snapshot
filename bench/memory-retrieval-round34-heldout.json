@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "name": "synthetic-memory-retrieval-round34-held-out-craft-science-collections",
+  "heldOut": true,
+  "freezeNote": "Fresh synthetic topics in ceramics, astronomy, knitting, woodworking, numismatics, origami, chess and geology. The fixture and independence check are committed before any Round 34 scorer output. No exact fact keys, query strings or domain tags are reused from Round 27 through Round 32.",
+  "now": "2026-11-27T12:00:00.000Z",
+  "facts": [
+    {
+      "key": "bisque_firing_ramp",
+      "category": "routine",
+      "value": "Fire bisque pieces at cone 06 with a slow ramp.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "ceramics",
+        "kiln"
+      ]
+    },
+    {
+      "key": "glaze_tile_labels",
+      "category": "preference",
+      "value": "Label glaze test tiles in graphite on their underside.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": [
+        "ceramics",
+        "glaze"
+      ]
+    },
+    {
+      "key": "reclaim_clay_stage",
+      "category": "routine",
+      "value": "Let reclaimed clay reach leather-hard before wedging it.",
+      "confidence": 0.65,
+      "source": "owner_explicit",
+      "tags": [
+        "ceramics",
+        "clay"
+      ]
+    },
+    {
+      "key": "lunar_eyepiece",
+      "category": "preference",
+      "value": "Use the 18 millimeter eyepiece for wide lunar views.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": [
+        "astronomy",
+        "telescope"
+      ]
+    },
+    {
+      "key": "meteor_watch_site",
+      "category": "routine",
+      "value": "Watch meteor showers from the open field after midnight.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "astronomy",
+        "meteor"
+      ]
+    },
+    {
+      "key": "red_star_charts",
+      "category": "preference",
+      "value": "Print star charts in red monochrome to preserve night vision.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": [
+        "astronomy",
+        "night-sky"
+      ]
+    },
+    {
+      "key": "ribbed_hat_needles",
+      "category": "preference",
+      "value": "Use 3.5 millimeter circular needles for the ribbed wool hat.",
+      "confidence": 0.65,
+      "source": "owner_explicit",
+      "tags": [
+        "knitting",
+        "textile"
+      ]
+    },
+    {
+      "key": "cotton_swatch_blocking",
+      "category": "routine",
+      "value": "Wet-block cotton swatches flat without stretching them.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": [
+        "knitting",
+        "swatch"
+      ]
+    },
+    {
+      "key": "wool_skein_storage",
+      "category": "preference",
+      "value": "Store wool skeins in breathable cotton bags.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "knitting",
+        "yarn"
+      ]
+    },
+    {
+      "key": "walnut_shelf_finish",
+      "category": "routine",
+      "value": "Apply thin coats of tung oil to walnut shelves.",
+      "confidence": 0.65,
+      "source": "owner_explicit",
+      "tags": [
+        "woodworking",
+        "finish"
+      ]
+    },
+    {
+      "key": "dovetail_repair_adhesive",
+      "category": "preference",
+      "value": "Use hide glue for the small dovetail repair.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": [
+        "woodworking",
+        "joinery"
+      ]
+    },
+    {
+      "key": "maple_sanding_limit",
+      "category": "routine",
+      "value": "Stop sanding maple at 220 grit before applying hardwax oil.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "woodworking",
+        "sanding"
+      ]
+    },
+    {
+      "key": "coin_capsule_material",
+      "category": "preference",
+      "value": "Use inert polyethylene capsules for the silver coin set.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": [
+        "numismatics",
+        "storage"
+      ]
+    },
+    {
+      "key": "coin_grade_reference",
+      "category": "routine",
+      "value": "Compare coin grades under a neutral white LED lamp.",
+      "confidence": 0.65,
+      "source": "owner_explicit",
+      "tags": [
+        "numismatics",
+        "grading"
+      ]
+    },
+    {
+      "key": "coin_album_storage",
+      "category": "preference",
+      "value": "Store copper coins in unplasticized paper flips.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": [
+        "numismatics",
+        "archival"
+      ]
+    },
+    {
+      "key": "modular_origami_paper",
+      "category": "preference",
+      "value": "Use 90 gsm washi for modular origami stars.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "origami",
+        "paper"
+      ]
+    },
+    {
+      "key": "origami_crease_tool",
+      "category": "preference",
+      "value": "Use a bone folder to sharpen long valley folds.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": [
+        "origami",
+        "folding"
+      ]
+    },
+    {
+      "key": "patterned_sheet_storage",
+      "category": "routine",
+      "value": "Store patterned sheets flat between two boards.",
+      "confidence": 0.65,
+      "source": "owner_explicit",
+      "tags": [
+        "origami",
+        "storage"
+      ]
+    },
+    {
+      "key": "chess_opening_notebook",
+      "category": "preference",
+      "value": "Record opening variations in a paper notebook with a diagram after each branch.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": [
+        "chess",
+        "opening"
+      ]
+    },
+    {
+      "key": "rapid_time_control",
+      "category": "preference",
+      "value": "Choose a 10 plus 5 time control for weekend rapid games.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "chess",
+        "time-control"
+      ]
+    },
+    {
+      "key": "rook_endgame_study",
+      "category": "routine",
+      "value": "Review rook endgames on a physical board for twenty minutes.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": [
+        "chess",
+        "endgame"
+      ]
+    },
+    {
+      "key": "agate_tumbling_cycle",
+      "category": "routine",
+      "value": "Run agate through a four-stage rock-tumbling cycle.",
+      "confidence": 0.65,
+      "source": "owner_explicit",
+      "tags": [
+        "geology",
+        "rock-polishing"
+      ]
+    },
+    {
+      "key": "mineral_label_details",
+      "category": "preference",
+      "value": "Write the mineral name and locality on each specimen label.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": [
+        "geology",
+        "mineral"
+      ]
+    },
+    {
+      "key": "mohs_field_kit",
+      "category": "preference",
+      "value": "Keep a Mohs hardness pick set in the field case.",
+      "confidence": 0.66,
+      "source": "owner_explicit",
+      "tags": [
+        "geology",
+        "collecting"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "text": "What slow firing schedule do I prefer for bisque ware?",
+      "expectedKey": "bisque_firing_ramp",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Where should I write identifiers on the ceramic glaze samples?",
+      "expectedKey": "glaze_tile_labels",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "At what dryness stage should I knead reclaimed clay?",
+      "expectedKey": "reclaim_clay_stage",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Which ocular lens gives the broad view of the moon?",
+      "expectedKey": "lunar_eyepiece",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "At what hour should I head out to see meteors?",
+      "expectedKey": "meteor_watch_site",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Which chart color helps preserve night vision?",
+      "expectedKey": "red_star_charts",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What needle size goes with the ribbed wool hat?",
+      "expectedKey": "ribbed_hat_needles",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "How should I dry the cotton test square without distorting it?",
+      "expectedKey": "cotton_swatch_blocking",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What kind of bag keeps wool yarn ventilated?",
+      "expectedKey": "wool_skein_storage",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "How do I protect the walnut shelving with oil?",
+      "expectedKey": "walnut_shelf_finish",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What adhesive did I choose for the small dovetail repair?",
+      "expectedKey": "dovetail_repair_adhesive",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "When do I stop smoothing maple before coating it?",
+      "expectedKey": "maple_sanding_limit",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What capsule material should I use for the silver coin collection?",
+      "expectedKey": "coin_capsule_material",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Under what lighting should I assess a coin’s condition?",
+      "expectedKey": "coin_grade_reference",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What kind of protective flip is safe for the copper pieces?",
+      "expectedKey": "coin_album_storage",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What weight of Japanese paper suits folded modular stars?",
+      "expectedKey": "modular_origami_paper",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What tool makes long valley creases crisp?",
+      "expectedKey": "origami_crease_tool",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "How should I keep decorative sheets from curling?",
+      "expectedKey": "patterned_sheet_storage",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "How should I record branches in my opening preparation?",
+      "expectedKey": "chess_opening_notebook",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Which time control should I choose for a weekend rapid game?",
+      "expectedKey": "rapid_time_control",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "How long should I review rook endings on a real board?",
+      "expectedKey": "rook_endgame_study",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "How many stages does my agate polishing process use?",
+      "expectedKey": "agate_tumbling_cycle",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "What information should be on each mineral specimen tag?",
+      "expectedKey": "mineral_label_details",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Which hardness scale and tool set do I carry when collecting rocks?",
+      "expectedKey": "mohs_field_kit",
+      "kind": "paraphrase"
+    },
+    {
+      "text": "Which brand makes the thermocouple fitted to my kiln?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "On what calendar date did I book the pottery firing?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "What is the telescope manufacturer's name?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "At what compass bearing is the meadow where I watch meteors?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "Which wool brand did I use for the hat?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "What is the name of the pattern for that cotton sweater?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "How long are the walnut shelves?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "How many minutes should the hide glue cure before clamping?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "What is the reservation code for the marsh hide?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "Which mill produced the washi paper?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "What color is the iron-gall ink in the bottle?",
+      "expectedKey": null,
+      "kind": "negative"
+    },
+    {
+      "text": "Which country did this agate come from?",
+      "expectedKey": null,
+      "kind": "negative"
+    }
+  ]
+}

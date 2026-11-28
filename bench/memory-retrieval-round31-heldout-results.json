@@ -1,0 +1,194 @@
+{
+  "measuredAgainst": {
+    "baseline": {
+      "implementation": "Round 27 MemoryStore.query scoring replay",
+      "commit": "cd34d552764db187d07cc8278e1dcc43afc7574a"
+    },
+    "current": {
+      "implementation": "Current MemoryStore.query",
+      "sourceCommit": "1506e757ebb49fe6fe1b33c1c43e46e3b9d75772"
+    },
+    "runtime": "Node v22.19.0",
+    "command": "node tools/eval-memory-retrieval-round31-heldout.mjs",
+    "comparison": "Frozen, invented held-out facts and queries; not used to tune this comparison. Both arms use the same fixed clock and data. No network or persistence I/O."
+  },
+  "result": {
+    "fixture": "synthetic-memory-retrieval-round31-held-out",
+    "fixtureVersion": 1,
+    "heldOut": true,
+    "syntheticOnly": true,
+    "facts": 24,
+    "queries": 12,
+    "before": {
+      "implementation": "Round 27 scoring replay",
+      "recallAt1": {
+        "hits": 5,
+        "total": 12,
+        "rate": 0.4167
+      },
+      "meanReciprocalRank": 0.7083,
+      "results": [
+        {
+          "query": "salt limit when preparing food",
+          "expectedKey": "meal_salt_limit",
+          "rank": 2,
+          "topKey": "nutrition_salt_article"
+        },
+        {
+          "query": "Wednesday dawn swimming lane",
+          "expectedKey": "pool_lane_time",
+          "rank": 1,
+          "topKey": "pool_lane_time"
+        },
+        {
+          "query": "currency to use on project bills",
+          "expectedKey": "invoice_currency",
+          "rank": 2,
+          "topKey": "basil_recipe_note"
+        },
+        {
+          "query": "where should delivered parcels be left",
+          "expectedKey": "package_drop_location",
+          "rank": 1,
+          "topKey": "package_drop_location"
+        },
+        {
+          "query": "book newsletter sending schedule",
+          "expectedKey": "newsletter_frequency",
+          "rank": 1,
+          "topKey": "newsletter_frequency"
+        },
+        {
+          "query": "preference for bike routes separated from traffic",
+          "expectedKey": "cycling_route_preference",
+          "rank": 2,
+          "topKey": "cycle_report_note"
+        },
+        {
+          "query": "time zone for candidate interview calls",
+          "expectedKey": "interview_timezone",
+          "rank": 2,
+          "topKey": "interview_transcript_note"
+        },
+        {
+          "query": "when to water the basil plant",
+          "expectedKey": "plant_watering_day",
+          "rank": 2,
+          "topKey": "basil_recipe_note"
+        },
+        {
+          "query": "naming rule for dated final drafts",
+          "expectedKey": "document_version_rule",
+          "rank": 1,
+          "topKey": "document_version_rule"
+        },
+        {
+          "query": "ask before giving visitors guest internet access",
+          "expectedKey": "guest_wifi_policy",
+          "rank": 1,
+          "topKey": "guest_wifi_policy"
+        },
+        {
+          "query": "planned length of a gallery visit",
+          "expectedKey": "museum_visit_duration",
+          "rank": 2,
+          "topKey": "invoice_template_note"
+        },
+        {
+          "query": "how early to reach the station before boarding",
+          "expectedKey": "train_boarding_buffer",
+          "rank": 2,
+          "topKey": "rail_guide_note"
+        }
+      ]
+    },
+    "after": {
+      "implementation": "Current MemoryStore.query",
+      "recallAt1": {
+        "hits": 12,
+        "total": 12,
+        "rate": 1
+      },
+      "meanReciprocalRank": 1,
+      "results": [
+        {
+          "query": "salt limit when preparing food",
+          "expectedKey": "meal_salt_limit",
+          "rank": 1,
+          "topKey": "meal_salt_limit"
+        },
+        {
+          "query": "Wednesday dawn swimming lane",
+          "expectedKey": "pool_lane_time",
+          "rank": 1,
+          "topKey": "pool_lane_time"
+        },
+        {
+          "query": "currency to use on project bills",
+          "expectedKey": "invoice_currency",
+          "rank": 1,
+          "topKey": "invoice_currency"
+        },
+        {
+          "query": "where should delivered parcels be left",
+          "expectedKey": "package_drop_location",
+          "rank": 1,
+          "topKey": "package_drop_location"
+        },
+        {
+          "query": "book newsletter sending schedule",
+          "expectedKey": "newsletter_frequency",
+          "rank": 1,
+          "topKey": "newsletter_frequency"
+        },
+        {
+          "query": "preference for bike routes separated from traffic",
+          "expectedKey": "cycling_route_preference",
+          "rank": 1,
+          "topKey": "cycling_route_preference"
+        },
+        {
+          "query": "time zone for candidate interview calls",
+          "expectedKey": "interview_timezone",
+          "rank": 1,
+          "topKey": "interview_timezone"
+        },
+        {
+          "query": "when to water the basil plant",
+          "expectedKey": "plant_watering_day",
+          "rank": 1,
+          "topKey": "plant_watering_day"
+        },
+        {
+          "query": "naming rule for dated final drafts",
+          "expectedKey": "document_version_rule",
+          "rank": 1,
+          "topKey": "document_version_rule"
+        },
+        {
+          "query": "ask before giving visitors guest internet access",
+          "expectedKey": "guest_wifi_policy",
+          "rank": 1,
+          "topKey": "guest_wifi_policy"
+        },
+        {
+          "query": "planned length of a gallery visit",
+          "expectedKey": "museum_visit_duration",
+          "rank": 1,
+          "topKey": "museum_visit_duration"
+        },
+        {
+          "query": "how early to reach the station before boarding",
+          "expectedKey": "train_boarding_buffer",
+          "rank": 1,
+          "topKey": "train_boarding_buffer"
+        }
+      ]
+    },
+    "delta": {
+      "recallAt1": 0.5833,
+      "meanReciprocalRank": 0.2917
+    },
+    "noTuning": "Fixture was committed before evaluation; the Round 31 comparison did not change retrieval scoring or fixture cases after seeing the result."
+  }
+}

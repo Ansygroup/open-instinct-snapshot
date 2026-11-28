@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "name": "synthetic-memory-context-ranking",
+  "now": "2026-11-27T12:00:00.000Z",
+  "facts": [
+    { "key": "peanut_allergy", "category": "constraint", "value": "Avoid peanuts.", "confidence": 0.58, "source": "conversation_inferred", "tags": ["dietary"] },
+    { "key": "event_note", "category": "fact", "value": "Ask whether peanuts are allowed when allergies come up.", "confidence": 0.99, "source": "user_correction", "tags": ["event"] },
+    { "key": "meeting_duration", "category": "routine", "value": "Default team meetings last thirty minutes.", "confidence": 0.58, "source": "conversation_inferred", "tags": ["calendar"] },
+    { "key": "agenda_note", "category": "fact", "value": "Meeting duration is shown on the agenda.", "confidence": 0.99, "source": "user_correction", "tags": ["calendar"] },
+    { "key": "units_preference", "category": "preference", "value": "Use metric units when giving measurements.", "confidence": 0.6, "source": "conversation_inferred", "tags": ["format"] },
+    { "key": "conversion_note", "category": "fact", "value": "Measurement units are listed in a public tutorial.", "confidence": 0.99, "source": "user_correction", "tags": ["research"] },
+    { "key": "quiet_workspace", "category": "preference", "value": "Prefer a calm work area for focus.", "confidence": 0.58, "source": "conversation_inferred", "tags": ["work"] },
+    { "key": "workspace_policy", "category": "fact", "value": "The quiet workspace label refers to building access.", "confidence": 0.99, "source": "user_correction", "tags": ["office"] },
+    { "key": "morning_brief_time", "category": "routine", "value": "Schedule the brief for eight.", "confidence": 0.6, "source": "conversation_inferred", "tags": ["schedule"] },
+    { "key": "brief_content", "category": "fact", "value": "Morning brief content mentions the scheduled time in its heading.", "confidence": 0.99, "source": "user_correction", "tags": ["writing"] },
+    { "key": "response_style", "category": "preference", "value": "Prefer concise plain-text responses.", "confidence": 0.62, "source": "conversation_inferred", "tags": ["writing"] },
+    { "key": "example_note", "category": "fact", "value": "Concise plain text is used for the response style sample.", "confidence": 0.99, "source": "user_correction", "tags": ["example"] },
+    { "key": "مواعيد_العمل", "category": "routine", "value": "يعمل من الساعة ٨ إلى ٤ في أيام العمل.", "confidence": 0.85, "source": "owner_explicit", "tags": ["جدول"] },
+    { "key": "ملاحظة_تقويم", "category": "fact", "value": "مواعيد العمل تظهر في ملاحظة التقويم حول ٨ و٤.", "confidence": 0.99, "source": "user_correction", "tags": ["تقويم"] }
+  ],
+  "queries": [
+    { "text": "peanut allergy", "expectedKey": "peanut_allergy" },
+    { "text": "meeting duration", "expectedKey": "meeting_duration" },
+    { "text": "measurement units", "expectedKey": "units_preference" },
+    { "text": "quiet workspace", "expectedKey": "quiet_workspace" },
+    { "text": "morning brief time", "expectedKey": "morning_brief_time" },
+    { "text": "concise response style", "expectedKey": "response_style" },
+    { "text": "مواعيد العمل", "expectedKey": "مواعيد_العمل" },
+    { "text": "event note", "expectedKey": "event_note" }
+  ]
+}

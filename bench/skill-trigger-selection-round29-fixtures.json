@@ -1,0 +1,90 @@
+{
+  "format": "oi-skill-trigger-selection-round29-v1",
+  "name": "synthetic-exact-trigger-selection",
+  "provider": "local-fake-fixtures",
+  "control": {
+    "name": "first-registered-active-claimant",
+    "definition": "Normalize the trigger, then choose the first registered active skill whose tags contain it. This control ignores pins and never reports conflicts. It is a simple fixture comparator, not a recorded historical production implementation."
+  },
+  "cases": [
+    {
+      "id": "recent-use-beats-registration-order",
+      "trigger": "daily-brief",
+      "atMs": 1000,
+      "claimants": [
+        { "skillId": "early-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 100, "lastUsedAtMs": 200, "state": "active" },
+        { "skillId": "recent-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 300, "lastUsedAtMs": 900, "state": "active" }
+      ],
+      "expected": { "skillId": "recent-brief", "version": 1, "conflict": true }
+    },
+    {
+      "id": "stable-lexical-tie-break",
+      "trigger": "daily-brief",
+      "atMs": 600,
+      "claimants": [
+        { "skillId": "zeta-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 500, "state": "active" },
+        { "skillId": "alpha-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 500, "state": "active" }
+      ],
+      "expected": { "skillId": "alpha-brief", "version": 1, "conflict": true }
+    },
+    {
+      "id": "explicit-pin-selects-active-claimant",
+      "trigger": "daily-brief",
+      "atMs": 1000,
+      "versionPin": { "skillId": "alpha-brief", "version": 1 },
+      "claimants": [
+        { "skillId": "zeta-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 900, "state": "active" },
+        { "skillId": "alpha-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 800, "state": "active" }
+      ],
+      "expected": { "skillId": "alpha-brief", "version": 1, "conflict": true }
+    },
+    {
+      "id": "unrelated-skill-is-not-a-claimant",
+      "trigger": "daily-brief",
+      "atMs": 1000,
+      "claimants": [
+        { "skillId": "calendar-helper", "version": 1, "tags": ["calendar"], "activatedAtMs": 950, "state": "active" },
+        { "skillId": "brief-helper", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 700, "state": "active" }
+      ],
+      "expected": { "skillId": "brief-helper", "version": 1, "conflict": false }
+    },
+    {
+      "id": "deprecated-skill-is-excluded",
+      "trigger": "daily-brief",
+      "atMs": 1000,
+      "claimants": [
+        { "skillId": "legacy-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 700, "state": "deprecated" },
+        { "skillId": "current-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 800, "state": "active" }
+      ],
+      "expected": { "skillId": "current-brief", "version": 1, "conflict": false }
+    },
+    {
+      "id": "retired-only-claimant-means-no-selection",
+      "trigger": "daily-brief",
+      "atMs": 1000,
+      "claimants": [
+        { "skillId": "retired-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 700, "state": "retired" }
+      ],
+      "expected": { "skillId": null, "version": null, "conflict": false }
+    },
+    {
+      "id": "last-use-can-outweigh-newer-activation",
+      "trigger": "daily-brief",
+      "atMs": 1000,
+      "claimants": [
+        { "skillId": "recent-activation", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 700, "lastUsedAtMs": 800, "state": "active" },
+        { "skillId": "recently-used", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 400, "lastUsedAtMs": 900, "state": "active" }
+      ],
+      "expected": { "skillId": "recently-used", "version": 1, "conflict": true }
+    },
+    {
+      "id": "trigger-trims-and-normalizes-case",
+      "trigger": " DAILY-BRIEF ",
+      "atMs": 1000,
+      "claimants": [
+        { "skillId": "single-brief", "version": 1, "tags": ["daily-brief"], "activatedAtMs": 800, "state": "active" }
+      ],
+      "expected": { "skillId": "single-brief", "version": 1, "conflict": false }
+    }
+  ]
+}

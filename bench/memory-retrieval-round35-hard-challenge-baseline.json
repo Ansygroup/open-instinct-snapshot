@@ -1,0 +1,444 @@
+{
+  "measuredAgainst": {
+    "implementation": "Current MemoryStore.query scoring; no Round 35 scorer change",
+    "sourceCommit": "0ec76ba57da8d2e51fc0b8ccbcd7ba82f367cdb2",
+    "fixtureFreezeCommit": "0ec76ba57da8d2e51fc0b8ccbcd7ba82f367cdb2",
+    "runtime": "Node v22.19.0",
+    "command": "node tools/eval-memory-retrieval-round35-hard-challenge.mjs",
+    "comparison": "Fixed-clock synthetic store and manually labeled cases; fixture committed before first scorer output; no live provider, network, persistence or user data."
+  },
+  "result": {
+    "fixture": "synthetic-memory-retrieval-round35-hard-challenge",
+    "fixtureVersion": 1,
+    "heldOut": true,
+    "syntheticOnly": true,
+    "facts": 24,
+    "queries": 36,
+    "queryMix": {
+      "positiveParaphrases": 24,
+      "explicitNegatives": 12,
+      "positiveChallengeCounts": {
+        "long_query": 6,
+        "typo": 6,
+        "mixed_topic": 6,
+        "near_duplicate": 6
+      }
+    },
+    "baseline": {
+      "implementation": "Current MemoryStore.query",
+      "positive": {
+        "recallAt1": {
+          "hits": 22,
+          "total": 24,
+          "rate": 0.9167
+        },
+        "meanReciprocalRank": 0.9583
+      },
+      "positiveByChallenge": {
+        "long_query": {
+          "recallAt1": {
+            "hits": 5,
+            "total": 6,
+            "rate": 0.8333
+          },
+          "meanReciprocalRank": 0.9167
+        },
+        "typo": {
+          "recallAt1": {
+            "hits": 6,
+            "total": 6,
+            "rate": 1
+          },
+          "meanReciprocalRank": 1
+        },
+        "mixed_topic": {
+          "recallAt1": {
+            "hits": 6,
+            "total": 6,
+            "rate": 1
+          },
+          "meanReciprocalRank": 1
+        },
+        "near_duplicate": {
+          "recallAt1": {
+            "hits": 5,
+            "total": 6,
+            "rate": 0.8333
+          },
+          "meanReciprocalRank": 0.9167
+        }
+      },
+      "negative": {
+        "falsePositives": {
+          "hits": 12,
+          "total": 12,
+          "rate": 1
+        },
+        "abstentions": {
+          "hits": 0,
+          "total": 12,
+          "rate": 0
+        }
+      },
+      "results": [
+        {
+          "id": "long-01",
+          "challenge": "long_query",
+          "query": "While topping off the reef tank before the weekend, I checked the temperature, adjusted the blue lighting schedule, and copied the refractometer notes. I am not asking for the weekly 35 ppt calibration reference; at 25 C, what specific-gravity reading should the water itself be kept at?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_specific_gravity_target",
+          "rank": 1,
+          "topKey": "reef_specific_gravity_target"
+        },
+        {
+          "id": "long-02",
+          "challenge": "long_query",
+          "query": "On the day I am planning a calm-morning colony inspection, the entrance reducer and smoker are also on my checklist. Setting those aside, what exact time window did I record for inspecting colonies when the weather is calm?",
+          "kind": "paraphrase",
+          "expectedKey": "apiary_inspection_weather_window",
+          "rank": 1,
+          "topKey": "apiary_inspection_weather_window"
+        },
+        {
+          "id": "long-03",
+          "challenge": "long_query",
+          "query": "For a field-log session with the portable loop, I have the 8.219 MHz weather fax and the SMA feed written elsewhere in the notebook. I only need the transmit output ceiling for the portable rig, in watts; what limit did I record?",
+          "kind": "paraphrase",
+          "expectedKey": "shortwave_portable_output_ceiling",
+          "rank": 1,
+          "topKey": "shortwave_portable_output_ceiling"
+        },
+        {
+          "id": "long-04",
+          "challenge": "long_query",
+          "query": "During a small pocket-atlas binding, I need to separate the sewing material from the press setup and board thickness. What exact linen thread size did I write down for stitching the signatures, including its slash notation?",
+          "kind": "paraphrase",
+          "expectedKey": "bookbinding_signature_thread_spec",
+          "rank": 1,
+          "topKey": "bookbinding_signature_thread_spec"
+        },
+        {
+          "id": "long-05",
+          "challenge": "long_query",
+          "query": "The feeding pause, return pump, and skimmer all appear in my aquarium notes, and I am trying not to confuse the eight-minute pump pause with cleaning. How often did I schedule rinsing the protein-skimmer cup?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_skimmer_cup_rinse_interval",
+          "rank": 2,
+          "topKey": "reef_return_pump_feed_pause"
+        },
+        {
+          "id": "long-06",
+          "challenge": "long_query",
+          "query": "When I use the sticky board for colony monitoring, I sometimes record entrance width and queen-release delays on the same page. For the mite-drop reading specifically, how long should the board stay in place before I count?",
+          "kind": "paraphrase",
+          "expectedKey": "apiary_varroa_board_count_window",
+          "rank": 1,
+          "topKey": "apiary_varroa_board_count_window"
+        },
+        {
+          "id": "typo-01",
+          "challenge": "typo",
+          "query": "How often do I calibarte the reef refractomter, and what ppt reference liquid did I record?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_refractometer_standard",
+          "rank": 1,
+          "topKey": "reef_refractometer_standard"
+        },
+        {
+          "id": "typo-02",
+          "challenge": "typo",
+          "query": "What dry twigs did I choose as smkoer fuel for the apiary?",
+          "kind": "paraphrase",
+          "expectedKey": "apiary_smoker_fuel",
+          "rank": 1,
+          "topKey": "apiary_smoker_fuel"
+        },
+        {
+          "id": "typo-03",
+          "challenge": "typo",
+          "query": "What wrods-per-minuet speed is my shortwave Morse warm-up supposed to start at?",
+          "kind": "paraphrase",
+          "expectedKey": "shortwave_morse_warmup_speed",
+          "rank": 1,
+          "topKey": "shortwave_morse_warmup_speed"
+        },
+        {
+          "id": "typo-04",
+          "challenge": "typo",
+          "query": "How far outsde the textblock edge do I creese the endpapper?",
+          "kind": "paraphrase",
+          "expectedKey": "bookbinding_endpaper_fold_offset",
+          "rank": 1,
+          "topKey": "bookbinding_endpaper_fold_offset"
+        },
+        {
+          "id": "typo-05",
+          "challenge": "typo",
+          "query": "What capacitence does the air-variabl capcitor need for my loop aerial?",
+          "kind": "paraphrase",
+          "expectedKey": "shortwave_loop_tuning_capacitance",
+          "rank": 1,
+          "topKey": "shortwave_loop_tuning_capacitance"
+        },
+        {
+          "id": "typo-06",
+          "challenge": "typo",
+          "query": "What colur of paint do I put on a queeen introduced from the 2026 crop?",
+          "kind": "paraphrase",
+          "expectedKey": "apiary_queen_2026_mark_color",
+          "rank": 1,
+          "topKey": "apiary_queen_2026_mark_color"
+        },
+        {
+          "id": "mixed-01",
+          "challenge": "mixed_topic",
+          "query": "The apiary log says the entrance gap is 8 mm; for the reef tank, how many minutes do I pause the return pump while feeding?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_return_pump_feed_pause",
+          "rank": 1,
+          "topKey": "reef_return_pump_feed_pause",
+          "distractorKey": "apiary_winter_entrance_reducer_gap"
+        },
+        {
+          "id": "mixed-02",
+          "challenge": "mixed_topic",
+          "query": "The reef notes mention 1.025 specific gravity; in bookbinding, what is the wheat-paste-to-water mix ratio by weight?",
+          "kind": "paraphrase",
+          "expectedKey": "bookbinding_wheat_paste_ratio",
+          "rank": 1,
+          "topKey": "bookbinding_wheat_paste_ratio",
+          "distractorKey": "reef_specific_gravity_target"
+        },
+        {
+          "id": "mixed-03",
+          "challenge": "mixed_topic",
+          "query": "Between bee inspections and the radio log, what frequency in MHz do I monitor for the coastal weather-fax station?",
+          "kind": "paraphrase",
+          "expectedKey": "shortwave_weather_fax_frequency",
+          "rank": 1,
+          "topKey": "shortwave_weather_fax_frequency",
+          "distractorKey": "apiary_inspection_weather_window"
+        },
+        {
+          "id": "mixed-04",
+          "challenge": "mixed_topic",
+          "query": "The bookbinding notes mention a 2 mm fold offset; in the apiary, what gap should I set on the entrance reducer before frost?",
+          "kind": "paraphrase",
+          "expectedKey": "apiary_winter_entrance_reducer_gap",
+          "rank": 1,
+          "topKey": "apiary_winter_entrance_reducer_gap",
+          "distractorKey": "bookbinding_endpaper_fold_offset"
+        },
+        {
+          "id": "mixed-05",
+          "challenge": "mixed_topic",
+          "query": "The shortwave notebook has a coastal station at 8.219 MHz; separately, what time do the reef blue LEDs start fading in the evening?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_blue_dusk_at",
+          "rank": 1,
+          "topKey": "reef_blue_dusk_at",
+          "distractorKey": "shortwave_weather_fax_frequency"
+        },
+        {
+          "id": "mixed-06",
+          "challenge": "mixed_topic",
+          "query": "The apiary uses a sticky board for mite counts; for pocket atlases, what thickness binder's board should I use?",
+          "kind": "paraphrase",
+          "expectedKey": "bookbinding_cover_board_thickness",
+          "rank": 1,
+          "topKey": "bookbinding_cover_board_thickness",
+          "distractorKey": "apiary_varroa_board_count_window"
+        },
+        {
+          "id": "near-01",
+          "challenge": "near_duplicate",
+          "query": "What time does the blue LED ramp begin in the reef tank, rather than when the blue phase fades down?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_blue_dawn_at",
+          "rank": 1,
+          "topKey": "reef_blue_dawn_at",
+          "contrastKey": "reef_blue_dusk_at"
+        },
+        {
+          "id": "near-02",
+          "challenge": "near_duplicate",
+          "query": "When do the reef tank's blue LEDs begin fading at night, not the morning ramp start?",
+          "kind": "paraphrase",
+          "expectedKey": "reef_blue_dusk_at",
+          "rank": 1,
+          "topKey": "reef_blue_dusk_at",
+          "contrastKey": "reef_blue_dawn_at"
+        },
+        {
+          "id": "near-03",
+          "challenge": "near_duplicate",
+          "query": "What physical diameter is recorded for the indoor loop antenna, rather than the tuning capacitor's pF value?",
+          "kind": "paraphrase",
+          "expectedKey": "shortwave_loop_antenna_diameter",
+          "rank": 2,
+          "topKey": "shortwave_loop_tuning_capacitance",
+          "contrastKey": "shortwave_loop_tuning_capacitance"
+        },
+        {
+          "id": "near-04",
+          "challenge": "near_duplicate",
+          "query": "What capacitance rating should the air-variable tuning capacitor have for the indoor loop, not the antenna's measured diameter?",
+          "kind": "paraphrase",
+          "expectedKey": "shortwave_loop_tuning_capacitance",
+          "rank": 1,
+          "topKey": "shortwave_loop_tuning_capacitance",
+          "contrastKey": "shortwave_loop_antenna_diameter"
+        },
+        {
+          "id": "near-05",
+          "challenge": "near_duplicate",
+          "query": "What pressure, expressed in bar, is the finishing press set to for spine lining, as opposed to the dwell time?",
+          "kind": "paraphrase",
+          "expectedKey": "bookbinding_spine_press_pressure",
+          "rank": 1,
+          "topKey": "bookbinding_spine_press_pressure",
+          "contrastKey": "bookbinding_spine_press_dwell"
+        },
+        {
+          "id": "near-06",
+          "challenge": "near_duplicate",
+          "query": "How many minutes should the text block remain under the finishing press after glue-up, rather than the pressure setting?",
+          "kind": "paraphrase",
+          "expectedKey": "bookbinding_spine_press_dwell",
+          "rank": 1,
+          "topKey": "bookbinding_spine_press_dwell",
+          "contrastKey": "bookbinding_spine_press_pressure"
+        },
+        {
+          "id": "neg-01",
+          "challenge": "hard_negative",
+          "query": "Which manufacturer made the protein-skimmer pump in the reef tank?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "reef_skimmer_cup_rinse_interval",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-02",
+          "challenge": "hard_negative",
+          "query": "On what calendar date was the refractometer last calibrated?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "reef_refractometer_standard",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-03",
+          "challenge": "hard_negative",
+          "query": "What is the name of the beekeeper who bred the marked queen?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "apiary_queen_2026_mark_color",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-04",
+          "challenge": "hard_negative",
+          "query": "Which colony number received the white-marked queen in 2026?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "apiary_queen_2026_mark_color",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-05",
+          "challenge": "hard_negative",
+          "query": "What operator callsign is used while monitoring the coastal weather-fax station?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "shortwave_weather_fax_frequency",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-06",
+          "challenge": "hard_negative",
+          "query": "Which battery chemistry powers the portable shortwave transmitter?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "shortwave_portable_output_ceiling",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-07",
+          "challenge": "hard_negative",
+          "query": "Which mill manufactured the linen thread for sewing signatures?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "bookbinding_signature_thread_spec",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-08",
+          "challenge": "hard_negative",
+          "query": "What leather color did I choose for the pocket atlas cover?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "bookbinding_cover_board_thickness",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-09",
+          "challenge": "hard_negative",
+          "query": "What brand and model is the blue LED fixture over the reef tank?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "reef_blue_dawn_at",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-10",
+          "challenge": "hard_negative",
+          "query": "How many mites were counted on the sticky board after 72 hours?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "apiary_varroa_board_count_window",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-11",
+          "challenge": "hard_negative",
+          "query": "How many meters of coaxial cable are attached to the SMA feed connector?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "shortwave_feed_connector_type",
+          "returnedAny": true
+        },
+        {
+          "id": "neg-12",
+          "challenge": "hard_negative",
+          "query": "How many leaves are in the pocket atlas text block?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "bookbinding_spine_press_dwell",
+          "returnedAny": true
+        }
+      ]
+    },
+    "retrievalChangeApplied": false,
+    "evaluationLimits": [
+      "All cases, facts and labels are fabricated; this is not production traffic or owner memory.",
+      "The fixture author and retrieval scorer are not independent, and there was no independent annotator or inter-rater review.",
+      "Challenge categories are manually assigned; mixed-topic cases specify one expected primary fact and a recorded distractor.",
+      "Negative false-positive rate counts any returned fact as a hit; it does not judge human relevance or answer safety.",
+      "Exact key, query, fact-value and tag reuse is checked against prior checked-in fixtures; that is not a proof of statistical independence."
+    ],
+    "noTuning": "No retrieval rules, thresholds, fixture contents or labels were changed after the first Round 35 scorer output."
+  }
+}

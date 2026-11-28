@@ -1,0 +1,934 @@
+{
+  "measuredAgainst": {
+    "implementation": "Unchanged MemoryStore.query baseline plus analysis-only abstention post-filter",
+    "scorerSourceCommit": "29011d8f8882bfca72febdbcd72a2db2ba66343f",
+    "tuningDecisionCommit": "0009e908c1033937a4ad7b2cb9f728c31c5458be",
+    "splitFreezeCommit": "16e0ddb1636e26c7921f1edcd3a02ca90a3e7b3b",
+    "sourceCommitAtValidation": "29011d8f8882bfca72febdbcd72a2db2ba66343f",
+    "splitManifestSha256": "17a19ca0b069d5f44909e6c441c067511861f15018d0db1e350dad0a3071c985",
+    "testedRule": {
+      "minTopScore": 0.1,
+      "minScoreMargin": 0.005
+    },
+    "runtime": "Node v22.19.0",
+    "validationUse": "Only frozen validation references were scored. The rule came from the committed tuning-only result and was not refit."
+  },
+  "validation": {
+    "syntheticOnly": true,
+    "fixtureCount": 3,
+    "queryCount": 46,
+    "perRound": [
+      {
+        "round": 32,
+        "queries": 10,
+        "metrics": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 4,
+                "total": 6,
+                "rate": 0.6667
+              },
+              "gated": {
+                "hits": 4,
+                "total": 6,
+                "rate": 0.6667
+              },
+              "change": {
+                "hits": 0,
+                "rate": 0
+              }
+            },
+            "gatedAbstentions": {
+              "hits": 0,
+              "total": 6,
+              "rate": 0
+            },
+            "baselineTop1HitsLost": 0
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 1,
+                "total": 4,
+                "rate": 0.25
+              },
+              "gated": {
+                "hits": 1,
+                "total": 4,
+                "rate": 0.25
+              },
+              "change": {
+                "hits": 0,
+                "rate": 0
+              }
+            },
+            "gatedFalsePositives": {
+              "hits": 3,
+              "total": 4,
+              "rate": 0.75
+            }
+          }
+        },
+        "cases": [
+          {
+            "round": 32,
+            "ref": "index:1",
+            "stratum": "paraphrase",
+            "expectedKey": "laptop_backup_schedule",
+            "baselineTopKey": "laptop_backup_schedule",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "laptop_backup_schedule",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.170933,
+            "runnerUpScore": 0.132,
+            "scoreMargin": 0.038933
+          },
+          {
+            "round": 32,
+            "ref": "index:3",
+            "stratum": "paraphrase",
+            "expectedKey": "hiking_bottle_preference",
+            "baselineTopKey": "hiking_bottle_preference",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "hiking_bottle_preference",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.1878,
+            "runnerUpScore": 0.113,
+            "scoreMargin": 0.0748
+          },
+          {
+            "round": 32,
+            "ref": "index:5",
+            "stratum": "paraphrase",
+            "expectedKey": "video_call_buffer",
+            "baselineTopKey": "video_call_buffer",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "video_call_buffer",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.234429,
+            "runnerUpScore": 0.139143,
+            "scoreMargin": 0.095286
+          },
+          {
+            "round": 32,
+            "ref": "index:7",
+            "stratum": "paraphrase",
+            "expectedKey": "pothos_shelf_location",
+            "baselineTopKey": "afternoon_chickpea_snack",
+            "baselineExpectedRank": 4,
+            "baselineAbstained": false,
+            "gatedTopKey": "afternoon_chickpea_snack",
+            "gatedExpectedRank": 4,
+            "gatedAbstained": false,
+            "topScore": 0.191171,
+            "runnerUpScore": 0.165929,
+            "scoreMargin": 0.025242
+          },
+          {
+            "round": 32,
+            "ref": "index:9",
+            "stratum": "paraphrase",
+            "expectedKey": "task_summary_fields",
+            "baselineTopKey": "task_summary_fields",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "task_summary_fields",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.11905,
+            "runnerUpScore": 0.107,
+            "scoreMargin": 0.01205
+          },
+          {
+            "round": 32,
+            "ref": "index:11",
+            "stratum": "paraphrase",
+            "expectedKey": "afternoon_chickpea_snack",
+            "baselineTopKey": "video_call_buffer",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "video_call_buffer",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.113,
+            "runnerUpScore": 0.0878,
+            "scoreMargin": 0.0252
+          },
+          {
+            "round": 32,
+            "ref": "index:13",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "video_call_buffer",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "video_call_buffer",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.355857,
+            "runnerUpScore": 0.296286,
+            "scoreMargin": 0.059571
+          },
+          {
+            "round": 32,
+            "ref": "index:15",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "overnight_train_bag",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "overnight_train_bag",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.638,
+            "runnerUpScore": 0.482,
+            "scoreMargin": 0.156
+          },
+          {
+            "round": 32,
+            "ref": "index:17",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "family_photo_export",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "family_photo_export",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.223217,
+            "runnerUpScore": 0.157,
+            "scoreMargin": 0.066217
+          },
+          {
+            "round": 32,
+            "ref": "index:19",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": null,
+            "baselineExpectedRank": null,
+            "baselineAbstained": true,
+            "gatedTopKey": null,
+            "gatedExpectedRank": null,
+            "gatedAbstained": true,
+            "topScore": 0,
+            "runnerUpScore": 0,
+            "scoreMargin": 0
+          }
+        ]
+      },
+      {
+        "round": 34,
+        "queries": 18,
+        "metrics": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1
+              },
+              "gated": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "change": {
+                "hits": -1,
+                "rate": -0.0833
+              }
+            },
+            "gatedAbstentions": {
+              "hits": 1,
+              "total": 12,
+              "rate": 0.0833
+            },
+            "baselineTop1HitsLost": 1
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "gated": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "change": {
+                "hits": 0,
+                "rate": 0
+              }
+            },
+            "gatedFalsePositives": {
+              "hits": 6,
+              "total": 6,
+              "rate": 1
+            }
+          }
+        },
+        "cases": [
+          {
+            "round": 34,
+            "ref": "index:1",
+            "stratum": "paraphrase",
+            "expectedKey": "glaze_tile_labels",
+            "baselineTopKey": "glaze_tile_labels",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "glaze_tile_labels",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.289883,
+            "runnerUpScore": 0.1126,
+            "scoreMargin": 0.177283
+          },
+          {
+            "round": 34,
+            "ref": "index:3",
+            "stratum": "paraphrase",
+            "expectedKey": "lunar_eyepiece",
+            "baselineTopKey": "lunar_eyepiece",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": null,
+            "gatedExpectedRank": null,
+            "gatedAbstained": true,
+            "topScore": 0.0878,
+            "runnerUpScore": 0.0878,
+            "scoreMargin": 0
+          },
+          {
+            "round": 34,
+            "ref": "index:5",
+            "stratum": "paraphrase",
+            "expectedKey": "red_star_charts",
+            "baselineTopKey": "red_star_charts",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "red_star_charts",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.49385,
+            "runnerUpScore": 0.0962,
+            "scoreMargin": 0.39765
+          },
+          {
+            "round": 34,
+            "ref": "index:7",
+            "stratum": "paraphrase",
+            "expectedKey": "cotton_swatch_blocking",
+            "baselineTopKey": "cotton_swatch_blocking",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "cotton_swatch_blocking",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.277086,
+            "runnerUpScore": 0.106914,
+            "scoreMargin": 0.170172
+          },
+          {
+            "round": 34,
+            "ref": "index:9",
+            "stratum": "paraphrase",
+            "expectedKey": "walnut_shelf_finish",
+            "baselineTopKey": "walnut_shelf_finish",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "walnut_shelf_finish",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.4835,
+            "runnerUpScore": 0.1712,
+            "scoreMargin": 0.3123
+          },
+          {
+            "round": 34,
+            "ref": "index:11",
+            "stratum": "paraphrase",
+            "expectedKey": "maple_sanding_limit",
+            "baselineTopKey": "maple_sanding_limit",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "maple_sanding_limit",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.5112,
+            "runnerUpScore": 0.141,
+            "scoreMargin": 0.3702
+          },
+          {
+            "round": 34,
+            "ref": "index:13",
+            "stratum": "paraphrase",
+            "expectedKey": "coin_grade_reference",
+            "baselineTopKey": "coin_grade_reference",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "coin_grade_reference",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.27725,
+            "runnerUpScore": 0.16905,
+            "scoreMargin": 0.1082
+          },
+          {
+            "round": 34,
+            "ref": "index:15",
+            "stratum": "paraphrase",
+            "expectedKey": "modular_origami_paper",
+            "baselineTopKey": "modular_origami_paper",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "modular_origami_paper",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.428343,
+            "runnerUpScore": 0.146529,
+            "scoreMargin": 0.281814
+          },
+          {
+            "round": 34,
+            "ref": "index:17",
+            "stratum": "paraphrase",
+            "expectedKey": "patterned_sheet_storage",
+            "baselineTopKey": "patterned_sheet_storage",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "patterned_sheet_storage",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.2385,
+            "runnerUpScore": 0.1412,
+            "scoreMargin": 0.0973
+          },
+          {
+            "round": 34,
+            "ref": "index:19",
+            "stratum": "paraphrase",
+            "expectedKey": "rapid_time_control",
+            "baselineTopKey": "rapid_time_control",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "rapid_time_control",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.835486,
+            "runnerUpScore": 0.1628,
+            "scoreMargin": 0.672686
+          },
+          {
+            "round": 34,
+            "ref": "index:21",
+            "stratum": "paraphrase",
+            "expectedKey": "agate_tumbling_cycle",
+            "baselineTopKey": "agate_tumbling_cycle",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "agate_tumbling_cycle",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.362667,
+            "runnerUpScore": 0.12725,
+            "scoreMargin": 0.235417
+          },
+          {
+            "round": 34,
+            "ref": "index:23",
+            "stratum": "paraphrase",
+            "expectedKey": "mohs_field_kit",
+            "baselineTopKey": "mohs_field_kit",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "mohs_field_kit",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.242629,
+            "runnerUpScore": 0.134229,
+            "scoreMargin": 0.1084
+          },
+          {
+            "round": 34,
+            "ref": "index:25",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "chess_opening_notebook",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "chess_opening_notebook",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.2001,
+            "runnerUpScore": 0.1912,
+            "scoreMargin": 0.0089
+          },
+          {
+            "round": 34,
+            "ref": "index:27",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "meteor_watch_site",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "meteor_watch_site",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.4812,
+            "runnerUpScore": 0.2228,
+            "scoreMargin": 0.2584
+          },
+          {
+            "round": 34,
+            "ref": "index:29",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "cotton_swatch_blocking",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "cotton_swatch_blocking",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.3253,
+            "runnerUpScore": 0.255375,
+            "scoreMargin": 0.069925
+          },
+          {
+            "round": 34,
+            "ref": "index:31",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "dovetail_repair_adhesive",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "dovetail_repair_adhesive",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.1626,
+            "runnerUpScore": 0.0962,
+            "scoreMargin": 0.0664
+          },
+          {
+            "round": 34,
+            "ref": "index:33",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "modular_origami_paper",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "modular_origami_paper",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.4212,
+            "runnerUpScore": 0.1626,
+            "scoreMargin": 0.2586
+          },
+          {
+            "round": 34,
+            "ref": "index:35",
+            "stratum": "negative",
+            "expectedKey": null,
+            "baselineTopKey": "agate_tumbling_cycle",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "agate_tumbling_cycle",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.437667,
+            "runnerUpScore": 0,
+            "scoreMargin": 0.437667
+          }
+        ]
+      },
+      {
+        "round": 35,
+        "queries": 18,
+        "metrics": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "gated": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "change": {
+                "hits": 0,
+                "rate": 0
+              }
+            },
+            "gatedAbstentions": {
+              "hits": 0,
+              "total": 12,
+              "rate": 0
+            },
+            "baselineTop1HitsLost": 0
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "gated": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "change": {
+                "hits": 0,
+                "rate": 0
+              }
+            },
+            "gatedFalsePositives": {
+              "hits": 6,
+              "total": 6,
+              "rate": 1
+            }
+          }
+        },
+        "cases": [
+          {
+            "round": 35,
+            "ref": "long-02",
+            "stratum": "long_query",
+            "expectedKey": "apiary_inspection_weather_window",
+            "baselineTopKey": "apiary_inspection_weather_window",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "apiary_inspection_weather_window",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.274641,
+            "runnerUpScore": 0.148873,
+            "scoreMargin": 0.125768
+          },
+          {
+            "round": 35,
+            "ref": "long-04",
+            "stratum": "long_query",
+            "expectedKey": "bookbinding_signature_thread_spec",
+            "baselineTopKey": "bookbinding_signature_thread_spec",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "bookbinding_signature_thread_spec",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.215283,
+            "runnerUpScore": 0.1964,
+            "scoreMargin": 0.018883
+          },
+          {
+            "round": 35,
+            "ref": "long-06",
+            "stratum": "long_query",
+            "expectedKey": "apiary_varroa_board_count_window",
+            "baselineTopKey": "apiary_varroa_board_count_window",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "apiary_varroa_board_count_window",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.223804,
+            "runnerUpScore": 0.169317,
+            "scoreMargin": 0.054487
+          },
+          {
+            "round": 35,
+            "ref": "typo-01",
+            "stratum": "typo",
+            "expectedKey": "reef_refractometer_standard",
+            "baselineTopKey": "reef_refractometer_standard",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "reef_refractometer_standard",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.2882,
+            "runnerUpScore": 0.1472,
+            "scoreMargin": 0.141
+          },
+          {
+            "round": 35,
+            "ref": "typo-03",
+            "stratum": "typo",
+            "expectedKey": "shortwave_morse_warmup_speed",
+            "baselineTopKey": "shortwave_morse_warmup_speed",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "shortwave_morse_warmup_speed",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.58135,
+            "runnerUpScore": 0.1218,
+            "scoreMargin": 0.45955
+          },
+          {
+            "round": 35,
+            "ref": "typo-06",
+            "stratum": "typo",
+            "expectedKey": "apiary_queen_2026_mark_color",
+            "baselineTopKey": "apiary_queen_2026_mark_color",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "apiary_queen_2026_mark_color",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.285286,
+            "runnerUpScore": 0,
+            "scoreMargin": 0.285286
+          },
+          {
+            "round": 35,
+            "ref": "mixed-02",
+            "stratum": "mixed_topic",
+            "expectedKey": "bookbinding_wheat_paste_ratio",
+            "baselineTopKey": "bookbinding_wheat_paste_ratio",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "bookbinding_wheat_paste_ratio",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.5378,
+            "runnerUpScore": 0.379343,
+            "scoreMargin": 0.158457
+          },
+          {
+            "round": 35,
+            "ref": "mixed-04",
+            "stratum": "mixed_topic",
+            "expectedKey": "apiary_winter_entrance_reducer_gap",
+            "baselineTopKey": "apiary_winter_entrance_reducer_gap",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "apiary_winter_entrance_reducer_gap",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.518267,
+            "runnerUpScore": 0.301,
+            "scoreMargin": 0.217267
+          },
+          {
+            "round": 35,
+            "ref": "mixed-05",
+            "stratum": "mixed_topic",
+            "expectedKey": "reef_blue_dusk_at",
+            "baselineTopKey": "reef_blue_dusk_at",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "reef_blue_dusk_at",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.2916,
+            "runnerUpScore": 0.279467,
+            "scoreMargin": 0.012133
+          },
+          {
+            "round": 35,
+            "ref": "near-02",
+            "stratum": "near_duplicate",
+            "expectedKey": "reef_blue_dusk_at",
+            "baselineTopKey": "reef_blue_dusk_at",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "reef_blue_dusk_at",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.417433,
+            "runnerUpScore": 0.400767,
+            "scoreMargin": 0.016666
+          },
+          {
+            "round": 35,
+            "ref": "near-03",
+            "stratum": "near_duplicate",
+            "expectedKey": "shortwave_loop_antenna_diameter",
+            "baselineTopKey": "shortwave_loop_tuning_capacitance",
+            "baselineExpectedRank": 2,
+            "baselineAbstained": false,
+            "gatedTopKey": "shortwave_loop_tuning_capacitance",
+            "gatedExpectedRank": 2,
+            "gatedAbstained": false,
+            "topScore": 0.413067,
+            "runnerUpScore": 0.388067,
+            "scoreMargin": 0.025
+          },
+          {
+            "round": 35,
+            "ref": "near-06",
+            "stratum": "near_duplicate",
+            "expectedKey": "bookbinding_spine_press_dwell",
+            "baselineTopKey": "bookbinding_spine_press_dwell",
+            "baselineExpectedRank": 1,
+            "baselineAbstained": false,
+            "gatedTopKey": "bookbinding_spine_press_dwell",
+            "gatedExpectedRank": 1,
+            "gatedAbstained": false,
+            "topScore": 0.355133,
+            "runnerUpScore": 0.255133,
+            "scoreMargin": 0.1
+          },
+          {
+            "round": 35,
+            "ref": "neg-02",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "baselineTopKey": "reef_refractometer_standard",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "reef_refractometer_standard",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.3832,
+            "runnerUpScore": 0,
+            "scoreMargin": 0.3832
+          },
+          {
+            "round": 35,
+            "ref": "neg-04",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "baselineTopKey": "apiary_queen_2026_mark_color",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "apiary_queen_2026_mark_color",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.621,
+            "runnerUpScore": 0.307114,
+            "scoreMargin": 0.313886
+          },
+          {
+            "round": 35,
+            "ref": "neg-06",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "baselineTopKey": "shortwave_portable_output_ceiling",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "shortwave_portable_output_ceiling",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.5218,
+            "runnerUpScore": 0.287667,
+            "scoreMargin": 0.234133
+          },
+          {
+            "round": 35,
+            "ref": "neg-08",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "baselineTopKey": "bookbinding_cover_board_thickness",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "bookbinding_cover_board_thickness",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.363067,
+            "runnerUpScore": 0.187667,
+            "scoreMargin": 0.1754
+          },
+          {
+            "round": 35,
+            "ref": "neg-10",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "baselineTopKey": "apiary_varroa_board_count_window",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "apiary_varroa_board_count_window",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.679013,
+            "runnerUpScore": 0.1964,
+            "scoreMargin": 0.482613
+          },
+          {
+            "round": 35,
+            "ref": "neg-12",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "baselineTopKey": "bookbinding_spine_press_dwell",
+            "baselineExpectedRank": null,
+            "baselineAbstained": false,
+            "gatedTopKey": "bookbinding_spine_press_dwell",
+            "gatedExpectedRank": null,
+            "gatedAbstained": false,
+            "topScore": 0.2968,
+            "runnerUpScore": 0.221,
+            "scoreMargin": 0.0758
+          }
+        ]
+      }
+    ],
+    "aggregate": {
+      "positive": {
+        "recallAt1": {
+          "baseline": {
+            "hits": 27,
+            "total": 30,
+            "rate": 0.9
+          },
+          "gated": {
+            "hits": 26,
+            "total": 30,
+            "rate": 0.8667
+          },
+          "change": {
+            "hits": -1,
+            "rate": -0.0333
+          }
+        },
+        "gatedAbstentions": {
+          "hits": 1,
+          "total": 30,
+          "rate": 0.0333
+        },
+        "baselineTop1HitsLost": 1
+      },
+      "negative": {
+        "abstentions": {
+          "baseline": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "gated": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "change": {
+            "hits": 0,
+            "rate": 0
+          }
+        },
+        "gatedFalsePositives": {
+          "hits": 15,
+          "total": 16,
+          "rate": 0.9375
+        }
+      }
+    },
+    "disposition": "Rejected; no validation abstention gain and positive Recall@1 fell. No production rule or config change was shipped.",
+    "limits": [
+      "The validation half contains 30 positive and 16 negative queries across three manually authored synthetic sets; this is small evidence, not production validation.",
+      "The tuning and validation halves share each fixture's synthetic facts; query cases are disjoint, with repeated positive targets kept on one split side.",
+      "The combinedScore scale is lexical and not calibrated as a probability. This candidate was evaluated offline and is not enabled in MemoryStore.",
+      "Query text, facts and no-answer labels are fabricated; no independent annotator or inter-rater review was available."
+    ]
+  }
+}

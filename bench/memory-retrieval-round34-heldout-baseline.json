@@ -1,0 +1,320 @@
+{
+  "measuredAgainst": {
+    "implementation": "Current MemoryStore.query scoring before any Round 34 retrieval change",
+    "sourceCommit": "8d06836dd05e55b6540445e6614997f686146867",
+    "fixtureFreezeCommit": "7fdbd21e8df6aa788041f417f12ca94f26b31f9e",
+    "runtime": "Node v22.19.0",
+    "command": "node tools/eval-memory-retrieval-round34-heldout.mjs",
+    "comparison": "One fixed-clock synthetic store and the frozen Round 34 labels; baseline captured before any Round 34 retrieval change. No network, persistence or live-provider I/O."
+  },
+  "result": {
+    "fixture": "synthetic-memory-retrieval-round34-held-out-craft-science-collections",
+    "fixtureVersion": 1,
+    "heldOut": true,
+    "syntheticOnly": true,
+    "facts": 24,
+    "queries": 36,
+    "queryMix": {
+      "positiveParaphrases": 24,
+      "explicitNegatives": 12
+    },
+    "baseline": {
+      "implementation": "Current MemoryStore.query",
+      "positive": {
+        "recallAt1": {
+          "hits": 24,
+          "total": 24,
+          "rate": 1
+        },
+        "meanReciprocalRank": 1
+      },
+      "negative": {
+        "falsePositives": {
+          "hits": 11,
+          "total": 12,
+          "rate": 0.9167
+        },
+        "abstentions": {
+          "hits": 1,
+          "total": 12,
+          "rate": 0.0833
+        }
+      },
+      "results": [
+        {
+          "query": "What slow firing schedule do I prefer for bisque ware?",
+          "kind": "paraphrase",
+          "expectedKey": "bisque_firing_ramp",
+          "rank": 1,
+          "topKey": "bisque_firing_ramp"
+        },
+        {
+          "query": "Where should I write identifiers on the ceramic glaze samples?",
+          "kind": "paraphrase",
+          "expectedKey": "glaze_tile_labels",
+          "rank": 1,
+          "topKey": "glaze_tile_labels"
+        },
+        {
+          "query": "At what dryness stage should I knead reclaimed clay?",
+          "kind": "paraphrase",
+          "expectedKey": "reclaim_clay_stage",
+          "rank": 1,
+          "topKey": "reclaim_clay_stage"
+        },
+        {
+          "query": "Which ocular lens gives the broad view of the moon?",
+          "kind": "paraphrase",
+          "expectedKey": "lunar_eyepiece",
+          "rank": 1,
+          "topKey": "lunar_eyepiece"
+        },
+        {
+          "query": "At what hour should I head out to see meteors?",
+          "kind": "paraphrase",
+          "expectedKey": "meteor_watch_site",
+          "rank": 1,
+          "topKey": "meteor_watch_site"
+        },
+        {
+          "query": "Which chart color helps preserve night vision?",
+          "kind": "paraphrase",
+          "expectedKey": "red_star_charts",
+          "rank": 1,
+          "topKey": "red_star_charts"
+        },
+        {
+          "query": "What needle size goes with the ribbed wool hat?",
+          "kind": "paraphrase",
+          "expectedKey": "ribbed_hat_needles",
+          "rank": 1,
+          "topKey": "ribbed_hat_needles"
+        },
+        {
+          "query": "How should I dry the cotton test square without distorting it?",
+          "kind": "paraphrase",
+          "expectedKey": "cotton_swatch_blocking",
+          "rank": 1,
+          "topKey": "cotton_swatch_blocking"
+        },
+        {
+          "query": "What kind of bag keeps wool yarn ventilated?",
+          "kind": "paraphrase",
+          "expectedKey": "wool_skein_storage",
+          "rank": 1,
+          "topKey": "wool_skein_storage"
+        },
+        {
+          "query": "How do I protect the walnut shelving with oil?",
+          "kind": "paraphrase",
+          "expectedKey": "walnut_shelf_finish",
+          "rank": 1,
+          "topKey": "walnut_shelf_finish"
+        },
+        {
+          "query": "What adhesive did I choose for the small dovetail repair?",
+          "kind": "paraphrase",
+          "expectedKey": "dovetail_repair_adhesive",
+          "rank": 1,
+          "topKey": "dovetail_repair_adhesive"
+        },
+        {
+          "query": "When do I stop smoothing maple before coating it?",
+          "kind": "paraphrase",
+          "expectedKey": "maple_sanding_limit",
+          "rank": 1,
+          "topKey": "maple_sanding_limit"
+        },
+        {
+          "query": "What capsule material should I use for the silver coin collection?",
+          "kind": "paraphrase",
+          "expectedKey": "coin_capsule_material",
+          "rank": 1,
+          "topKey": "coin_capsule_material"
+        },
+        {
+          "query": "Under what lighting should I assess a coin’s condition?",
+          "kind": "paraphrase",
+          "expectedKey": "coin_grade_reference",
+          "rank": 1,
+          "topKey": "coin_grade_reference"
+        },
+        {
+          "query": "What kind of protective flip is safe for the copper pieces?",
+          "kind": "paraphrase",
+          "expectedKey": "coin_album_storage",
+          "rank": 1,
+          "topKey": "coin_album_storage"
+        },
+        {
+          "query": "What weight of Japanese paper suits folded modular stars?",
+          "kind": "paraphrase",
+          "expectedKey": "modular_origami_paper",
+          "rank": 1,
+          "topKey": "modular_origami_paper"
+        },
+        {
+          "query": "What tool makes long valley creases crisp?",
+          "kind": "paraphrase",
+          "expectedKey": "origami_crease_tool",
+          "rank": 1,
+          "topKey": "origami_crease_tool"
+        },
+        {
+          "query": "How should I keep decorative sheets from curling?",
+          "kind": "paraphrase",
+          "expectedKey": "patterned_sheet_storage",
+          "rank": 1,
+          "topKey": "patterned_sheet_storage"
+        },
+        {
+          "query": "How should I record branches in my opening preparation?",
+          "kind": "paraphrase",
+          "expectedKey": "chess_opening_notebook",
+          "rank": 1,
+          "topKey": "chess_opening_notebook"
+        },
+        {
+          "query": "Which time control should I choose for a weekend rapid game?",
+          "kind": "paraphrase",
+          "expectedKey": "rapid_time_control",
+          "rank": 1,
+          "topKey": "rapid_time_control"
+        },
+        {
+          "query": "How long should I review rook endings on a real board?",
+          "kind": "paraphrase",
+          "expectedKey": "rook_endgame_study",
+          "rank": 1,
+          "topKey": "rook_endgame_study"
+        },
+        {
+          "query": "How many stages does my agate polishing process use?",
+          "kind": "paraphrase",
+          "expectedKey": "agate_tumbling_cycle",
+          "rank": 1,
+          "topKey": "agate_tumbling_cycle"
+        },
+        {
+          "query": "What information should be on each mineral specimen tag?",
+          "kind": "paraphrase",
+          "expectedKey": "mineral_label_details",
+          "rank": 1,
+          "topKey": "mineral_label_details"
+        },
+        {
+          "query": "Which hardness scale and tool set do I carry when collecting rocks?",
+          "kind": "paraphrase",
+          "expectedKey": "mohs_field_kit",
+          "rank": 1,
+          "topKey": "mohs_field_kit"
+        },
+        {
+          "query": "Which brand makes the thermocouple fitted to my kiln?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "bisque_firing_ramp",
+          "returnedAny": true
+        },
+        {
+          "query": "On what calendar date did I book the pottery firing?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "chess_opening_notebook",
+          "returnedAny": true
+        },
+        {
+          "query": "What is the telescope manufacturer's name?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "mineral_label_details",
+          "returnedAny": true
+        },
+        {
+          "query": "At what compass bearing is the meadow where I watch meteors?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "meteor_watch_site",
+          "returnedAny": true
+        },
+        {
+          "query": "Which wool brand did I use for the hat?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "ribbed_hat_needles",
+          "returnedAny": true
+        },
+        {
+          "query": "What is the name of the pattern for that cotton sweater?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "cotton_swatch_blocking",
+          "returnedAny": true
+        },
+        {
+          "query": "How long are the walnut shelves?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "walnut_shelf_finish",
+          "returnedAny": true
+        },
+        {
+          "query": "How many minutes should the hide glue cure before clamping?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "dovetail_repair_adhesive",
+          "returnedAny": true
+        },
+        {
+          "query": "What is the reservation code for the marsh hide?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "dovetail_repair_adhesive",
+          "returnedAny": true
+        },
+        {
+          "query": "Which mill produced the washi paper?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "modular_origami_paper",
+          "returnedAny": true
+        },
+        {
+          "query": "What color is the iron-gall ink in the bottle?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": null,
+          "returnedAny": false
+        },
+        {
+          "query": "Which country did this agate come from?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "agate_tumbling_cycle",
+          "returnedAny": true
+        }
+      ]
+    },
+    "retrievalChangeApplied": false,
+    "evaluationLimits": [
+      "This manually authored synthetic set is a small diagnostic, not a representative sample of owner memory or production traffic.",
+      "There was no independent annotator or inter-rater agreement check for the positive paraphrases or no-answer labels.",
+      "The measurement covers lexical retrieval over one synthetic store; it does not measure end-to-end agent answers, extraction, semantic models or live services.",
+      "Negative false-positive rate counts any returned fact as a hit and does not judge whether a human could safely recognize it as irrelevant.",
+      "The integrity check confirms unique cases and no exact key, query-string or tag reuse from the prior checked-in memory fixtures; it is not a formal statistical independence proof."
+    ],
+    "noTuning": "The fixture was committed before this baseline was scored. No retrieval rule, threshold, query, fact or label was changed in response to the result."
+  }
+}

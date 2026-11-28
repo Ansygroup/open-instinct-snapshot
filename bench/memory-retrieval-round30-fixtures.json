@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "name": "synthetic-memory-context-ranking-round30",
+  "now": "2026-11-27T12:00:00.000Z",
+  "facts": [
+    {
+      "key": "peanut_allergy",
+      "category": "constraint",
+      "value": "Avoid peanuts.",
+      "confidence": 0.58,
+      "source": "conversation_inferred",
+      "tags": [
+        "dietary"
+      ]
+    },
+    {
+      "key": "event_note",
+      "category": "fact",
+      "value": "Ask whether peanuts are allowed when allergies come up.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "event"
+      ]
+    },
+    {
+      "key": "meeting_duration",
+      "category": "routine",
+      "value": "Default team meetings last thirty minutes.",
+      "confidence": 0.58,
+      "source": "conversation_inferred",
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "key": "agenda_note",
+      "category": "fact",
+      "value": "Meeting duration is shown on the agenda.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "key": "units_preference",
+      "category": "preference",
+      "value": "Use metric units when giving measurements.",
+      "confidence": 0.6,
+      "source": "conversation_inferred",
+      "tags": [
+        "format"
+      ]
+    },
+    {
+      "key": "conversion_note",
+      "category": "fact",
+      "value": "Measurement units are listed in a public tutorial.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "key": "quiet_workspace",
+      "category": "preference",
+      "value": "Prefer a calm work area for focus.",
+      "confidence": 0.58,
+      "source": "conversation_inferred",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "key": "workspace_policy",
+      "category": "fact",
+      "value": "The quiet workspace label refers to building access.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "key": "morning_brief_time",
+      "category": "routine",
+      "value": "Schedule the brief for eight.",
+      "confidence": 0.6,
+      "source": "conversation_inferred",
+      "tags": [
+        "schedule"
+      ]
+    },
+    {
+      "key": "brief_content",
+      "category": "fact",
+      "value": "Morning brief content mentions the scheduled time in its heading.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "key": "response_style",
+      "category": "preference",
+      "value": "Prefer concise plain-text responses.",
+      "confidence": 0.62,
+      "source": "conversation_inferred",
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "key": "example_note",
+      "category": "fact",
+      "value": "Concise plain text is used for the response style sample.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "example"
+      ]
+    },
+    {
+      "key": "مواعيد_العمل",
+      "category": "routine",
+      "value": "يعمل من الساعة ٨ إلى ٤ في أيام العمل.",
+      "confidence": 0.85,
+      "source": "owner_explicit",
+      "tags": [
+        "جدول"
+      ]
+    },
+    {
+      "key": "ملاحظة_تقويم",
+      "category": "fact",
+      "value": "مواعيد العمل تظهر في ملاحظة التقويم حول ٨ و٤.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "تقويم"
+      ]
+    },
+    {
+      "key": "seat_preference",
+      "category": "preference",
+      "value": "Prefer an aisle seat on overnight flights.",
+      "confidence": 0.58,
+      "source": "conversation_inferred",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "booking_note",
+      "category": "fact",
+      "value": "The seat preference appears on the flights booking confirmation.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "key": "coffee_order",
+      "category": "preference",
+      "value": "Prefer a small coffee before the morning commute.",
+      "confidence": 0.6,
+      "source": "conversation_inferred",
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "key": "cafe_article",
+      "category": "fact",
+      "value": "A small coffee before the morning commute is mentioned in a cafe article.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "key": "project_update_format",
+      "category": "preference",
+      "value": "Keep project updates in a short bullet list.",
+      "confidence": 0.58,
+      "source": "conversation_inferred",
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "key": "template_note",
+      "category": "fact",
+      "value": "Short bullet lists are used in the project updates template.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "key": "update_preference_language",
+      "category": "preference",
+      "value": "Send short updates in Arabic.",
+      "confidence": 0.6,
+      "source": "conversation_inferred",
+      "tags": [
+        "communication"
+      ]
+    },
+    {
+      "key": "localization_note",
+      "category": "fact",
+      "value": "The preference for short updates in Arabic is noted in a localization report.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "key": "commute_mode",
+      "category": "preference",
+      "value": "Prefer taking the subway to the office.",
+      "confidence": 0.59,
+      "source": "conversation_inferred",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "key": "subway_report",
+      "category": "fact",
+      "value": "The subway to the office was delayed according to a commute report.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "key": "bedroom_curtains",
+      "category": "preference",
+      "value": "Keep the curtains closed at night.",
+      "confidence": 0.58,
+      "source": "conversation_inferred",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "key": "curtain_catalog",
+      "category": "fact",
+      "value": "Curtains that close at night are shown in the bedroom catalog.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "key": "reminder_lead_time",
+      "category": "routine",
+      "value": "Send event reminders thirty minutes early.",
+      "confidence": 0.6,
+      "source": "conversation_inferred",
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "key": "reminder_policy",
+      "category": "fact",
+      "value": "Event reminders use thirty minutes as an example in help text.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "key": "calendar_title_style",
+      "category": "preference",
+      "value": "Use short titles for calendar events.",
+      "confidence": 0.61,
+      "source": "conversation_inferred",
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "key": "title_style_doc",
+      "category": "fact",
+      "value": "Short calendar event titles are documented in a style guide.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": [
+        "writing"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "text": "peanut allergy",
+      "expectedKey": "peanut_allergy"
+    },
+    {
+      "text": "meeting duration",
+      "expectedKey": "meeting_duration"
+    },
+    {
+      "text": "measurement units",
+      "expectedKey": "units_preference"
+    },
+    {
+      "text": "quiet workspace",
+      "expectedKey": "quiet_workspace"
+    },
+    {
+      "text": "morning brief time",
+      "expectedKey": "morning_brief_time"
+    },
+    {
+      "text": "concise response style",
+      "expectedKey": "response_style"
+    },
+    {
+      "text": "مواعيد العمل",
+      "expectedKey": "مواعيد_العمل"
+    },
+    {
+      "text": "event note",
+      "expectedKey": "event_note"
+    },
+    {
+      "text": "seat preference flights",
+      "expectedKey": "seat_preference"
+    },
+    {
+      "text": "coffee before morning commute",
+      "expectedKey": "coffee_order"
+    },
+    {
+      "text": "project updates short bullet list",
+      "expectedKey": "project_update_format"
+    },
+    {
+      "text": "preference short updates Arabic",
+      "expectedKey": "update_preference_language"
+    },
+    {
+      "text": "commute subway office",
+      "expectedKey": "commute_mode"
+    },
+    {
+      "text": "bedroom curtains closed night",
+      "expectedKey": "bedroom_curtains"
+    },
+    {
+      "text": "event reminder thirty minutes",
+      "expectedKey": "reminder_lead_time"
+    },
+    {
+      "text": "calendar event short titles",
+      "expectedKey": "calendar_title_style"
+    }
+  ]
+}

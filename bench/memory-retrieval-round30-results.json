@@ -1,0 +1,241 @@
+{
+  "measuredAgainst": {
+    "baseline": {
+      "implementation": "Round 27 MemoryStore.query scoring replay",
+      "commit": "cd34d552764db187d07cc8278e1dcc43afc7574a"
+    },
+    "current": {
+      "implementation": "Current MemoryStore.query",
+      "sourceCommit": "440850a14373de37125e65c1ab09749e0cc9463a"
+    },
+    "runtime": "Node v22.19.0",
+    "command": "node tools/eval-memory-retrieval-round30.mjs",
+    "comparison": "Both arms use the same fixed-clock, synthetic facts and expected keys. No network or persistence I/O."
+  },
+  "result": {
+    "fixture": "synthetic-memory-context-ranking-round30",
+    "fixtureVersion": 1,
+    "facts": 30,
+    "queries": 16,
+    "syntheticOnly": true,
+    "before": {
+      "implementation": "Round 27 scoring replay",
+      "recallAt1": {
+        "hits": 2,
+        "total": 16,
+        "rate": 0.125
+      },
+      "meanReciprocalRank": 0.5521,
+      "results": [
+        {
+          "query": "peanut allergy",
+          "expectedKey": "peanut_allergy",
+          "rank": 1,
+          "topKey": "peanut_allergy"
+        },
+        {
+          "query": "meeting duration",
+          "expectedKey": "meeting_duration",
+          "rank": 2,
+          "topKey": "agenda_note"
+        },
+        {
+          "query": "measurement units",
+          "expectedKey": "units_preference",
+          "rank": 2,
+          "topKey": "conversion_note"
+        },
+        {
+          "query": "quiet workspace",
+          "expectedKey": "quiet_workspace",
+          "rank": 2,
+          "topKey": "workspace_policy"
+        },
+        {
+          "query": "morning brief time",
+          "expectedKey": "morning_brief_time",
+          "rank": 2,
+          "topKey": "brief_content"
+        },
+        {
+          "query": "concise response style",
+          "expectedKey": "response_style",
+          "rank": 2,
+          "topKey": "example_note"
+        },
+        {
+          "query": "مواعيد العمل",
+          "expectedKey": "مواعيد_العمل",
+          "rank": 2,
+          "topKey": "ملاحظة_تقويم"
+        },
+        {
+          "query": "event note",
+          "expectedKey": "event_note",
+          "rank": 1,
+          "topKey": "event_note"
+        },
+        {
+          "query": "seat preference flights",
+          "expectedKey": "seat_preference",
+          "rank": 2,
+          "topKey": "booking_note"
+        },
+        {
+          "query": "coffee before morning commute",
+          "expectedKey": "coffee_order",
+          "rank": 2,
+          "topKey": "cafe_article"
+        },
+        {
+          "query": "project updates short bullet list",
+          "expectedKey": "project_update_format",
+          "rank": 2,
+          "topKey": "template_note"
+        },
+        {
+          "query": "preference short updates Arabic",
+          "expectedKey": "update_preference_language",
+          "rank": 3,
+          "topKey": "localization_note"
+        },
+        {
+          "query": "commute subway office",
+          "expectedKey": "commute_mode",
+          "rank": 2,
+          "topKey": "subway_report"
+        },
+        {
+          "query": "bedroom curtains closed night",
+          "expectedKey": "bedroom_curtains",
+          "rank": 2,
+          "topKey": "curtain_catalog"
+        },
+        {
+          "query": "event reminder thirty minutes",
+          "expectedKey": "reminder_lead_time",
+          "rank": 2,
+          "topKey": "reminder_policy"
+        },
+        {
+          "query": "calendar event short titles",
+          "expectedKey": "calendar_title_style",
+          "rank": 2,
+          "topKey": "title_style_doc"
+        }
+      ]
+    },
+    "after": {
+      "implementation": "Current MemoryStore.query",
+      "recallAt1": {
+        "hits": 14,
+        "total": 16,
+        "rate": 0.875
+      },
+      "meanReciprocalRank": 0.9375,
+      "results": [
+        {
+          "query": "peanut allergy",
+          "expectedKey": "peanut_allergy",
+          "rank": 1,
+          "topKey": "peanut_allergy"
+        },
+        {
+          "query": "meeting duration",
+          "expectedKey": "meeting_duration",
+          "rank": 1,
+          "topKey": "meeting_duration"
+        },
+        {
+          "query": "measurement units",
+          "expectedKey": "units_preference",
+          "rank": 1,
+          "topKey": "units_preference"
+        },
+        {
+          "query": "quiet workspace",
+          "expectedKey": "quiet_workspace",
+          "rank": 1,
+          "topKey": "quiet_workspace"
+        },
+        {
+          "query": "morning brief time",
+          "expectedKey": "morning_brief_time",
+          "rank": 1,
+          "topKey": "morning_brief_time"
+        },
+        {
+          "query": "concise response style",
+          "expectedKey": "response_style",
+          "rank": 1,
+          "topKey": "response_style"
+        },
+        {
+          "query": "مواعيد العمل",
+          "expectedKey": "مواعيد_العمل",
+          "rank": 1,
+          "topKey": "مواعيد_العمل"
+        },
+        {
+          "query": "event note",
+          "expectedKey": "event_note",
+          "rank": 1,
+          "topKey": "event_note"
+        },
+        {
+          "query": "seat preference flights",
+          "expectedKey": "seat_preference",
+          "rank": 1,
+          "topKey": "seat_preference"
+        },
+        {
+          "query": "coffee before morning commute",
+          "expectedKey": "coffee_order",
+          "rank": 1,
+          "topKey": "coffee_order"
+        },
+        {
+          "query": "project updates short bullet list",
+          "expectedKey": "project_update_format",
+          "rank": 1,
+          "topKey": "project_update_format"
+        },
+        {
+          "query": "preference short updates Arabic",
+          "expectedKey": "update_preference_language",
+          "rank": 1,
+          "topKey": "update_preference_language"
+        },
+        {
+          "query": "commute subway office",
+          "expectedKey": "commute_mode",
+          "rank": 2,
+          "topKey": "subway_report"
+        },
+        {
+          "query": "bedroom curtains closed night",
+          "expectedKey": "bedroom_curtains",
+          "rank": 1,
+          "topKey": "bedroom_curtains"
+        },
+        {
+          "query": "event reminder thirty minutes",
+          "expectedKey": "reminder_lead_time",
+          "rank": 2,
+          "topKey": "reminder_policy"
+        },
+        {
+          "query": "calendar event short titles",
+          "expectedKey": "calendar_title_style",
+          "rank": 1,
+          "topKey": "calendar_title_style"
+        }
+      ]
+    },
+    "delta": {
+      "recallAt1": 0.75,
+      "meanReciprocalRank": 0.3854
+    },
+    "originalBaselineReplaySanity": "matched bench/memory-retrieval-round28-baseline.json (14 facts / 8 queries)"
+  }
+}

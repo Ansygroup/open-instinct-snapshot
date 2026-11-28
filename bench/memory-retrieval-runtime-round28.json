@@ -1,0 +1,22 @@
+{
+  "measuredAgainst": {
+    "branch": "super/round-28",
+    "commit": "b3cc62001ae656bf1f41cee06ee6a5eee235eff7",
+    "runtime": "Node v22.19.0",
+    "command": "node tools/bench-memory-retrieval.mjs"
+  },
+  "result": {
+    "benchmark": "memory-evolve.query.synthetic-512-facts",
+    "runtime": "v22.19.0",
+    "datasetFacts": 512,
+    "warmupSamples": 32,
+    "measuredSamples": 120,
+    "recallAt1": { "hits": 120, "total": 120, "rate": 1 },
+    "meanMs": 8.7265,
+    "p50Ms": 8.152,
+    "p95Ms": 10.8347,
+    "p99Ms": 16.3703,
+    "opsPerSecond": 115
+  },
+  "caveat": "One local Node 22.19.0 sandbox run on synthetic fixtures; timing is environment-dependent and is not a CI performance guarantee."
+}

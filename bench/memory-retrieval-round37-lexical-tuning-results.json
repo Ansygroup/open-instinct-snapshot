@@ -1,0 +1,674 @@
+{
+  "measuredAgainst": {
+    "implementation": "Unchanged MemoryStore.query top result; analysis-only key-term overlap post-filter",
+    "scorerSourceCommit": "29011d8f8882bfca72febdbcd72a2db2ba66343f",
+    "splitFreezeCommit": "16e0ddb1636e26c7921f1edcd3a02ca90a3e7b3b",
+    "sourceCommitAtTuning": "42c301c533bd24a0aa534ba07bcbf6391c0d8f3c",
+    "splitManifestSha256": "17a19ca0b069d5f44909e6c441c067511861f15018d0db1e350dad0a3071c985",
+    "runtime": "Node v22.19.0",
+    "validationUse": "No validation query was scored or summarized by this evaluator."
+  },
+  "tuningOnly": {
+    "signal": "keyTermCoverage = matched unique canonical query tokens / unique canonical tokens in the baseline top fact key",
+    "acceptanceRule": "Return the baseline top result only when it exists and keyTermCoverage >= minKeyTermCoverage; otherwise abstain.",
+    "candidateGrid": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1
+    ],
+    "selectionCriterion": "Maximize negative abstentions subject to no loss of any baseline positive Recall@1 hit; ties minimize positive abstentions, then choose the lower threshold.",
+    "baseline": {
+      "positive": {
+        "recallAt1": {
+          "baseline": {
+            "hits": 28,
+            "total": 30,
+            "rate": 0.9333
+          },
+          "candidate": {
+            "hits": 28,
+            "total": 30,
+            "rate": 0.9333
+          },
+          "changeHits": 0,
+          "changeRate": 0
+        },
+        "candidateAbstentions": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0
+        }
+      },
+      "negative": {
+        "abstentions": {
+          "baseline": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "candidate": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "changeHits": 0,
+          "changeRate": 0
+        }
+      }
+    },
+    "selectedRule": {
+      "minKeyTermCoverage": 0
+    },
+    "selectedMetrics": {
+      "positive": {
+        "recallAt1": {
+          "baseline": {
+            "hits": 28,
+            "total": 30,
+            "rate": 0.9333
+          },
+          "candidate": {
+            "hits": 28,
+            "total": 30,
+            "rate": 0.9333
+          },
+          "changeHits": 0,
+          "changeRate": 0
+        },
+        "candidateAbstentions": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0
+        }
+      },
+      "negative": {
+        "abstentions": {
+          "baseline": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "candidate": {
+            "hits": 1,
+            "total": 16,
+            "rate": 0.0625
+          },
+          "changeHits": 0,
+          "changeRate": 0
+        }
+      }
+    },
+    "candidatesConsidered": 11,
+    "eligibleWithoutPositiveRecallLoss": 1,
+    "eligibleWithNegativeAbstentionGain": 0,
+    "disposition": "Rejected on tuning: no positive-recall-preserving threshold improved negative abstention. Threshold zero is the no-op control for the one validation pass; no production change is proposed.",
+    "perRoundDistributions": [
+      {
+        "round": 32,
+        "queryCount": 10,
+        "positiveKeyTermCoverage": {
+          "n": 6,
+          "min": 0,
+          "median": 0.3333,
+          "max": 0.3333
+        },
+        "negativeKeyTermCoverage": {
+          "n": 4,
+          "min": 0.3333,
+          "median": 0.3333,
+          "max": 0.6667
+        },
+        "baselineNegativeAbstentions": 0
+      },
+      {
+        "round": 34,
+        "queryCount": 18,
+        "positiveKeyTermCoverage": {
+          "n": 12,
+          "min": 0,
+          "median": 0.3333,
+          "max": 1
+        },
+        "negativeKeyTermCoverage": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "max": 0.3333
+        },
+        "baselineNegativeAbstentions": 1
+      },
+      {
+        "round": 35,
+        "queryCount": 18,
+        "positiveKeyTermCoverage": {
+          "n": 12,
+          "min": 0,
+          "median": 0.6667,
+          "max": 0.8
+        },
+        "negativeKeyTermCoverage": {
+          "n": 6,
+          "min": 0.2,
+          "median": 0.4,
+          "max": 0.5
+        },
+        "baselineNegativeAbstentions": 0
+      }
+    ],
+    "perRoundAtSelectedThreshold": [
+      {
+        "round": 32,
+        "metricsAtSelectedThreshold": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 5,
+                "total": 6,
+                "rate": 0.8333
+              },
+              "candidate": {
+                "hits": 5,
+                "total": 6,
+                "rate": 0.8333
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            },
+            "candidateAbstentions": {
+              "hits": 0,
+              "total": 6,
+              "rate": 0
+            }
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 0,
+                "total": 4,
+                "rate": 0
+              },
+              "candidate": {
+                "hits": 0,
+                "total": 4,
+                "rate": 0
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            }
+          }
+        },
+        "cases": [
+          {
+            "ref": "index:0",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:2",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:4",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:6",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:8",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:10",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:12",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.666667,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:14",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:16",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:18",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          }
+        ]
+      },
+      {
+        "round": 34,
+        "metricsAtSelectedThreshold": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1
+              },
+              "candidate": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            },
+            "candidateAbstentions": {
+              "hits": 0,
+              "total": 12,
+              "rate": 0
+            }
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 1,
+                "total": 6,
+                "rate": 0.1667
+              },
+              "candidate": {
+                "hits": 1,
+                "total": 6,
+                "rate": 0.1667
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            }
+          }
+        },
+        "cases": [
+          {
+            "ref": "index:0",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.666667,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:2",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.666667,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:4",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:6",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.666667,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:8",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:10",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 1,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:12",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 1,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:14",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:16",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:18",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:20",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:22",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:24",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:26",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:28",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:30",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.333333,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:32",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "index:34",
+            "expectedPositive": false,
+            "hasTop": false,
+            "baselineTop1": false,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": true
+          }
+        ]
+      },
+      {
+        "round": 35,
+        "metricsAtSelectedThreshold": {
+          "positive": {
+            "recallAt1": {
+              "baseline": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "candidate": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            },
+            "candidateAbstentions": {
+              "hits": 0,
+              "total": 12,
+              "rate": 0
+            }
+          },
+          "negative": {
+            "abstentions": {
+              "baseline": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "candidate": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              },
+              "changeHits": 0,
+              "changeRate": 0
+            }
+          }
+        },
+        "cases": [
+          {
+            "ref": "long-01",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.75,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "long-03",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.75,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "long-05",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.6,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "typo-02",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.666667,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "typo-04",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "typo-05",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.25,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "mixed-01",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.8,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "mixed-03",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.75,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "mixed-06",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.5,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "near-01",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.5,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "near-04",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.75,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "near-05",
+            "expectedPositive": true,
+            "hasTop": true,
+            "baselineTop1": true,
+            "keyTermCoverage": 0.75,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "neg-01",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.4,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "neg-03",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.2,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "neg-05",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.5,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "neg-07",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.25,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "neg-09",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.5,
+            "candidateWouldAbstain": false
+          },
+          {
+            "ref": "neg-11",
+            "expectedPositive": false,
+            "hasTop": true,
+            "baselineTop1": false,
+            "keyTermCoverage": 0.5,
+            "candidateWouldAbstain": false
+          }
+        ]
+      }
+    ],
+    "limits": [
+      "Only the 46 frozen tuning queries (30 positive, 16 negative) across existing Round 32, 34 and 35 fixtures are scored here.",
+      "The signal uses the baseline top fact key only; it is a lexical diagnostic, not a calibrated confidence estimate.",
+      "The three fixtures are small, manually authored synthetic sets. Query cases are disjoint across tuning and validation, but the halves share each fixture's fact bank."
+    ]
+  }
+}

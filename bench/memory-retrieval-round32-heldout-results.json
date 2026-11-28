@@ -1,0 +1,387 @@
+{
+  "measuredAgainst": {
+    "baseline": {
+      "implementation": "Round 27 MemoryStore.query scoring replay",
+      "commit": "cd34d552764db187d07cc8278e1dcc43afc7574a"
+    },
+    "current": {
+      "implementation": "Current MemoryStore.query",
+      "sourceCommit": "af8026b1c18a9da83993ace60107d367d3d2745f"
+    },
+    "fixtureFreezeCommit": "af8026b1c18a9da83993ace60107d367d3d2745f",
+    "runtime": "Node v22.19.0",
+    "command": "node tools/eval-memory-retrieval-round32-heldout.mjs",
+    "comparison": "Both arms use the same fixed-clock synthetic facts and frozen labels. The fixture was committed before evaluation; neither the cases nor retrieval scoring were changed in response to these results. No network or persistence I/O."
+  },
+  "result": {
+    "fixture": "synthetic-memory-retrieval-round32-held-out-paraphrase-negative",
+    "fixtureVersion": 1,
+    "heldOut": true,
+    "syntheticOnly": true,
+    "facts": 24,
+    "queries": 20,
+    "queryMix": {
+      "positiveParaphrases": 12,
+      "explicitNegatives": 8
+    },
+    "before": {
+      "implementation": "Round 27 scoring replay",
+      "positive": {
+        "recallAt1": {
+          "hits": 3,
+          "total": 12,
+          "rate": 0.25
+        },
+        "meanReciprocalRank": 0.4197
+      },
+      "negative": {
+        "falsePositives": {
+          "hits": 8,
+          "total": 8,
+          "rate": 1
+        },
+        "abstentions": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0
+        }
+      },
+      "results": [
+        {
+          "query": "What leafy garnish should be left off the tacos?",
+          "kind": "paraphrase",
+          "expectedKey": "taco_herb_constraint",
+          "rank": 13,
+          "topKey": "culinary_class_note"
+        },
+        {
+          "query": "When do I copy my computer files onto removable storage?",
+          "kind": "paraphrase",
+          "expectedKey": "laptop_backup_schedule",
+          "rank": 1,
+          "topKey": "laptop_backup_schedule"
+        },
+        {
+          "query": "What kind of sound should be on while I draft text?",
+          "kind": "paraphrase",
+          "expectedKey": "writing_audio_preference",
+          "rank": 1,
+          "topKey": "writing_audio_preference"
+        },
+        {
+          "query": "What do I carry on long walks to keep a drink cool?",
+          "kind": "paraphrase",
+          "expectedKey": "hiking_bottle_preference",
+          "rank": 3,
+          "topKey": "call_link_support_note"
+        },
+        {
+          "query": "How far out should a visitor message me before reaching the door?",
+          "kind": "paraphrase",
+          "expectedKey": "guest_eta_message",
+          "rank": 7,
+          "topKey": "call_link_support_note"
+        },
+        {
+          "query": "What gap should my calendar leave between remote meetings?",
+          "kind": "paraphrase",
+          "expectedKey": "video_call_buffer",
+          "rank": 1,
+          "topKey": "video_call_buffer"
+        },
+        {
+          "query": "Which image type do I want for pictures from family gatherings?",
+          "kind": "paraphrase",
+          "expectedKey": "family_photo_export",
+          "rank": 5,
+          "topKey": "album_review_note"
+        },
+        {
+          "query": "Where should the trailing houseplant sit to avoid the afternoon rays?",
+          "kind": "paraphrase",
+          "expectedKey": "pothos_shelf_location",
+          "rank": 5,
+          "topKey": "call_link_support_note"
+        },
+        {
+          "query": "What bag should I pack for a one-night rail journey?",
+          "kind": "paraphrase",
+          "expectedKey": "overnight_train_bag",
+          "rank": 2,
+          "topKey": "rail_service_note"
+        },
+        {
+          "query": "When recording next steps, what details belong beside each task?",
+          "kind": "paraphrase",
+          "expectedKey": "task_summary_fields",
+          "rank": 4,
+          "topKey": "building_guest_log"
+        },
+        {
+          "query": "When and for how long do I review words in my second language?",
+          "kind": "paraphrase",
+          "expectedKey": "spanish_practice_slot",
+          "rank": 3,
+          "topKey": "backup_software_note"
+        },
+        {
+          "query": "What crunchy legume do I like between lunch and dinner?",
+          "kind": "paraphrase",
+          "expectedKey": "afternoon_chickpea_snack",
+          "rank": null,
+          "topKey": "album_review_note"
+        },
+        {
+          "query": "Which brand of steel bottle did I buy for hiking?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "bottle_catalog_note",
+          "returnedAny": true
+        },
+        {
+          "query": "What password should guests use to join the video call?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "call_link_support_note",
+          "returnedAny": true
+        },
+        {
+          "query": "When should I water the pothos?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "plant_shop_note",
+          "returnedAny": true
+        },
+        {
+          "query": "Which platform does my overnight train leave from?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "rail_service_note",
+          "returnedAny": true
+        },
+        {
+          "query": "Where is the Spanish class held?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "culinary_class_note",
+          "returnedAny": true
+        },
+        {
+          "query": "Which company provides cloud storage for the photo archive?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "recipe_publication_note",
+          "returnedAny": true
+        },
+        {
+          "query": "What month does the chickpea recipe get published?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "recipe_publication_note",
+          "returnedAny": true
+        },
+        {
+          "query": "Who won the cricket match yesterday?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "culinary_class_note",
+          "returnedAny": true
+        }
+      ]
+    },
+    "after": {
+      "implementation": "Current MemoryStore.query",
+      "positive": {
+        "recallAt1": {
+          "hits": 9,
+          "total": 12,
+          "rate": 0.75
+        },
+        "meanReciprocalRank": 0.7875
+      },
+      "negative": {
+        "falsePositives": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "abstentions": {
+          "hits": 1,
+          "total": 8,
+          "rate": 0.125
+        }
+      },
+      "results": [
+        {
+          "query": "What leafy garnish should be left off the tacos?",
+          "kind": "paraphrase",
+          "expectedKey": "taco_herb_constraint",
+          "rank": 1,
+          "topKey": "taco_herb_constraint"
+        },
+        {
+          "query": "When do I copy my computer files onto removable storage?",
+          "kind": "paraphrase",
+          "expectedKey": "laptop_backup_schedule",
+          "rank": 1,
+          "topKey": "laptop_backup_schedule"
+        },
+        {
+          "query": "What kind of sound should be on while I draft text?",
+          "kind": "paraphrase",
+          "expectedKey": "writing_audio_preference",
+          "rank": 1,
+          "topKey": "writing_audio_preference"
+        },
+        {
+          "query": "What do I carry on long walks to keep a drink cool?",
+          "kind": "paraphrase",
+          "expectedKey": "hiking_bottle_preference",
+          "rank": 1,
+          "topKey": "hiking_bottle_preference"
+        },
+        {
+          "query": "How far out should a visitor message me before reaching the door?",
+          "kind": "paraphrase",
+          "expectedKey": "guest_eta_message",
+          "rank": 1,
+          "topKey": "guest_eta_message"
+        },
+        {
+          "query": "What gap should my calendar leave between remote meetings?",
+          "kind": "paraphrase",
+          "expectedKey": "video_call_buffer",
+          "rank": 1,
+          "topKey": "video_call_buffer"
+        },
+        {
+          "query": "Which image type do I want for pictures from family gatherings?",
+          "kind": "paraphrase",
+          "expectedKey": "family_photo_export",
+          "rank": 1,
+          "topKey": "family_photo_export"
+        },
+        {
+          "query": "Where should the trailing houseplant sit to avoid the afternoon rays?",
+          "kind": "paraphrase",
+          "expectedKey": "pothos_shelf_location",
+          "rank": 4,
+          "topKey": "afternoon_chickpea_snack"
+        },
+        {
+          "query": "What bag should I pack for a one-night rail journey?",
+          "kind": "paraphrase",
+          "expectedKey": "overnight_train_bag",
+          "rank": 1,
+          "topKey": "overnight_train_bag"
+        },
+        {
+          "query": "When recording next steps, what details belong beside each task?",
+          "kind": "paraphrase",
+          "expectedKey": "task_summary_fields",
+          "rank": 1,
+          "topKey": "task_summary_fields"
+        },
+        {
+          "query": "When and for how long do I review words in my second language?",
+          "kind": "paraphrase",
+          "expectedKey": "spanish_practice_slot",
+          "rank": 5,
+          "topKey": "album_review_note"
+        },
+        {
+          "query": "What crunchy legume do I like between lunch and dinner?",
+          "kind": "paraphrase",
+          "expectedKey": "afternoon_chickpea_snack",
+          "rank": null,
+          "topKey": "video_call_buffer"
+        },
+        {
+          "query": "Which brand of steel bottle did I buy for hiking?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "hiking_bottle_preference",
+          "returnedAny": true
+        },
+        {
+          "query": "What password should guests use to join the video call?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "video_call_buffer",
+          "returnedAny": true
+        },
+        {
+          "query": "When should I water the pothos?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "pothos_shelf_location",
+          "returnedAny": true
+        },
+        {
+          "query": "Which platform does my overnight train leave from?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "overnight_train_bag",
+          "returnedAny": true
+        },
+        {
+          "query": "Where is the Spanish class held?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "culinary_class_note",
+          "returnedAny": true
+        },
+        {
+          "query": "Which company provides cloud storage for the photo archive?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "family_photo_export",
+          "returnedAny": true
+        },
+        {
+          "query": "What month does the chickpea recipe get published?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": "recipe_publication_note",
+          "returnedAny": true
+        },
+        {
+          "query": "Who won the cricket match yesterday?",
+          "kind": "negative",
+          "expectedKey": null,
+          "rank": null,
+          "topKey": null,
+          "returnedAny": false
+        }
+      ]
+    },
+    "delta": {
+      "positiveRecallAt1": 0.5,
+      "positiveMeanReciprocalRank": 0.3678,
+      "negativeFalsePositiveRate": -0.125,
+      "negativeAbstentionRate": 0.125
+    },
+    "evaluationLimits": [
+      "Twenty manually labeled queries over 24 invented facts are a small diagnostic set, not a representative sample of owner memory or production traffic.",
+      "Paraphrase labels and no-answer judgments are authored examples; there was no independent annotator or inter-rater agreement check.",
+      "Both arms are lexical scorers over one synthetic store. This does not measure semantic models, end-to-end agent answers, memory extraction, or live service behavior.",
+      "Negative false-positive rate counts any returned fact as a retrieval hit; it does not judge whether a human could safely interpret that fact as irrelevant."
+    ],
+    "noTuning": "The Round 32 cases were committed before running this comparison. No score threshold or retrieval rule was tuned against this set."
+  }
+}

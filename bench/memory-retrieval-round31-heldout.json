@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "name": "synthetic-memory-retrieval-round31-held-out",
+  "heldOut": true,
+  "freezeNote": "Separate invented cases frozen before running the Round 31 evaluator; excluded from earlier tuning fixtures and not to be used to tune this comparison.",
+  "now": "2026-10-01T12:00:00.000Z",
+  "facts": [
+    {
+      "key": "meal_salt_limit",
+      "category": "constraint",
+      "value": "Do not add salt when preparing meals.",
+      "confidence": 0.62,
+      "source": "conversation_inferred",
+      "tags": ["cooking", "diet"]
+    },
+    {
+      "key": "nutrition_salt_article",
+      "category": "fact",
+      "value": "The nutrition article compares salt levels on pantry labels.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["research", "food"]
+    },
+    {
+      "key": "pool_lane_time",
+      "category": "routine",
+      "value": "Swim in the slow lane at dawn every Wednesday.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": ["exercise", "schedule"]
+    },
+    {
+      "key": "pool_schedule_note",
+      "category": "fact",
+      "value": "The pool schedule lists an opening time at dawn.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["venue", "hours"]
+    },
+    {
+      "key": "invoice_currency",
+      "category": "preference",
+      "value": "Display project invoices in euros.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": ["billing", "format"]
+    },
+    {
+      "key": "invoice_template_note",
+      "category": "fact",
+      "value": "The invoice cover page has a currency selector.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["template", "billing"]
+    },
+    {
+      "key": "package_drop_location",
+      "category": "preference",
+      "value": "Leave parcels on the covered porch.",
+      "confidence": 0.61,
+      "source": "conversation_inferred",
+      "tags": ["delivery", "home"]
+    },
+    {
+      "key": "porch_guide_note",
+      "category": "fact",
+      "value": "The covered porch appears in the building guide.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["property", "guide"]
+    },
+    {
+      "key": "newsletter_frequency",
+      "category": "routine",
+      "value": "Send the book newsletter every other Friday.",
+      "confidence": 0.65,
+      "source": "conversation_inferred",
+      "tags": ["reading", "email"]
+    },
+    {
+      "key": "newsletter_archive_note",
+      "category": "fact",
+      "value": "The newsletter archive is updated on Fridays.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["archive", "publishing"]
+    },
+    {
+      "key": "cycling_route_preference",
+      "category": "preference",
+      "value": "Choose streets with separated cycle lanes.",
+      "confidence": 0.63,
+      "source": "conversation_inferred",
+      "tags": ["transport", "safety"]
+    },
+    {
+      "key": "cycle_report_note",
+      "category": "fact",
+      "value": "The city report discusses separated bike lane construction.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["research", "city"]
+    },
+    {
+      "key": "interview_timezone",
+      "category": "routine",
+      "value": "Schedule candidate interviews in Central European time.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": ["recruiting", "calendar"]
+    },
+    {
+      "key": "interview_transcript_note",
+      "category": "fact",
+      "value": "The candidate interview transcript includes Central European time.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["document", "recruiting"]
+    },
+    {
+      "key": "plant_watering_day",
+      "category": "routine",
+      "value": "Water the basil on Sunday mornings.",
+      "confidence": 0.62,
+      "source": "conversation_inferred",
+      "tags": ["plants", "schedule"]
+    },
+    {
+      "key": "basil_recipe_note",
+      "category": "fact",
+      "value": "The brunch recipe uses basil and is served on Sundays.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["cooking", "weekend"]
+    },
+    {
+      "key": "document_version_rule",
+      "category": "preference",
+      "value": "Name final drafts with a date and version number.",
+      "confidence": 0.64,
+      "source": "conversation_inferred",
+      "tags": ["documents", "workflow"]
+    },
+    {
+      "key": "draft_style_note",
+      "category": "fact",
+      "value": "The writing guide uses dates in sample drafts.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["style", "writing"]
+    },
+    {
+      "key": "guest_wifi_policy",
+      "category": "constraint",
+      "value": "Ask before sharing the guest Wi-Fi password.",
+      "confidence": 0.65,
+      "source": "conversation_inferred",
+      "tags": ["privacy", "visitors"]
+    },
+    {
+      "key": "wifi_sign_note",
+      "category": "fact",
+      "value": "The guest Wi-Fi sign shows the network name and opening hours.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["building", "network"]
+    },
+    {
+      "key": "museum_visit_duration",
+      "category": "routine",
+      "value": "Plan museum visits for about ninety minutes.",
+      "confidence": 0.62,
+      "source": "conversation_inferred",
+      "tags": ["culture", "planning"]
+    },
+    {
+      "key": "museum_ticket_note",
+      "category": "fact",
+      "value": "The museum ticket lists ninety-minute admission slots.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["ticket", "hours"]
+    },
+    {
+      "key": "train_boarding_buffer",
+      "category": "routine",
+      "value": "Arrive at the station twenty minutes before boarding.",
+      "confidence": 0.65,
+      "source": "conversation_inferred",
+      "tags": ["rail", "travel"]
+    },
+    {
+      "key": "rail_guide_note",
+      "category": "fact",
+      "value": "The rail guide explains boarding announcements before departure.",
+      "confidence": 0.99,
+      "source": "user_correction",
+      "tags": ["guide", "transport"]
+    }
+  ],
+  "queries": [
+    {"text": "salt limit when preparing food", "expectedKey": "meal_salt_limit"},
+    {"text": "Wednesday dawn swimming lane", "expectedKey": "pool_lane_time"},
+    {"text": "currency to use on project bills", "expectedKey": "invoice_currency"},
+    {"text": "where should delivered parcels be left", "expectedKey": "package_drop_location"},
+    {"text": "book newsletter sending schedule", "expectedKey": "newsletter_frequency"},
+    {"text": "preference for bike routes separated from traffic", "expectedKey": "cycling_route_preference"},
+    {"text": "time zone for candidate interview calls", "expectedKey": "interview_timezone"},
+    {"text": "when to water the basil plant", "expectedKey": "plant_watering_day"},
+    {"text": "naming rule for dated final drafts", "expectedKey": "document_version_rule"},
+    {"text": "ask before giving visitors guest internet access", "expectedKey": "guest_wifi_policy"},
+    {"text": "planned length of a gallery visit", "expectedKey": "museum_visit_duration"},
+    {"text": "how early to reach the station before boarding", "expectedKey": "train_boarding_buffer"}
+  ]
+}

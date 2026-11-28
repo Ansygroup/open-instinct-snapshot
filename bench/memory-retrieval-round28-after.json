@@ -1,0 +1,26 @@
+{
+  "measuredAgainst": {
+    "branch": "super/round-28",
+    "commit": "83b2d7d8af8865c766693f81512ea63684bc3e7a",
+    "runtime": "Node v22.19.0",
+    "command": "node tools/eval-memory-retrieval.mjs"
+  },
+  "result": {
+    "fixture": "synthetic-memory-context-ranking",
+    "fixtureVersion": 1,
+    "facts": 14,
+    "queries": 8,
+    "recallAt1": { "hits": 8, "total": 8, "rate": 1 },
+    "meanReciprocalRank": 1,
+    "results": [
+      { "query": "peanut allergy", "expectedKey": "peanut_allergy", "rank": 1, "topKey": "peanut_allergy" },
+      { "query": "meeting duration", "expectedKey": "meeting_duration", "rank": 1, "topKey": "meeting_duration" },
+      { "query": "measurement units", "expectedKey": "units_preference", "rank": 1, "topKey": "units_preference" },
+      { "query": "quiet workspace", "expectedKey": "quiet_workspace", "rank": 1, "topKey": "quiet_workspace" },
+      { "query": "morning brief time", "expectedKey": "morning_brief_time", "rank": 1, "topKey": "morning_brief_time" },
+      { "query": "concise response style", "expectedKey": "response_style", "rank": 1, "topKey": "response_style" },
+      { "query": "مواعيد العمل", "expectedKey": "مواعيد_العمل", "rank": 1, "topKey": "مواعيد_العمل" },
+      { "query": "event note", "expectedKey": "event_note", "rank": 1, "topKey": "event_note" }
+    ]
+  }
+}

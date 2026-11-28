@@ -1,0 +1,863 @@
+{
+  "measuredAgainst": {
+    "scorer": "Current MemoryStore.query combinedScore ranking; no scorer source change",
+    "scorerSourceCommit": "83b2d7d8af8865c766693f81512ea63684bc3e7a",
+    "sourceCommitAtTuning": "16e0ddb1636e26c7921f1edcd3a02ca90a3e7b3b",
+    "splitFreezeCommit": "16e0ddb1636e26c7921f1edcd3a02ca90a3e7b3b",
+    "splitManifestSha256": "17a19ca0b069d5f44909e6c441c067511861f15018d0db1e350dad0a3071c985",
+    "runtime": "Node v20.20.2",
+    "command": "node tools/eval-memory-retrieval-round36-tuning.mjs",
+    "validationUse": "No validation query was scored, summarized, or used in candidate selection."
+  },
+  "tuningOnly": {
+    "rule": "Return the ranked results only if top combinedScore >= minTopScore AND the top-vs-runner-up combinedScore margin >= minScoreMargin; otherwise abstain. A missing runner-up is scored as zero.",
+    "candidateGrid": {
+      "minTopScores": [
+        0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        1
+      ],
+      "minScoreMargins": [
+        0,
+        0.005,
+        0.01,
+        0.02,
+        0.03,
+        0.05,
+        0.075,
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ]
+    },
+    "selectionCriterion": "Maximize tuning negative abstentions subject to no loss of any baseline positive Recall@1 hit; ties minimize positive abstentions, then choose the smaller score and margin thresholds.",
+    "baseline": {
+      "positive": {
+        "recallAt1": {
+          "hits": 28,
+          "total": 30,
+          "rate": 0.9333,
+          "baselineHits": 28,
+          "baselineRate": 0.9333,
+          "changeHits": 0,
+          "changeRate": 0
+        },
+        "abstentions": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0
+        }
+      },
+      "negative": {
+        "abstentions": {
+          "hits": 1,
+          "total": 16,
+          "rate": 0.0625,
+          "baselineHits": 1,
+          "baselineRate": 0.0625,
+          "changeHits": 0,
+          "changeRate": 0
+        },
+        "falsePositives": {
+          "hits": 15,
+          "total": 16,
+          "rate": 0.9375
+        }
+      }
+    },
+    "selectedRule": {
+      "minTopScore": 0.1,
+      "minScoreMargin": 0.005
+    },
+    "selectedMetrics": {
+      "positive": {
+        "recallAt1": {
+          "hits": 28,
+          "total": 30,
+          "rate": 0.9333,
+          "baselineHits": 28,
+          "baselineRate": 0.9333,
+          "changeHits": 0,
+          "changeRate": 0
+        },
+        "abstentions": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0
+        }
+      },
+      "negative": {
+        "abstentions": {
+          "hits": 3,
+          "total": 16,
+          "rate": 0.1875,
+          "baselineHits": 1,
+          "baselineRate": 0.0625,
+          "changeHits": 2,
+          "changeRate": 0.125
+        },
+        "falsePositives": {
+          "hits": 13,
+          "total": 16,
+          "rate": 0.8125
+        }
+      }
+    },
+    "candidatesConsidered": 165,
+    "eligibleWithoutPositiveRecallLoss": 6,
+    "perRound": [
+      {
+        "round": 32,
+        "queries": 10,
+        "baselineAndSelectedRule": {
+          "baseline": {
+            "positive": {
+              "recallAt1": {
+                "hits": 5,
+                "total": 6,
+                "rate": 0.8333,
+                "baselineHits": 5,
+                "baselineRate": 0.8333,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "abstentions": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              }
+            },
+            "negative": {
+              "abstentions": {
+                "hits": 0,
+                "total": 4,
+                "rate": 0,
+                "baselineHits": 0,
+                "baselineRate": 0,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "falsePositives": {
+                "hits": 4,
+                "total": 4,
+                "rate": 1
+              }
+            }
+          },
+          "selected": {
+            "positive": {
+              "recallAt1": {
+                "hits": 5,
+                "total": 6,
+                "rate": 0.8333,
+                "baselineHits": 5,
+                "baselineRate": 0.8333,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "abstentions": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0
+              }
+            },
+            "negative": {
+              "abstentions": {
+                "hits": 0,
+                "total": 4,
+                "rate": 0,
+                "baselineHits": 0,
+                "baselineRate": 0,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "falsePositives": {
+                "hits": 4,
+                "total": 4,
+                "rate": 1
+              }
+            }
+          }
+        },
+        "cases": [
+          {
+            "ref": "index:0",
+            "stratum": "paraphrase",
+            "expectedKey": "taco_herb_constraint",
+            "topKey": "taco_herb_constraint",
+            "expectedRank": 1,
+            "topScore": 0.19405,
+            "runnerUpScore": 0.107,
+            "margin": 0.08705,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:2",
+            "stratum": "paraphrase",
+            "expectedKey": "writing_audio_preference",
+            "topKey": "writing_audio_preference",
+            "expectedRank": 1,
+            "topScore": 0.1212,
+            "runnerUpScore": 0.1126,
+            "margin": 0.0086,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:4",
+            "stratum": "paraphrase",
+            "expectedKey": "guest_eta_message",
+            "topKey": "guest_eta_message",
+            "expectedRank": 1,
+            "topScore": 0.1751,
+            "runnerUpScore": 0.16325,
+            "margin": 0.01185,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:6",
+            "stratum": "paraphrase",
+            "expectedKey": "family_photo_export",
+            "topKey": "family_photo_export",
+            "expectedRank": 1,
+            "topScore": 0.221133,
+            "runnerUpScore": 0.132,
+            "margin": 0.089133,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:8",
+            "stratum": "paraphrase",
+            "expectedKey": "overnight_train_bag",
+            "topKey": "overnight_train_bag",
+            "expectedRank": 1,
+            "topScore": 0.348714,
+            "runnerUpScore": 0.274857,
+            "margin": 0.073857,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:10",
+            "stratum": "paraphrase",
+            "expectedKey": "spanish_practice_slot",
+            "topKey": "album_review_note",
+            "expectedRank": 5,
+            "topScore": 0.312,
+            "runnerUpScore": 0.282,
+            "margin": 0.03,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:12",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "hiking_bottle_preference",
+            "expectedRank": null,
+            "topScore": 0.5828,
+            "runnerUpScore": 0.502,
+            "margin": 0.0808,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:14",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "pothos_shelf_location",
+            "expectedRank": null,
+            "topScore": 0.429267,
+            "runnerUpScore": 0.232,
+            "margin": 0.197267,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:16",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "culinary_class_note",
+            "expectedRank": null,
+            "topScore": 0.498667,
+            "runnerUpScore": 0.429467,
+            "margin": 0.0692,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:18",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "recipe_publication_note",
+            "expectedRank": null,
+            "topScore": 0.402,
+            "runnerUpScore": 0.2426,
+            "margin": 0.1594,
+            "selectedRuleAccepted": true
+          }
+        ]
+      },
+      {
+        "round": 34,
+        "queries": 18,
+        "baselineAndSelectedRule": {
+          "baseline": {
+            "positive": {
+              "recallAt1": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1,
+                "baselineHits": 12,
+                "baselineRate": 1,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "abstentions": {
+                "hits": 0,
+                "total": 12,
+                "rate": 0
+              }
+            },
+            "negative": {
+              "abstentions": {
+                "hits": 1,
+                "total": 6,
+                "rate": 0.1667,
+                "baselineHits": 1,
+                "baselineRate": 0.1667,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "falsePositives": {
+                "hits": 5,
+                "total": 6,
+                "rate": 0.8333
+              }
+            }
+          },
+          "selected": {
+            "positive": {
+              "recallAt1": {
+                "hits": 12,
+                "total": 12,
+                "rate": 1,
+                "baselineHits": 12,
+                "baselineRate": 1,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "abstentions": {
+                "hits": 0,
+                "total": 12,
+                "rate": 0
+              }
+            },
+            "negative": {
+              "abstentions": {
+                "hits": 2,
+                "total": 6,
+                "rate": 0.3333,
+                "baselineHits": 1,
+                "baselineRate": 0.1667,
+                "changeHits": 1,
+                "changeRate": 0.1667
+              },
+              "falsePositives": {
+                "hits": 4,
+                "total": 6,
+                "rate": 0.6667
+              }
+            }
+          }
+        },
+        "cases": [
+          {
+            "ref": "index:0",
+            "stratum": "paraphrase",
+            "expectedKey": "bisque_firing_ramp",
+            "topKey": "bisque_firing_ramp",
+            "expectedRank": 1,
+            "topScore": 0.4712,
+            "runnerUpScore": 0,
+            "margin": 0.4712,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:2",
+            "stratum": "paraphrase",
+            "expectedKey": "reclaim_clay_stage",
+            "topKey": "reclaim_clay_stage",
+            "expectedRank": 1,
+            "topScore": 0.57725,
+            "runnerUpScore": 0.121,
+            "margin": 0.45625,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:4",
+            "stratum": "paraphrase",
+            "expectedKey": "meteor_watch_site",
+            "topKey": "meteor_watch_site",
+            "expectedRank": 1,
+            "topScore": 0.1962,
+            "runnerUpScore": 0,
+            "margin": 0.1962,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:6",
+            "stratum": "paraphrase",
+            "expectedKey": "ribbed_hat_needles",
+            "topKey": "ribbed_hat_needles",
+            "expectedRank": 1,
+            "topScore": 0.693917,
+            "runnerUpScore": 0.229533,
+            "margin": 0.464384,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:8",
+            "stratum": "paraphrase",
+            "expectedKey": "wool_skein_storage",
+            "topKey": "wool_skein_storage",
+            "expectedRank": 1,
+            "topScore": 0.287867,
+            "runnerUpScore": 0.121,
+            "margin": 0.166867,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:10",
+            "stratum": "paraphrase",
+            "expectedKey": "dovetail_repair_adhesive",
+            "topKey": "dovetail_repair_adhesive",
+            "expectedRank": 1,
+            "topScore": 0.8026,
+            "runnerUpScore": 0.1412,
+            "margin": 0.6614,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:12",
+            "stratum": "paraphrase",
+            "expectedKey": "coin_capsule_material",
+            "topKey": "coin_capsule_material",
+            "expectedRank": 1,
+            "topScore": 0.648514,
+            "runnerUpScore": 0.199571,
+            "margin": 0.448943,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:14",
+            "stratum": "paraphrase",
+            "expectedKey": "coin_album_storage",
+            "topKey": "coin_album_storage",
+            "expectedRank": 1,
+            "topScore": 0.1876,
+            "runnerUpScore": 0.1212,
+            "margin": 0.0664,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:16",
+            "stratum": "paraphrase",
+            "expectedKey": "origami_crease_tool",
+            "topKey": "origami_crease_tool",
+            "expectedRank": 1,
+            "topScore": 0.460717,
+            "runnerUpScore": 0,
+            "margin": 0.460717,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:18",
+            "stratum": "paraphrase",
+            "expectedKey": "chess_opening_notebook",
+            "topKey": "chess_opening_notebook",
+            "expectedRank": 1,
+            "topScore": 0.5026,
+            "runnerUpScore": 0.1112,
+            "margin": 0.3914,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:20",
+            "stratum": "paraphrase",
+            "expectedKey": "rook_endgame_study",
+            "topKey": "rook_endgame_study",
+            "expectedRank": 1,
+            "topScore": 0.3628,
+            "runnerUpScore": 0.098514,
+            "margin": 0.264286,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:22",
+            "stratum": "paraphrase",
+            "expectedKey": "mineral_label_details",
+            "topKey": "mineral_label_details",
+            "expectedRank": 1,
+            "topScore": 0.445933,
+            "runnerUpScore": 0.1126,
+            "margin": 0.333333,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:24",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "bisque_firing_ramp",
+            "expectedRank": null,
+            "topScore": 0.0912,
+            "runnerUpScore": 0,
+            "margin": 0.0912,
+            "selectedRuleAccepted": false
+          },
+          {
+            "ref": "index:26",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "mineral_label_details",
+            "expectedRank": null,
+            "topScore": 0.1626,
+            "runnerUpScore": 0.1003,
+            "margin": 0.0623,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:28",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "ribbed_hat_needles",
+            "expectedRank": null,
+            "topScore": 0.6335,
+            "runnerUpScore": 0.3337,
+            "margin": 0.2998,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:30",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "walnut_shelf_finish",
+            "expectedRank": null,
+            "topScore": 0.637667,
+            "runnerUpScore": 0.2128,
+            "margin": 0.424867,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:32",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": "dovetail_repair_adhesive",
+            "expectedRank": null,
+            "topScore": 0.1626,
+            "runnerUpScore": 0,
+            "margin": 0.1626,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "index:34",
+            "stratum": "negative",
+            "expectedKey": null,
+            "topKey": null,
+            "expectedRank": null,
+            "topScore": 0,
+            "runnerUpScore": 0,
+            "margin": 0,
+            "selectedRuleAccepted": false
+          }
+        ]
+      },
+      {
+        "round": 35,
+        "queries": 18,
+        "baselineAndSelectedRule": {
+          "baseline": {
+            "positive": {
+              "recallAt1": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167,
+                "baselineHits": 11,
+                "baselineRate": 0.9167,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "abstentions": {
+                "hits": 0,
+                "total": 12,
+                "rate": 0
+              }
+            },
+            "negative": {
+              "abstentions": {
+                "hits": 0,
+                "total": 6,
+                "rate": 0,
+                "baselineHits": 0,
+                "baselineRate": 0,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "falsePositives": {
+                "hits": 6,
+                "total": 6,
+                "rate": 1
+              }
+            }
+          },
+          "selected": {
+            "positive": {
+              "recallAt1": {
+                "hits": 11,
+                "total": 12,
+                "rate": 0.9167,
+                "baselineHits": 11,
+                "baselineRate": 0.9167,
+                "changeHits": 0,
+                "changeRate": 0
+              },
+              "abstentions": {
+                "hits": 0,
+                "total": 12,
+                "rate": 0
+              }
+            },
+            "negative": {
+              "abstentions": {
+                "hits": 1,
+                "total": 6,
+                "rate": 0.1667,
+                "baselineHits": 0,
+                "baselineRate": 0,
+                "changeHits": 1,
+                "changeRate": 0.1667
+              },
+              "falsePositives": {
+                "hits": 5,
+                "total": 6,
+                "rate": 0.8333
+              }
+            }
+          }
+        },
+        "cases": [
+          {
+            "ref": "long-01",
+            "stratum": "long_query",
+            "expectedKey": "reef_specific_gravity_target",
+            "topKey": "reef_specific_gravity_target",
+            "expectedRank": 1,
+            "topScore": 0.194927,
+            "runnerUpScore": 0.179867,
+            "margin": 0.01506,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "long-03",
+            "stratum": "long_query",
+            "expectedKey": "shortwave_portable_output_ceiling",
+            "topKey": "shortwave_portable_output_ceiling",
+            "expectedRank": 1,
+            "topScore": 0.238987,
+            "runnerUpScore": 0.204467,
+            "margin": 0.03452,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "long-05",
+            "stratum": "long_query",
+            "expectedKey": "reef_skimmer_cup_rinse_interval",
+            "topKey": "reef_return_pump_feed_pause",
+            "expectedRank": 2,
+            "topScore": 0.301757,
+            "runnerUpScore": 0.182905,
+            "margin": 0.118852,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "typo-02",
+            "stratum": "typo",
+            "expectedKey": "apiary_smoker_fuel",
+            "topKey": "apiary_smoker_fuel",
+            "expectedRank": 1,
+            "topScore": 0.5128,
+            "runnerUpScore": 0.188467,
+            "margin": 0.324333,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "typo-04",
+            "stratum": "typo",
+            "expectedKey": "bookbinding_endpaper_fold_offset",
+            "topKey": "bookbinding_endpaper_fold_offset",
+            "expectedRank": 1,
+            "topScore": 0.221,
+            "runnerUpScore": 0.0968,
+            "margin": 0.1242,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "typo-05",
+            "stratum": "typo",
+            "expectedKey": "shortwave_loop_tuning_capacitance",
+            "topKey": "shortwave_loop_tuning_capacitance",
+            "expectedRank": 1,
+            "topScore": 0.3714,
+            "runnerUpScore": 0.2214,
+            "margin": 0.15,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "mixed-01",
+            "stratum": "mixed_topic",
+            "expectedKey": "reef_return_pump_feed_pause",
+            "topKey": "reef_return_pump_feed_pause",
+            "expectedRank": 1,
+            "topScore": 0.520619,
+            "runnerUpScore": 0.324725,
+            "margin": 0.195894,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "mixed-03",
+            "stratum": "mixed_topic",
+            "expectedKey": "shortwave_weather_fax_frequency",
+            "topKey": "shortwave_weather_fax_frequency",
+            "expectedRank": 1,
+            "topScore": 0.558633,
+            "runnerUpScore": 0.233258,
+            "margin": 0.325375,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "mixed-06",
+            "stratum": "mixed_topic",
+            "expectedKey": "bookbinding_cover_board_thickness",
+            "topKey": "bookbinding_cover_board_thickness",
+            "expectedRank": 1,
+            "topScore": 0.436785,
+            "runnerUpScore": 0.378892,
+            "margin": 0.057893,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "near-01",
+            "stratum": "near_duplicate",
+            "expectedKey": "reef_blue_dawn_at",
+            "topKey": "reef_blue_dawn_at",
+            "expectedRank": 1,
+            "topScore": 0.412509,
+            "runnerUpScore": 0.3216,
+            "margin": 0.090909,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "near-04",
+            "stratum": "near_duplicate",
+            "expectedKey": "shortwave_loop_tuning_capacitance",
+            "topKey": "shortwave_loop_tuning_capacitance",
+            "expectedRank": 1,
+            "topScore": 0.460686,
+            "runnerUpScore": 0.335686,
+            "margin": 0.125,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "near-05",
+            "stratum": "near_duplicate",
+            "expectedKey": "bookbinding_spine_press_pressure",
+            "topKey": "bookbinding_spine_press_pressure",
+            "expectedRank": 1,
+            "topScore": 0.585436,
+            "runnerUpScore": 0.417255,
+            "margin": 0.168181,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "neg-01",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "topKey": "reef_skimmer_cup_rinse_interval",
+            "expectedRank": null,
+            "topScore": 0.521,
+            "runnerUpScore": 0.414257,
+            "margin": 0.106743,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "neg-03",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "topKey": "apiary_queen_2026_mark_color",
+            "expectedRank": null,
+            "topScore": 0.491,
+            "runnerUpScore": 0.4214,
+            "margin": 0.0696,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "neg-05",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "topKey": "shortwave_weather_fax_frequency",
+            "expectedRank": null,
+            "topScore": 0.507244,
+            "runnerUpScore": 0.132911,
+            "margin": 0.374333,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "neg-07",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "topKey": "bookbinding_signature_thread_spec",
+            "expectedRank": null,
+            "topScore": 0.696533,
+            "runnerUpScore": 0,
+            "margin": 0.696533,
+            "selectedRuleAccepted": true
+          },
+          {
+            "ref": "neg-09",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "topKey": "reef_blue_dawn_at",
+            "expectedRank": null,
+            "topScore": 0.39035,
+            "runnerUpScore": 0.39035,
+            "margin": 0,
+            "selectedRuleAccepted": false
+          },
+          {
+            "ref": "neg-11",
+            "stratum": "hard_negative",
+            "expectedKey": null,
+            "topKey": "shortwave_feed_connector_type",
+            "expectedRank": null,
+            "topScore": 0.5085,
+            "runnerUpScore": 0.179212,
+            "margin": 0.329288,
+            "selectedRuleAccepted": true
+          }
+        ]
+      }
+    ],
+    "limits": [
+      "The thresholds are selected on only 46 synthetic tuning queries across three fixtures (30 positive, 16 negative); validation remains untouched.",
+      "The scores are lexical MemoryStore combined scores, not calibrated probabilities or confidence estimates.",
+      "Queries in each half share the same synthetic fact bank; query labels are synthetic and authored rather than independently annotated."
+    ]
+  }
+}
