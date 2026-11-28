@@ -1,0 +1,16 @@
+FewChat
+Copyright (c) 2026 Jason Cooperson
+https://github.com/jasonc00person/fewchat
+Commit: 0ffb19436be797441b37e22da25e84b9bf3d769fd9
+License: MIT (see third_party/fewchat/LICENSE)
+
+This package adapts the bounded directed-graph model and node-port validation
+from `src/graph.ts`, the iterative step walker and default 50-step execution
+budget from `src/flows.ts`, and whole-keyword trigger matching from
+`src/comments.ts`. The adapted implementation is in
+`packages/flows/src/index.ts` and is marked “Modified for open-instinct.”
+
+The upstream files are retained as provenance snapshots in
+`third_party/fewchat/src/`. No FewChat runtime, Cloudflare D1 schema, queue,
+Meta/Instagram client, account policy, persistence, or product-specific actions
+are imported or executed.
