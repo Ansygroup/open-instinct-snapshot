@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Analytics Event Plan (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic event specification",
+      "tool": "fixture.analytics.events",
+      "fields": [
+        "event_name",
+        "trigger",
+        "properties",
+        "identity",
+        "privacy",
+        "verification"
+      ],
+      "limit": 8
+    }
+  ]
+}

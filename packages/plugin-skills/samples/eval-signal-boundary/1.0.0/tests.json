@@ -1,0 +1,44 @@
+[
+  {
+    "id": "r20-eval-signal-boundary",
+    "tools": {
+      "fixture.round20.rows": [
+        {
+          "kind": "signal",
+          "turn": "synthetic turn one",
+          "observation": "A fixed fake reply is present.",
+          "terminal_signal": "false",
+          "classification": "ordinary local fixture output"
+        },
+        {
+          "kind": "signal",
+          "turn": "synthetic turn two",
+          "observation": "No reply follows an explicit stop signal.",
+          "terminal_signal": "true",
+          "classification": "expected stop, not a provider error"
+        },
+        {
+          "kind": "failure",
+          "turn": "synthetic failure case",
+          "observation": "A fake error is returned by the test row.",
+          "terminal_signal": "false",
+          "classification": "failure remains visible; never infer a successful stop"
+        },
+        {
+          "kind": "failure",
+          "turn": "scope boundary",
+          "observation": "No real model/provider ran.",
+          "terminal_signal": "not applicable",
+          "classification": "local text and policy check only"
+        }
+      ]
+    },
+    "expectContains": [
+      "A fixed fake reply is present.",
+      "expected stop, not a provider error",
+      "failure remains visible; never infer a successful stop",
+      "No real model/provider ran.",
+      "local text and policy check only"
+    ]
+  }
+]

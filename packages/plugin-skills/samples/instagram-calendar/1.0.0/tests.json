@@ -1,0 +1,19 @@
+[
+  {
+    "id": "r19-instagram-calendar",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "slot": "Synthetic slot A",
+          "format": "short video draft",
+          "hook": "What changed after one small experiment?",
+          "approval": "owner review required; draft only"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic slot A",
+      "owner review required; draft only"
+    ]
+  }
+]

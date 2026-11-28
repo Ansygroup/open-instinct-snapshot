@@ -1,0 +1,22 @@
+[
+  {
+    "id": "meeting-notes-fixture",
+    "tools": {
+      "fixture.meeting.read": [
+        {
+          "kind": "decision",
+          "text": "Publish the fixture agenda"
+        },
+        {
+          "kind": "action",
+          "text": "Draft meeting notes",
+          "owner": "Fixture owner"
+        }
+      ]
+    },
+    "expectContains": [
+      "Decisions",
+      "Publish the fixture agenda"
+    ]
+  }
+]

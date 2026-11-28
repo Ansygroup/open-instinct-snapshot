@@ -1,0 +1,21 @@
+[
+  {
+    "id": "readme-brief-synthetic",
+    "tools": {
+      "fixture.docs.sections": [
+        {
+          "audience": "offline test maintainer",
+          "section": "Data provenance",
+          "purpose": "explain the fixture schema and limitations",
+          "evidence": "eight invented rows in a local package",
+          "claim_status": "not market evidence"
+        }
+      ]
+    },
+    "expectContains": [
+      "offline test maintainer",
+      "Data provenance",
+      "not market evidence"
+    ]
+  }
+]

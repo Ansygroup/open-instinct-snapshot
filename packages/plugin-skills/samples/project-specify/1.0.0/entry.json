@@ -1,0 +1,16 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Project Specify (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic requirements",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "scenario",
+        "requirement",
+        "acceptance"
+      ],
+      "limit": 8
+    }
+  ]
+}

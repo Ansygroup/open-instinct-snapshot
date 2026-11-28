@@ -1,0 +1,21 @@
+[
+  {
+    "id": "happy-path-audit-synthetic",
+    "tools": {
+      "fixture.product.paths": [
+        {
+          "sequence": "step 1",
+          "action": "open fixture list",
+          "decision": "choose one synthetic scenario",
+          "estimated_cost": "one fictional click",
+          "evidence_kind": "traced from synthetic scenario; not user research"
+        }
+      ]
+    },
+    "expectContains": [
+      "step 1",
+      "open fixture list",
+      "traced from synthetic scenario"
+    ]
+  }
+]

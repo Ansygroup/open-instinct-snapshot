@@ -1,0 +1,22 @@
+[
+  {
+    "id": "instrument-feature-synthetic",
+    "tools": {
+      "fixture.analytics.events": [
+        {
+          "event_name": "sample_report_saved",
+          "trigger": "recording fake observes a successful synthetic save once",
+          "properties": "entry_point=sample; variant=control; invented enums only",
+          "identity": "fictional workspace id; no personal identifiers",
+          "privacy": "no email, name, free text, endpoint, or analytics vendor",
+          "verification": "one recorded fake call; not a live analytics event"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic event specification",
+      "sample_report_saved",
+      "not a live analytics event"
+    ]
+  }
+]

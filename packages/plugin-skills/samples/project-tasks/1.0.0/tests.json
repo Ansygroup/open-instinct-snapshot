@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-project-tasks",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "todo_id": "todo-fixture-01",
+          "depends_on": "none",
+          "evidence": "Fake test output; report to main only."
+        }
+      ]
+    },
+    "expectContains": [
+      "todo-fixture-01",
+      "Fake test output; report to main only."
+    ]
+  }
+]

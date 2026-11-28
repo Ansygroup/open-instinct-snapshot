@@ -1,0 +1,7 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Local Documentation Lookup",
+  "sections": [
+    { "heading": "Matching local pages", "tool": "fixture.docs.read", "fields": ["title", "path", "excerpt"], "limit": 8 }
+  ]
+}

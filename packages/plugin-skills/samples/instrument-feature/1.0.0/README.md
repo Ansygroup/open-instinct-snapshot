@@ -1,0 +1,5 @@
+# instrument-feature — Modified for open-instinct
+
+This inert `oi-skill-v1` package adapts a small workflow/report shape from `Trystan-SA/product-engineer-skills` at commit `5e0534c97f29b82a5e2077000eb1cb8732f03296` (`skills/instrument-feature/SKILL.md`), under MIT; upstream author attribution: Trystan Sarrade. The exact upstream bytes are retained at `third_party/product-engineer-skills/skills/instrument-feature/SKILL.md` (SHA-256 `cab40494c8c6d575d85da57723ef351510f82ada4327cd11f82c47171a0c70b2`), and the source license is retained at `third_party/product-engineer-skills/LICENSE`.
+
+Retains the event/trigger/properties/identity/privacy/verification checklist as invented values; no analytics SDK, project wrapper, API, credential, or user data is used. All values are synthetic examples only. The package contains bounded JSON data and no executable code, external requests, credentials, real user or market data, filesystem side effects, browser activity, or live integration. Its unsigned placeholder is allowed only in fixture mode under owner policy; the declared `fixture.read` permission is required to render the example.

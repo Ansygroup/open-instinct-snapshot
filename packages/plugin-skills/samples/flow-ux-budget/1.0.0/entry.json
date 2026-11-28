@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Flow Budget Case (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic flow budget",
+      "tool": "fixture.flow.steps",
+      "fields": [
+        "step_id",
+        "label",
+        "clicks",
+        "fields",
+        "screens",
+        "budget_status"
+      ],
+      "limit": 8
+    }
+  ]
+}

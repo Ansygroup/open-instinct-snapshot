@@ -1,0 +1,23 @@
+[
+  {
+    "id": "inbox-triage-fixture",
+    "tools": {
+      "fixture.inbox.read": [
+        {
+          "priority": "high",
+          "subject": "Review fixture invoice"
+        },
+        {
+          "priority": "normal",
+          "subject": "Read fixture newsletter"
+        }
+      ]
+    },
+    "expectContains": [
+      "Review first",
+      "Review fixture invoice",
+      "Read later",
+      "Read fixture newsletter"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "r20-memory-history",
+    "tools": {
+      "fixture.round20.rows": [
+        {
+          "action": "add",
+          "before": "none",
+          "after": "synthetic preference A",
+          "receipt": "Local test row only."
+        },
+        {
+          "action": "update",
+          "before": "synthetic preference A",
+          "after": "synthetic preference B",
+          "receipt": "A separate evidence record is required."
+        },
+        {
+          "action": "forget-request",
+          "before": "synthetic preference B",
+          "after": "pending owner-authorized deletion",
+          "receipt": "A request is not proof of durable erasure."
+        }
+      ]
+    },
+    "expectContains": [
+      "synthetic preference A",
+      "A separate evidence record is required.",
+      "pending owner-authorized deletion",
+      "A request is not proof of durable erasure."
+    ]
+  }
+]

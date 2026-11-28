@@ -1,0 +1,36 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Local Memory Scope (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic scope and retention",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "operation",
+        "scope",
+        "value",
+        "result"
+      ],
+      "limit": 8,
+      "where": {
+        "field": "kind",
+        "equals": "scope"
+      }
+    },
+    {
+      "heading": "Owner-policy boundary",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "operation",
+        "scope",
+        "value",
+        "result"
+      ],
+      "limit": 8,
+      "where": {
+        "field": "kind",
+        "equals": "policy"
+      }
+    }
+  ]
+}

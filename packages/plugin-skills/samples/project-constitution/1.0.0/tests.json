@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-project-constitution",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "principle": "Verify evidence before change.",
+          "boundary": "Owner-approved local paths only.",
+          "status": "Draft until owner review."
+        }
+      ]
+    },
+    "expectContains": [
+      "Verify evidence before change.",
+      "Draft until owner review."
+    ]
+  }
+]

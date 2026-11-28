@@ -1,0 +1,16 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Project Implement (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic implementation check",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "task",
+        "result",
+        "verification"
+      ],
+      "limit": 8
+    }
+  ]
+}

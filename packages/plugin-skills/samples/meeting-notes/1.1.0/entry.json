@@ -1,0 +1,31 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Meeting Notes",
+  "sections": [
+    {
+      "heading": "Decisions",
+      "tool": "fixture.meeting.read",
+      "fields": [
+        "text"
+      ],
+      "limit": 12,
+      "where": {
+        "field": "kind",
+        "equals": "decision"
+      }
+    },
+    {
+      "heading": "Action items",
+      "tool": "fixture.meeting.read",
+      "fields": [
+        "text",
+        "owner"
+      ],
+      "limit": 12,
+      "where": {
+        "field": "kind",
+        "equals": "action"
+      }
+    }
+  ]
+}

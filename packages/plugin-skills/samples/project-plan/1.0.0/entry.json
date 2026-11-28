@@ -1,0 +1,16 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Project Plan (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic implementation plan",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "approach",
+        "dependency",
+        "risk"
+      ],
+      "limit": 8
+    }
+  ]
+}

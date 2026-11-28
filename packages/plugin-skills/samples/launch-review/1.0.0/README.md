@@ -1,0 +1,5 @@
+# launch-review — Modified for open-instinct
+
+This inert `oi-skill-v1` package adapts a small workflow/report shape from `Trystan-SA/product-engineer-skills` at commit `5e0534c97f29b82a5e2077000eb1cb8732f03296` (`skills/launch-review/SKILL.md`), under MIT; upstream author attribution: Trystan Sarrade. The exact upstream bytes are retained at `third_party/product-engineer-skills/skills/launch-review/SKILL.md` (SHA-256 `9fccfcaa74066aab01a5c52eea3945bb2aefd3ba21ef01b2ed96ee05b82bbc74`), and the source license is retained at `third_party/product-engineer-skills/LICENSE`.
+
+Retains target/actual/status/data-quality/recommendation report fields with fictional values; no production metrics, flags, telemetry or deletion action occurs. All values are synthetic examples only. The package contains bounded JSON data and no executable code, external requests, credentials, real user or market data, filesystem side effects, browser activity, or live integration. Its unsigned placeholder is allowed only in fixture mode under owner policy; the declared `fixture.read` permission is required to render the example.

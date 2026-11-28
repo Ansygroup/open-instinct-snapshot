@@ -1,0 +1,32 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Local Memory Change History (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic before/after records",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "action",
+        "before",
+        "after",
+        "receipt"
+      ],
+      "limit": 8
+    },
+    {
+      "heading": "Evidence status",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "action",
+        "before",
+        "after",
+        "receipt"
+      ],
+      "limit": 4,
+      "where": {
+        "field": "action",
+        "equals": "forget-request"
+      }
+    }
+  ]
+}

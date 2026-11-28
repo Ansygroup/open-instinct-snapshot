@@ -1,0 +1,36 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Evaluation Signal Boundary (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Expected local stop signal",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "turn",
+        "observation",
+        "terminal_signal",
+        "classification"
+      ],
+      "limit": 8,
+      "where": {
+        "field": "kind",
+        "equals": "signal"
+      }
+    },
+    {
+      "heading": "Failure remains distinct",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "turn",
+        "observation",
+        "terminal_signal",
+        "classification"
+      ],
+      "limit": 8,
+      "where": {
+        "field": "kind",
+        "equals": "failure"
+      }
+    }
+  ]
+}

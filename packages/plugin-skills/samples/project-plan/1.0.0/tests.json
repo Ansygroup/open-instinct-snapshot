@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-project-plan",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "approach": "Local-only typed adapter with explicit owner policy.",
+          "dependency": "Existing package interfaces.",
+          "risk": "Unknown upstream behavior remains a question."
+        }
+      ]
+    },
+    "expectContains": [
+      "Local-only typed adapter with explicit owner policy.",
+      "Unknown upstream behavior remains a question."
+    ]
+  }
+]

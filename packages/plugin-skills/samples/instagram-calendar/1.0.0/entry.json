@@ -1,0 +1,17 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Instagram Calendar (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic content calendar",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "slot",
+        "format",
+        "hook",
+        "approval"
+      ],
+      "limit": 8
+    }
+  ]
+}

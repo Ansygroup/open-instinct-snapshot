@@ -1,0 +1,21 @@
+[
+  {
+    "id": "internal-link-audit-synthetic",
+    "tools": {
+      "fixture.seo.links": [
+        {
+          "source_path": "/fixtures/guide.md",
+          "target_path": "/fixtures/reference.md",
+          "anchor": "local reference example",
+          "reason": "synthetic topic relationship",
+          "status": "not crawled; review-only fixture"
+        }
+      ]
+    },
+    "expectContains": [
+      "/fixtures/guide.md",
+      "/fixtures/reference.md",
+      "not crawled"
+    ]
+  }
+]

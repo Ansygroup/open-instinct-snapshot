@@ -1,0 +1,10 @@
+[
+  {
+    "id": "memory-recall-fixture",
+    "tools": { "fixture.memory.recall": [
+      { "note": "Prefers concise status summaries", "why": "Owner correction", "source": "user_correction" },
+      { "note": "Uses local fixture mode", "why": "Recorded setup choice", "source": "owner_explicit" }
+    ] },
+    "expectContains": ["Provenance-aware Memory Recall", "Owner correction", "user_correction"]
+  }
+]

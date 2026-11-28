@@ -1,0 +1,17 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Instagram Hook and Script (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic script draft",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "hook_option",
+        "script_beat",
+        "evidence",
+        "status"
+      ],
+      "limit": 8
+    }
+  ]
+}

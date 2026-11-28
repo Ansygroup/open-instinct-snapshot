@@ -1,0 +1,20 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Feature Brief Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic feature brief",
+      "tool": "fixture.product.brief",
+      "fields": [
+        "problem",
+        "evidence",
+        "job_story",
+        "success_metric",
+        "baseline",
+        "target",
+        "kill_criteria"
+      ],
+      "limit": 8
+    }
+  ]
+}

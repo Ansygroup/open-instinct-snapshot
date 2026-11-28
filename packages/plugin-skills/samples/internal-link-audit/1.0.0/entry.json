@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Internal Link Audit (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic link graph candidates",
+      "tool": "fixture.seo.links",
+      "fields": [
+        "source_path",
+        "target_path",
+        "anchor",
+        "reason",
+        "status"
+      ],
+      "limit": 8
+    }
+  ]
+}

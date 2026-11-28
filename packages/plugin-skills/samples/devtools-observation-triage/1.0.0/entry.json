@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic DevTools Observation Triage (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic DevTools observations",
+      "tool": "fixture.devtools.observations",
+      "fields": [
+        "panel",
+        "observation",
+        "hypothesis",
+        "next_step",
+        "target_status"
+      ],
+      "limit": 8
+    }
+  ]
+}

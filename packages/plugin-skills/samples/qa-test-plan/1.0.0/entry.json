@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Qa Test Plan Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic QA test cases",
+      "tool": "fixture.qa.cases",
+      "fields": [
+        "test_id",
+        "test_type",
+        "precondition",
+        "steps",
+        "expected",
+        "priority"
+      ],
+      "limit": 8
+    }
+  ]
+}

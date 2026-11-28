@@ -1,0 +1,17 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Instagram Analytics Draft (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic analytics",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "sample_size",
+        "metric",
+        "observation",
+        "caveat"
+      ],
+      "limit": 8
+    }
+  ]
+}

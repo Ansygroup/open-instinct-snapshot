@@ -1,0 +1,19 @@
+[
+  {
+    "id": "r19-instagram-hook-script",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "hook_option": "Synthetic hook: One change made this easier.",
+          "script_beat": "Show the supplied example, then explain one takeaway.",
+          "evidence": "Owner brief only; no external claim.",
+          "status": "draft only"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic hook: One change made this easier.",
+      "draft only"
+    ]
+  }
+]

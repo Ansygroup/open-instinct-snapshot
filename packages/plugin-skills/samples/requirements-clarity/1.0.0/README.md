@@ -1,0 +1,5 @@
+# requirements-clarity — Modified for open-instinct
+
+This inert `oi-skill-v1` package adapts a small workflow/report shape from `softaworks/agent-toolkit` at commit `3027f20f3181758385a1bb8c022d4041dfb4de84` (`skills/requirements-clarity/SKILL.md`), under MIT; upstream author attribution: Leonardo Flores. The exact upstream bytes are retained at `third_party/agent-toolkit/skills/requirements-clarity/SKILL.md` (SHA-256 `c554f7779a6e8ba4f89c8f7b79738d2825aa39c64d2b5dcc36006534ef564924`), and the source license is retained at `third_party/agent-toolkit/LICENSE`.
+
+Retains the why/simpler/acceptance-criteria framing in a bounded synthetic record; it does not ask users questions, generate a real PRD, or write project files. All values are synthetic examples only. The package contains bounded JSON data and no executable code, external requests, credentials, real user or market data, filesystem side effects, browser activity, or live integration. Its unsigned placeholder is allowed only in fixture mode under owner policy; the declared `fixture.read` permission is required to render the example.

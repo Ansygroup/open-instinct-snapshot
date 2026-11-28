@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-project-specify",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "scenario": "Synthetic fixture user requests a bounded report.",
+          "requirement": "The report must cite one local fixture row.",
+          "acceptance": "A fake test checks the cited row."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic fixture user requests a bounded report.",
+      "A fake test checks the cited row."
+    ]
+  }
+]

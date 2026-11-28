@@ -1,0 +1,30 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Inbox Triage",
+  "sections": [
+    {
+      "heading": "Review first",
+      "tool": "fixture.inbox.read",
+      "fields": [
+        "subject"
+      ],
+      "limit": 12,
+      "where": {
+        "field": "priority",
+        "equals": "high"
+      }
+    },
+    {
+      "heading": "Read later",
+      "tool": "fixture.inbox.read",
+      "fields": [
+        "subject"
+      ],
+      "limit": 12,
+      "where": {
+        "field": "priority",
+        "equals": "normal"
+      }
+    }
+  ]
+}

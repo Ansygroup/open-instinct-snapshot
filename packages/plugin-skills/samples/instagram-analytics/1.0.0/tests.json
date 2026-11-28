@@ -1,0 +1,19 @@
+[
+  {
+    "id": "r19-instagram-analytics",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "sample_size": "Synthetic rows: 4",
+          "metric": "Synthetic completion rate: 0.50 (2 of 4)",
+          "observation": "Two fixture rows meet the declared condition.",
+          "caveat": "Not account analytics; no platform data collected."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic rows: 4",
+      "Not account analytics; no platform data collected."
+    ]
+  }
+]

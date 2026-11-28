@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-project-implement",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "task": "todo-fixture-01",
+          "result": "No implementation is executed by this fixture.",
+          "verification": "Report measured local tests and open blockers."
+        }
+      ]
+    },
+    "expectContains": [
+      "No implementation is executed by this fixture.",
+      "Report measured local tests and open blockers."
+    ]
+  }
+]

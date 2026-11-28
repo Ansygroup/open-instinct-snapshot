@@ -1,0 +1,10 @@
+[
+  {
+    "id": "docs-lookup-fixture",
+    "tools": { "fixture.docs.read": [
+      { "title": "Owner run guide", "path": "docs/OWNER-RUN-GUIDE.md", "excerpt": "Local checks and recovery instructions." },
+      { "title": "Fixture egress", "path": "packages/http-adapters/README.md", "excerpt": "DNS checks and pinned connections." }
+    ] },
+    "expectContains": ["Local Documentation Lookup", "Owner run guide", "OWNER-RUN-GUIDE.md"]
+  }
+]

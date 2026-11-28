@@ -1,0 +1,7 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Provenance-aware Memory Recall",
+  "sections": [
+    { "heading": "Relevant remembered facts", "tool": "fixture.memory.recall", "fields": ["note", "why", "source"], "limit": 10 }
+  ]
+}

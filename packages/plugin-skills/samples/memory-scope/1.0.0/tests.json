@@ -1,0 +1,43 @@
+[
+  {
+    "id": "r20-memory-scope",
+    "tools": {
+      "fixture.round20.rows": [
+        {
+          "kind": "scope",
+          "operation": "read",
+          "scope": "synthetic project scope",
+          "value": "invented preference only",
+          "result": "No user ID or hosted scope is present."
+        },
+        {
+          "kind": "scope",
+          "operation": "expire",
+          "scope": "ephemeral fixture",
+          "value": "synthetic day seven",
+          "result": "Expiry is illustrative; no background deletion runs."
+        },
+        {
+          "kind": "policy",
+          "operation": "resolve conflict",
+          "scope": "owner preference",
+          "value": "two invented candidate values",
+          "result": "Conflicts require owner choice."
+        },
+        {
+          "kind": "policy",
+          "operation": "render",
+          "scope": "fixture reader",
+          "value": "fixture.read",
+          "result": "Missing owner policy denies rendering."
+        }
+      ]
+    },
+    "expectContains": [
+      "No user ID or hosted scope is present.",
+      "Expiry is illustrative; no background deletion runs.",
+      "Conflicts require owner choice.",
+      "Missing owner policy denies rendering."
+    ]
+  }
+]

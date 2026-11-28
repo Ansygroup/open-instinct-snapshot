@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Memory Snapshot Triage (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic heap observations",
+      "tool": "fixture.memory.snapshots",
+      "fields": [
+        "runtime",
+        "snapshot_pair",
+        "object_growth",
+        "retaining_path",
+        "next_check",
+        "provenance"
+      ],
+      "limit": 8
+    }
+  ]
+}

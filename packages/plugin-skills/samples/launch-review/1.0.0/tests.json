@@ -1,0 +1,22 @@
+[
+  {
+    "id": "launch-review-synthetic",
+    "tools": {
+      "fixture.launch.review": [
+        {
+          "metric": "fictional first sample report saved",
+          "target": "at least 30 percent; invented target",
+          "actual": "22 percent; synthetic fixture value only",
+          "status": "below invented target; not measured",
+          "data_quality": "fictional complete event stream; no production data checked",
+          "recommendation": "review the fictional activation step before a new rollout decision"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic launch result",
+      "synthetic fixture value only",
+      "not measured"
+    ]
+  }
+]

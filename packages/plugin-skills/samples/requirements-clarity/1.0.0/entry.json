@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Requirements Clarification (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic requirement gaps",
+      "tool": "fixture.requirements.gaps",
+      "fields": [
+        "request",
+        "why",
+        "simpler_option",
+        "acceptance_criteria",
+        "status"
+      ],
+      "limit": 8
+    }
+  ]
+}

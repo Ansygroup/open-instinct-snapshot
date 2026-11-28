@@ -1,0 +1,30 @@
+[
+  {
+    "id": "qa-test-plan-synthetic",
+    "tools": {
+      "fixture.qa.cases": [
+        {
+          "test_id": "QA-FIXTURE-001",
+          "test_type": "boundary regression",
+          "precondition": "In-memory fake report fixture is empty.",
+          "steps": "Open the report list; submit no filters.",
+          "expected": "An empty-state message and a safe create action are shown.",
+          "priority": "medium"
+        },
+        {
+          "test_id": "QA-FIXTURE-002",
+          "test_type": "failure recovery",
+          "precondition": "Fake storage returns one timeout.",
+          "steps": "Submit a report title once.",
+          "expected": "The form value remains and a retry affordance appears; no duplicate write occurs.",
+          "priority": "high"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic QA test cases",
+      "QA-FIXTURE-001",
+      "no duplicate write occurs"
+    ]
+  }
+]

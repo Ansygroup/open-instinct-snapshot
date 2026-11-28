@@ -1,0 +1,20 @@
+{
+  "format": "oi-skill-v1",
+  "id": "flow-ux-budget",
+  "version": "1.0.0",
+  "entry": "entry.json",
+  "tests": "tests.json",
+  "needs": {
+    "tools": [
+      "fixture.flow.steps"
+    ],
+    "policy": [
+      "fixture.read"
+    ]
+  },
+  "signature": {
+    "algorithm": "placeholder",
+    "keyId": "UNSIGNED_LOCAL_FIXTURE",
+    "value": null
+  }
+}

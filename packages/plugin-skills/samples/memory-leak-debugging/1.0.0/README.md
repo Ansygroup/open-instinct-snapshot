@@ -1,0 +1,5 @@
+# memory-leak-debugging — Modified for open-instinct
+
+This inert `oi-skill-v1` package adapts a small workflow/report shape from `ChromeDevTools/chrome-devtools-mcp` at commit `597b029dc9f1c1bbb48b71dc3d8abf25efec6f8c` (`skills/memory-leak-debugging/SKILL.md`), under Apache-2.0; upstream author attribution: Chrome DevTools contributors. The exact upstream bytes are retained at `third_party/chrome-devtools-mcp/skills/memory-leak-debugging/SKILL.md` (SHA-256 `895127ac55a3f2c4e0ca9be496e84165eee6408637c2bcc5516d69170a8de80e`), and the source license is retained at `third_party/chrome-devtools-mcp/LICENSE`.
+
+Retains a high-level baseline/diff/retainer/next-check report shape with invented counts; no DevTools MCP tool, heap snapshot, CDP session, browser action or raw heap data is used. All values are synthetic examples only. The package contains bounded JSON data and no executable code, external requests, credentials, real user or market data, filesystem side effects, browser activity, or live integration. Its unsigned placeholder is allowed only in fixture mode under owner policy; the declared `fixture.read` permission is required to render the example.

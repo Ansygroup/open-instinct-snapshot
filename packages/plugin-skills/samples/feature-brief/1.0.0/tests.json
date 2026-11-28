@@ -1,0 +1,23 @@
+[
+  {
+    "id": "feature-brief-synthetic",
+    "tools": {
+      "fixture.product.brief": [
+        {
+          "problem": "Fictional users cannot find the saved-report action.",
+          "evidence": "Synthetic assumption only; no interviews or analytics were collected.",
+          "job_story": "When reviewing a report, I want to save it, so I can return to it later.",
+          "success_metric": "Share of eligible fixture sessions that save one report.",
+          "baseline": "unknown; measure before launch",
+          "target": "owner-set after baseline",
+          "kill_criteria": "Stop if the agreed review date passes without adoption or a safe mitigation."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic feature brief",
+      "Synthetic assumption only",
+      "unknown; measure before launch"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "devtools-observation-triage-synthetic",
+    "tools": {
+      "fixture.devtools.observations": [
+        {
+          "panel": "Elements",
+          "observation": "fixture node has no role",
+          "hypothesis": "synthetic role mapping may be absent",
+          "next_step": "check the fake semantic map",
+          "target_status": "no page target; no live DevTools"
+        }
+      ]
+    },
+    "expectContains": [
+      "Elements",
+      "fixture node has no role",
+      "check the fake semantic map",
+      "no page target"
+    ]
+  }
+]

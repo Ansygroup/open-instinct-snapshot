@@ -1,0 +1,22 @@
+[
+  {
+    "id": "flow-ux-budget-synthetic",
+    "tools": {
+      "fixture.flow.steps": [
+        {
+          "step_id": "FLOW-SIM-01",
+          "label": "open local fixture summary",
+          "clicks": "2",
+          "fields": "0",
+          "screens": "1",
+          "budget_status": "within synthetic budget; no browser used"
+        }
+      ]
+    },
+    "expectContains": [
+      "FLOW-SIM-01",
+      "2",
+      "within synthetic budget"
+    ]
+  }
+]

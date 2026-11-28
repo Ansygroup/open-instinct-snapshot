@@ -1,0 +1,16 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Project Constitution (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic governance template",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "principle",
+        "boundary",
+        "status"
+      ],
+      "limit": 8
+    }
+  ]
+}

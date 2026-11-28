@@ -1,0 +1,22 @@
+[
+  {
+    "id": "memory-leak-debugging-synthetic",
+    "tools": {
+      "fixture.memory.snapshots": [
+        {
+          "runtime": "fictional browser tab",
+          "snapshot_pair": "invented baseline and post-action summaries",
+          "object_growth": "DetachedWidget count: 4 to 19; illustrative only",
+          "retaining_path": "synthetic event listener retains a fictional widget",
+          "next_check": "inspect whether the listener is intentionally long-lived before proposing a change",
+          "provenance": "synthetic fixture; no heap file or browser session exists"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic heap observations",
+      "DetachedWidget count",
+      "no heap file or browser session exists"
+    ]
+  }
+]
