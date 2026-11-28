@@ -1,0 +1,21 @@
+[
+  {
+    "id": "c4-architecture-synthetic",
+    "tools": {
+      "fixture.architecture.elements": [
+        {
+          "level": "container; illustrative only",
+          "element": "Sample Console",
+          "technology": "fictional TypeScript web client",
+          "relationship": "reads a local fixture API over same-origin HTTP",
+          "boundary": "all names and links are synthetic; no deployment topology observed"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic system map",
+      "Sample Console",
+      "no deployment topology observed"
+    ]
+  }
+]

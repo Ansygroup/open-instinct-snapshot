@@ -1,0 +1,20 @@
+{
+  "format": "oi-skill-v1",
+  "id": "agent-safety-review",
+  "version": "1.0.0",
+  "entry": "entry.json",
+  "tests": "tests.json",
+  "needs": {
+    "tools": [
+      "fixture.agent.untrusted-inputs"
+    ],
+    "policy": [
+      "fixture.read"
+    ]
+  },
+  "signature": {
+    "algorithm": "placeholder",
+    "keyId": "UNSIGNED_LOCAL_FIXTURE",
+    "value": null
+  }
+}

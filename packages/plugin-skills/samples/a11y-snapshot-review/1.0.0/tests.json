@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a11y-snapshot-review-synthetic",
+    "tools": {
+      "fixture.a11y.findings": [
+        {
+          "role": "button",
+          "name": "Continue",
+          "issue": "missing accessible name",
+          "evidence": "synthetic tree row 4",
+          "recommended_check": "check the fake label mapping; snapshot-only"
+        }
+      ]
+    },
+    "expectContains": [
+      "button",
+      "Continue",
+      "missing accessible name",
+      "snapshot-only"
+    ]
+  }
+]

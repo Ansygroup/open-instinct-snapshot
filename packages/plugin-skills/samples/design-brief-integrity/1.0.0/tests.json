@@ -1,0 +1,44 @@
+[
+  {
+    "id": "r20-design-brief-integrity",
+    "tools": {
+      "fixture.round20.rows": [
+        {
+          "kind": "claim",
+          "element": "synthetic metrics line",
+          "claim": "A result is stated as a number.",
+          "evidence": "No source is present in the fixture.",
+          "safe_action": "Unsupported metrics remain unknown."
+        },
+        {
+          "kind": "claim",
+          "element": "synthetic endorsement line",
+          "claim": "A customer statement is proposed.",
+          "evidence": "No customer identity or quote exists.",
+          "safe_action": "Do not invent an endorsement."
+        },
+        {
+          "kind": "structure",
+          "element": "primary action",
+          "issue": "The draft uses a vague action label.",
+          "safe_action": "Keep the next step explicit and literal.",
+          "status": "Synthetic guidance only."
+        },
+        {
+          "kind": "structure",
+          "element": "missing evidence",
+          "issue": "A section has no supported detail.",
+          "safe_action": "Report the unknown instead of filling it with plausible content.",
+          "status": "No client identity, brand, or mascot is included."
+        }
+      ]
+    },
+    "expectContains": [
+      "Unsupported metrics remain unknown.",
+      "Do not invent an endorsement.",
+      "Keep the next step explicit and literal.",
+      "Report the unknown instead of filling it with plausible content.",
+      "No client identity, brand, or mascot is included."
+    ]
+  }
+]

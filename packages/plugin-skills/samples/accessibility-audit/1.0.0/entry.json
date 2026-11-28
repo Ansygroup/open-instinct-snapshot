@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Accessibility Audit Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic accessibility findings",
+      "tool": "fixture.accessibility.findings",
+      "fields": [
+        "element",
+        "criterion",
+        "severity",
+        "evidence",
+        "recommendation"
+      ],
+      "limit": 8
+    }
+  ]
+}

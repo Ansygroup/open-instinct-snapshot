@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic C4 Architecture Notes (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic system map",
+      "tool": "fixture.architecture.elements",
+      "fields": [
+        "level",
+        "element",
+        "technology",
+        "relationship",
+        "boundary"
+      ],
+      "limit": 8
+    }
+  ]
+}

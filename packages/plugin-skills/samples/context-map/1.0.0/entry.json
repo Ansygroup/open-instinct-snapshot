@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Context Map Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic context inventory",
+      "tool": "fixture.context.sources",
+      "fields": [
+        "artifact",
+        "source_class",
+        "trust",
+        "allowed_use",
+        "verification"
+      ],
+      "limit": 8
+    }
+  ]
+}

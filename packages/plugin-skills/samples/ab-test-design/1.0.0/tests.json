@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ab-test-design-synthetic",
+    "tools": {
+      "fixture.experiment.design": [
+        {
+          "hypothesis": "For fictional trial accounts, a shorter setup may increase first report creation.",
+          "primary_metric": "first report created within seven days",
+          "guardrails": "synthetic error rate and support rate remain within invented limits",
+          "randomization_unit": "fictional workspace account",
+          "mde": "12 percent relative lift; illustrative only",
+          "sample_size": "120 synthetic accounts per arm; not a statistical recommendation",
+          "duration": "two invented weeks; no real traffic observed",
+          "decision_rule": "do not peek; require the primary threshold and both synthetic guardrails"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic experiment plan",
+      "120 synthetic accounts per arm",
+      "no real traffic observed"
+    ]
+  }
+]

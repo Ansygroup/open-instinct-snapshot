@@ -1,0 +1,5 @@
+# c4-architecture — Modified for open-instinct
+
+This inert `oi-skill-v1` package adapts a small workflow/report shape from `softaworks/agent-toolkit` at commit `3027f20f3181758385a1bb8c022d4041dfb4de84` (`skills/c4-architecture/SKILL.md`), under MIT; upstream author attribution: Leonardo Flores. The exact upstream bytes are retained at `third_party/agent-toolkit/skills/c4-architecture/SKILL.md` (SHA-256 `e27b4bac48f6da02183013f5ae8e35573774d96a3c5bf1ca24870a045135d1a6`), and the source license is retained at `third_party/agent-toolkit/LICENSE`.
+
+Retains a compact system/container/relationship documentation shape as one invented record; no codebase, diagram renderer, deployment or runtime is inspected. All values are synthetic examples only. The package contains bounded JSON data and no executable code, external requests, credentials, real user or market data, filesystem side effects, browser activity, or live integration. Its unsigned placeholder is allowed only in fixture mode under owner policy; the declared `fixture.read` permission is required to render the example.

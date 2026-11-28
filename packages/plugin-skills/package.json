@@ -1,0 +1,44 @@
+{
+  "name": "@open-instinct/plugin-skills",
+  "version": "0.1.0",
+  "description": "Data-only versioned fixture skill packages and A/B replay",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "NOTICE",
+    "NOTICE.third-party.txt",
+    "LICENSES",
+    "samples"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@open-instinct/outcome-ledger": "workspace:*",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "@open-instinct/agent-orchestra": "workspace:*",
+    "@open-instinct/eval-harness": "workspace:*",
+    "@open-instinct/skill-lab": "workspace:*",
+    "@open-instinct/owner-policy": "workspace:*"
+  }
+}

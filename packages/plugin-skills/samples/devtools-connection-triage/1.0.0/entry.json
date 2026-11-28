@@ -1,0 +1,18 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic DevTools Connection Triage (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic connection triage",
+      "tool": "fixture.devtools.triage",
+      "fields": [
+        "symptom",
+        "observation",
+        "safe_action",
+        "retry_policy",
+        "evidence"
+      ],
+      "limit": 8
+    }
+  ]
+}

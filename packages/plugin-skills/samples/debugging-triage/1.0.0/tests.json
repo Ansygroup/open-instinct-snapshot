@@ -1,0 +1,20 @@
+[
+  {
+    "id": "debugging-triage-synthetic",
+    "tools": {
+      "fixture.debug.observations": [
+        {
+          "symptom": "EMA warmup differs by one step",
+          "observation": "The first displayed period-3 value appears at relative step 2.",
+          "hypothesis": "The consumer may be using a first-value seed instead of an SMA seed.",
+          "next_check": "Compare the three-value seed with the hand-computed period-3 mean of 2.0.",
+          "provenance": "Synthetic debugging note; not a verified production defect."
+        }
+      ]
+    },
+    "expectContains": [
+    "EMA warmup differs by one step",
+    "period-3 mean of 2.0"
+    ]
+  }
+]

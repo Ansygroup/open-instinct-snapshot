@@ -1,0 +1,7 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Accessibility Snapshot Inspection",
+  "sections": [
+    { "heading": "Interactive controls", "tool": "fixture.browser.snapshot", "fields": ["role", "name", "ref"], "limit": 20, "where": { "field": "interactive", "equals": "true" } }
+  ]
+}

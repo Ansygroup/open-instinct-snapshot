@@ -1,0 +1,20 @@
+[
+  {
+    "id": "customer-pain-map-synthetic",
+    "tools": {
+      "fixture.research.notes": [
+        {
+          "segment": "fictional maintainer",
+          "need": "reduce duplicate test setup",
+          "observation": "synthetic note: repeated fixture setup appears in two local tests",
+          "confidence": "low; one invented note",
+          "provenance": "Synthetic example; no interviews, recordings, or personal data."
+        }
+      ]
+    },
+    "expectContains": [
+      "fictional maintainer",
+      "reduce duplicate test setup"
+    ]
+  }
+]

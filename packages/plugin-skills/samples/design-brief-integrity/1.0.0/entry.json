@@ -1,0 +1,36 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Design-Brief Integrity Review (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Evidence-backed content",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "element",
+        "claim",
+        "evidence",
+        "safe_action"
+      ],
+      "limit": 8,
+      "where": {
+        "field": "kind",
+        "equals": "claim"
+      }
+    },
+    {
+      "heading": "Structure and unknowns",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "element",
+        "issue",
+        "safe_action",
+        "status"
+      ],
+      "limit": 8,
+      "where": {
+        "field": "kind",
+        "equals": "structure"
+      }
+    }
+  ]
+}

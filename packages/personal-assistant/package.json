@@ -1,0 +1,30 @@
+{
+  "name": "@open-instinct/personal-assistant",
+  "version": "0.1.0",
+  "description": "Private file-backed personal-assistant state, durable wakes, exact-shape approvals, and fake-only adapters",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "NOTICE", "fixtures", "scripts"],
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "eval:demo": "pnpm run build && node scripts/run-demo-eval.mjs",
+    "eval:demo:v2": "pnpm run build && node scripts/run-demo-eval-v2.mjs"
+  },
+  "dependencies": {
+    "@open-instinct/memory-evolve": "workspace:*",
+    "@open-instinct/owner-policy": "workspace:*",
+    "@open-instinct/skill-lab": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

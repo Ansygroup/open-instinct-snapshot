@@ -1,0 +1,11 @@
+[
+  {
+    "id": "browser-inspect-fixture",
+    "tools": { "fixture.browser.snapshot": [
+      { "role": "heading", "name": "Account settings", "ref": "@e1", "interactive": "false" },
+      { "role": "button", "name": "Save changes", "ref": "@e2", "interactive": "true" },
+      { "role": "textbox", "name": "Display name", "ref": "@e3", "interactive": "true" }
+    ] },
+    "expectContains": ["Accessibility Snapshot Inspection", "Save changes", "@e2"]
+  }
+]

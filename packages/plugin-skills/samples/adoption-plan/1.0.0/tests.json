@@ -1,0 +1,20 @@
+[
+  {
+    "id": "adoption-plan-synthetic",
+    "tools": {
+      "fixture.adoption.funnel": [
+        {
+          "stage": "activated",
+          "definition": "fictional workspace owner saves a first sample report after seeing the entry point",
+          "metric": "synthetic activation = fictional first saves divided by fictional starts",
+          "example_value": "4 of 9 invented starts; not product analytics"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic adoption funnel",
+      "activated",
+      "not product analytics"
+    ]
+  }
+]

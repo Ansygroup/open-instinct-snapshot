@@ -1,0 +1,21 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic A/B Experiment Plan (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic experiment plan",
+      "tool": "fixture.experiment.design",
+      "fields": [
+        "hypothesis",
+        "primary_metric",
+        "guardrails",
+        "randomization_unit",
+        "mde",
+        "sample_size",
+        "duration",
+        "decision_rule"
+      ],
+      "limit": 8
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-context-decisions",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "term": "fixture row",
+          "definition": "A local fake input with no external effect.",
+          "evidence_status": "Synthetic example; not a product claim."
+        }
+      ]
+    },
+    "expectContains": [
+      "A local fake input with no external effect.",
+      "Synthetic example; not a product claim."
+    ]
+  }
+]

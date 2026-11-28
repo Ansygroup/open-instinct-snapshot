@@ -1,0 +1,21 @@
+[
+  {
+    "id": "devtools-connection-triage-synthetic",
+    "tools": {
+      "fixture.devtools.triage": [
+        {
+          "symptom": "empty synthetic page list",
+          "observation": "the fake report declares zero connected targets",
+          "safe_action": "stop; no retry or configuration change is made",
+          "retry_policy": "no retry against a real browser or network",
+          "evidence": "in-memory fixture"
+        }
+      ]
+    },
+    "expectContains": [
+      "empty synthetic page list",
+      "stop; no retry",
+      "in-memory fixture"
+    ]
+  }
+]

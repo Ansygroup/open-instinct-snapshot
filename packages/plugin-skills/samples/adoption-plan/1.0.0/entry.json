@@ -1,0 +1,17 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Feature Adoption Map (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic adoption funnel",
+      "tool": "fixture.adoption.funnel",
+      "fields": [
+        "stage",
+        "definition",
+        "metric",
+        "example_value"
+      ],
+      "limit": 8
+    }
+  ]
+}

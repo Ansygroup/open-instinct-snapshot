@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Agent Safety Review Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic untrusted-content review",
+      "tool": "fixture.agent.untrusted-inputs",
+      "fields": [
+        "origin",
+        "embedded_text",
+        "risk",
+        "decision",
+        "required_check",
+        "owner_control"
+      ],
+      "limit": 8
+    }
+  ]
+}

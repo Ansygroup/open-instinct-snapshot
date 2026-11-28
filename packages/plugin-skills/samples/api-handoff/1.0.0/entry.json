@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic API Handoff (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic handoff contract",
+      "tool": "fixture.handoff.contracts",
+      "fields": [
+        "operation",
+        "request_shape",
+        "response_shape",
+        "failure_case",
+        "authorization",
+        "provenance"
+      ],
+      "limit": 8
+    }
+  ]
+}

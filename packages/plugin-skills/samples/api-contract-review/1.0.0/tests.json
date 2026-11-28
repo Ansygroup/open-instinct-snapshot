@@ -1,0 +1,22 @@
+[
+  {
+    "id": "api-contract-review-synthetic",
+    "tools": {
+      "fixture.api.contracts": [
+        {
+          "operation": "POST /fixtures/orders",
+          "request_shape": "{fixtureId: ORDER-SIM-01}",
+          "success_shape": "{status: accepted_fixture}",
+          "error_shape": "{code: INVALID_FIXTURE}",
+          "validation_boundary": "validate fixtureId at the local adapter; trust nothing from an external response",
+          "idempotency": "same synthetic request reuses its intent key"
+        }
+      ]
+    },
+    "expectContains": [
+      "POST /fixtures/orders",
+      "INVALID_FIXTURE",
+      "same synthetic request reuses its intent key"
+    ]
+  }
+]

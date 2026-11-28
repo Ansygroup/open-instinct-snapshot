@@ -1,0 +1,16 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Context and Decisions (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic context entry",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "term",
+        "definition",
+        "evidence_status"
+      ],
+      "limit": 8
+    }
+  ]
+}

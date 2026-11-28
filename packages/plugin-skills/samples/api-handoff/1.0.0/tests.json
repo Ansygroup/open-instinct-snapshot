@@ -1,0 +1,22 @@
+[
+  {
+    "id": "api-handoff-synthetic",
+    "tools": {
+      "fixture.handoff.contracts": [
+        {
+          "operation": "GET /fixtures/bars",
+          "request_shape": "{seriesId: SIM-ALPHA, limit: 2}",
+          "response_shape": "two bounded synthetic bars",
+          "failure_case": "unknown series returns an empty fixture result",
+          "authorization": "no credentials; local fixture only",
+          "provenance": "Synthetic contract; no endpoint is called."
+        }
+      ]
+    },
+    "expectContains": [
+      "GET /fixtures/bars",
+      "empty fixture result",
+      "no credentials"
+    ]
+  }
+]

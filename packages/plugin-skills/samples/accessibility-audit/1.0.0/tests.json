@@ -1,0 +1,28 @@
+[
+  {
+    "id": "accessibility-audit-synthetic",
+    "tools": {
+      "fixture.accessibility.findings": [
+        {
+          "element": "Checkout submit button",
+          "criterion": "Keyboard focus visibility",
+          "severity": "moderate",
+          "evidence": "Synthetic fixture: focus outline is not visible after tab navigation.",
+          "recommendation": "Add a visible focus indicator and recheck with keyboard-only navigation."
+        },
+        {
+          "element": "Email field",
+          "criterion": "Programmatic label",
+          "severity": "moderate",
+          "evidence": "Synthetic fixture: accessible name is empty.",
+          "recommendation": "Associate a visible label and verify the computed accessible name."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic accessibility findings",
+      "Checkout submit button",
+      "Programmatic label"
+    ]
+  }
+]
