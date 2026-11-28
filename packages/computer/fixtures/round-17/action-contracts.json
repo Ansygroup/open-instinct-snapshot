@@ -1,0 +1,489 @@
+{
+  "format": "oi-computer-action-fixtures-v1",
+  "modified": "Modified for open-instinct",
+  "fixtureOnly": true,
+  "boundary": {
+    "execution": "record-only",
+    "driver": "test-local-fake",
+    "network": false,
+    "physicalInput": false,
+    "screenCapture": false,
+    "filesystemWrites": false,
+    "realDesktopState": false,
+    "imageBytes": false
+  },
+  "sources": [
+    {
+      "repository": "trycua/cua",
+      "license": "MIT",
+      "revision": "5723626d5c86fa41d39e0be9ed6e122a0d8ed6e8",
+      "sourceFiles": [
+        "libs/cua-driver/contract/manifest.json"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "sourceTool": "click",
+          "sourceFile": "libs/cua-driver/contract/manifest.json",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["target", "delivery_mode"],
+            "properties": {
+              "target": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["kind"],
+                "properties": {
+                  "kind": { "type": "string", "enum": ["window", "desktop"] },
+                  "display_id": { "type": "string", "maxLength": 64 },
+                  "pid": { "type": "integer", "minimum": 0 },
+                  "window_id": { "type": "integer", "minimum": 0 }
+                }
+              },
+              "delivery_mode": { "type": "string", "enum": ["background", "foreground"] },
+              "element_token": { "type": "string", "pattern": "^s[0-9a-f]{8}:[0-9]+$" },
+              "x": { "type": "integer", "minimum": 0, "maximum": 1200 },
+              "y": { "type": "integer", "minimum": 0, "maximum": 750 },
+              "button": { "type": "string", "enum": ["left", "right", "middle"] },
+              "count": { "type": "integer", "minimum": 1, "maximum": 3 }
+            }
+          },
+          "example": {
+            "target": { "kind": "desktop", "display_id": "primary" },
+            "delivery_mode": "background",
+            "x": 24,
+            "y": 42,
+            "button": "left",
+            "count": 1
+          }
+        },
+        {
+          "action": "type",
+          "sourceTool": "type_text",
+          "sourceFile": "libs/cua-driver/contract/manifest.json",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text"],
+            "properties": {
+              "text": { "type": "string", "maxLength": 10000 },
+              "target": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["kind"],
+                "properties": {
+                  "kind": { "type": "string", "enum": ["window", "desktop"] },
+                  "display_id": { "type": "string", "maxLength": 64 },
+                  "pid": { "type": "integer", "minimum": 0 },
+                  "window_id": { "type": "integer", "minimum": 0 }
+                }
+              }
+            }
+          },
+          "example": {
+            "text": "Fixture-only text",
+            "target": { "kind": "window", "pid": 1, "window_id": 1 }
+          }
+        },
+        {
+          "action": "scroll",
+          "sourceTool": "scroll",
+          "sourceFile": "libs/cua-driver/contract/manifest.json",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["x", "y", "direction"],
+            "properties": {
+              "x": { "type": "integer", "minimum": 0, "maximum": 1200 },
+              "y": { "type": "integer", "minimum": 0, "maximum": 750 },
+              "direction": { "type": "string", "enum": ["up", "down", "left", "right"] },
+              "amount": { "type": "integer", "minimum": 1, "maximum": 50 },
+              "by": { "type": "string", "enum": ["line", "page"] }
+            }
+          },
+          "example": { "x": 80, "y": 120, "direction": "down", "amount": 2, "by": "line" }
+        },
+        {
+          "action": "screenshot",
+          "sourceTool": "get_desktop_state",
+          "sourceFile": "libs/cua-driver/contract/manifest.json",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "max_image_dimension": { "type": "integer", "minimum": 0, "maximum": 4096 }
+            }
+          },
+          "example": { "max_image_dimension": 640 },
+          "fixtureOutput": {
+            "mimeType": "image/png",
+            "width": 640,
+            "height": 360,
+            "placeholder": true,
+            "bytes": null
+          }
+        },
+        {
+          "action": "key",
+          "sourceTool": "press_key",
+          "sourceFile": "libs/cua-driver/contract/manifest.json",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key"],
+            "properties": {
+              "key": { "type": "string", "minLength": 1, "maxLength": 40 },
+              "modifiers": {
+                "type": "array",
+                "minItems": 0,
+                "maxItems": 4,
+                "items": { "type": "string", "enum": ["ctrl", "shift", "alt", "meta"] }
+              },
+              "target": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["kind"],
+                "properties": {
+                  "kind": { "type": "string", "enum": ["window", "desktop"] },
+                  "display_id": { "type": "string", "maxLength": 64 },
+                  "pid": { "type": "integer", "minimum": 0 },
+                  "window_id": { "type": "integer", "minimum": 0 }
+                }
+              }
+            }
+          },
+          "example": { "key": "enter", "modifiers": [], "target": { "kind": "desktop", "display_id": "primary" } }
+        }
+      ],
+      "skipped": [
+        { "action": "wait", "reason": "No dedicated wait tool is declared in this pinned contract manifest." }
+      ]
+    },
+    {
+      "repository": "vercel-labs/agent-desktop",
+      "license": "Apache-2.0",
+      "revision": "ce2ddf07226346818de2a1c6bae9869cfad142df",
+      "sourceFiles": [
+        "crates/core/src/actions/action.rs",
+        "apps/docs/content/docs/commands/interaction.mdx",
+        "apps/docs/content/docs/commands/keyboard.mdx",
+        "apps/docs/content/docs/commands/scroll.mdx",
+        "apps/docs/content/docs/commands/observation.mdx",
+        "apps/docs/content/docs/commands/wait.mdx"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "sourceTool": "click",
+          "sourceFile": "apps/docs/content/docs/commands/interaction.mdx",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ref"],
+            "properties": {
+              "ref": { "type": "string", "minLength": 1, "maxLength": 128 },
+              "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 }
+            }
+          },
+          "example": { "ref": "@fixture:e1", "timeout_ms": 1000 }
+        },
+        {
+          "action": "type",
+          "sourceTool": "type",
+          "sourceFile": "apps/docs/content/docs/commands/interaction.mdx",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ref", "text"],
+            "properties": {
+              "ref": { "type": "string", "minLength": 1, "maxLength": 128 },
+              "text": { "type": "string", "maxLength": 10000 },
+              "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 },
+              "interval_ms": { "type": "integer", "minimum": 1, "maximum": 2000 }
+            }
+          },
+          "example": { "ref": "@fixture:e2", "text": "Fixture-only text", "interval_ms": 25 }
+        },
+        {
+          "action": "scroll",
+          "sourceTool": "scroll",
+          "sourceFile": "apps/docs/content/docs/commands/scroll.mdx",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ref"],
+            "properties": {
+              "ref": { "type": "string", "minLength": 1, "maxLength": 128 },
+              "direction": { "type": "string", "enum": ["up", "down", "left", "right"] },
+              "amount": { "type": "integer", "minimum": 1, "maximum": 100 },
+              "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 }
+            }
+          },
+          "example": { "ref": "@fixture:e3", "direction": "down", "amount": 2 }
+        },
+        {
+          "action": "screenshot",
+          "sourceTool": "screenshot",
+          "sourceFile": "apps/docs/content/docs/commands/observation.mdx",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["target"],
+            "properties": {
+              "target": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["kind"],
+                "properties": {
+                  "kind": { "type": "string", "enum": ["app", "window", "display"] },
+                  "app": { "type": "string", "maxLength": 64 },
+                  "window_id": { "type": "integer", "minimum": 1 },
+                  "screen": { "type": "integer", "minimum": 0, "maximum": 16 }
+                }
+              }
+            }
+          },
+          "example": { "target": { "kind": "window", "window_id": 7 } },
+          "fixtureOutput": {
+            "format": "png",
+            "width": 640,
+            "height": 360,
+            "placeholder": true,
+            "bytes": null
+          }
+        },
+        {
+          "action": "key",
+          "sourceTool": "press",
+          "sourceFile": "apps/docs/content/docs/commands/keyboard.mdx",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["combo"],
+            "properties": {
+              "combo": { "type": "string", "minLength": 1, "maxLength": 64 },
+              "app": { "type": "string", "maxLength": 64 },
+              "window_id": { "type": "integer", "minimum": 1 }
+            }
+          },
+          "example": { "combo": "ctrl+shift+z" }
+        },
+        {
+          "action": "wait",
+          "sourceTool": "wait",
+          "sourceFile": "apps/docs/content/docs/commands/wait.mdx",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["milliseconds"],
+                "properties": { "milliseconds": { "type": "integer", "minimum": 0, "maximum": 30000 } }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["element", "predicate"],
+                "properties": {
+                  "element": { "type": "string", "minLength": 1, "maxLength": 128 },
+                  "predicate": { "type": "string", "enum": ["exists", "enabled", "visible", "actionable", "value"] },
+                  "value": { "type": "string", "maxLength": 200 },
+                  "action": { "type": "string", "enum": ["click", "type", "set-value", "clear"] },
+                  "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["text"],
+                "properties": {
+                  "text": { "type": "string", "minLength": 1, "maxLength": 200 },
+                  "count": { "type": "integer", "minimum": 1, "maximum": 50 },
+                  "app": { "type": "string", "maxLength": 64 },
+                  "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["window"],
+                "properties": {
+                  "window": { "type": "string", "minLength": 1, "maxLength": 128 },
+                  "app": { "type": "string", "maxLength": 64 },
+                  "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["event"],
+                "properties": {
+                  "event": { "type": "string", "enum": ["window-opened", "window-closed", "app-launched", "app-terminated", "focus-changed", "surface-appeared", "surface-dismissed"] },
+                  "window_id": { "type": "integer", "minimum": 1 },
+                  "timeout_ms": { "type": "integer", "minimum": 1, "maximum": 30000 }
+                }
+              }
+            ]
+          },
+          "example": { "milliseconds": 1 }
+        }
+      ],
+      "omissions": [
+        "Screenshot output paths and live image bytes are removed; the fixture includes placeholder dimensions only.",
+        "The press --force option and held-key commands are not represented."
+      ]
+    },
+    {
+      "repository": "simular-ai/Agent-S",
+      "license": "Apache-2.0",
+      "revision": "4d0ea23881959656c92dcf1ff90019ff83f75455",
+      "sourceFiles": [
+        "gui_agents/s1/aci/WindowsOSACI.py",
+        "gui_agents/s1/cli_app.py"
+      ],
+      "actions": [
+        {
+          "action": "click",
+          "sourceTool": "click",
+          "sourceFile": "gui_agents/s1/aci/WindowsOSACI.py",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["element_id"],
+            "properties": {
+              "element_id": { "type": "integer", "minimum": 0, "maximum": 10000 },
+              "num_clicks": { "type": "integer", "minimum": 1, "maximum": 3 },
+              "button_type": { "type": "string", "enum": ["left", "middle", "right"] },
+              "hold_keys": {
+                "type": "array",
+                "minItems": 0,
+                "maxItems": 4,
+                "items": { "type": "string", "enum": ["ctrl", "shift", "alt", "meta"] }
+              }
+            }
+          },
+          "example": { "element_id": 7, "num_clicks": 2, "button_type": "left", "hold_keys": [] }
+        },
+        {
+          "action": "type",
+          "sourceTool": "type",
+          "sourceFile": "gui_agents/s1/aci/WindowsOSACI.py",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "element_id": { "type": "integer", "minimum": 0, "maximum": 10000 },
+              "text": { "type": "string", "maxLength": 5000 },
+              "overwrite": { "type": "boolean" },
+              "enter": { "type": "boolean" }
+            }
+          },
+          "example": { "element_id": 7, "text": "Fixture-only text", "overwrite": false, "enter": false }
+        },
+        {
+          "action": "scroll",
+          "sourceTool": "scroll",
+          "sourceFile": "gui_agents/s1/aci/WindowsOSACI.py",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["element_id", "clicks"],
+            "properties": {
+              "element_id": { "type": "integer", "minimum": 0, "maximum": 10000 },
+              "clicks": { "type": "integer", "minimum": -50, "maximum": 50 }
+            }
+          },
+          "example": { "element_id": 7, "clicks": -2 }
+        },
+        {
+          "action": "screenshot",
+          "sourceTool": "observation.screenshot",
+          "sourceFile": "gui_agents/s1/cli_app.py",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {}
+          },
+          "example": {},
+          "outputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["screenshot"],
+            "properties": {
+              "screenshot": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["mimeType", "width", "height", "placeholder"],
+                "properties": {
+                  "mimeType": { "type": "string", "enum": ["image/png"] },
+                  "width": { "type": "integer", "minimum": 1, "maximum": 4096 },
+                  "height": { "type": "integer", "minimum": 1, "maximum": 4096 },
+                  "placeholder": { "type": "boolean", "enum": [true] },
+                  "bytes": { "type": "null" }
+                }
+              }
+            }
+          },
+          "fixtureOutput": {
+            "screenshot": { "mimeType": "image/png", "width": 640, "height": 360, "placeholder": true, "bytes": null }
+          }
+        },
+        {
+          "action": "key",
+          "sourceTool": "hotkey",
+          "sourceFile": "gui_agents/s1/aci/WindowsOSACI.py",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["keys"],
+            "properties": {
+              "keys": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 8,
+                "items": { "type": "string", "minLength": 1, "maxLength": 20 }
+              }
+            }
+          },
+          "example": { "keys": ["ctrl", "k"] }
+        },
+        {
+          "action": "wait",
+          "sourceTool": "wait",
+          "sourceFile": "gui_agents/s1/aci/WindowsOSACI.py",
+          "modification": "Modified for open-instinct",
+          "inputSchema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["time"],
+            "properties": {
+              "time": { "type": "number", "minimum": 0, "maximum": 30 }
+            }
+          },
+          "example": { "time": 0.25 }
+        }
+      ],
+      "omissions": [
+        "pyautogui command generation/calls, key down/up, and live screenshot bytes are not copied or executed.",
+        "Only method parameter types/docstrings and the screenshot observation-field shape informed these inert schemas."
+      ]
+    }
+  ]
+}

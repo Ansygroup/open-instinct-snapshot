@@ -1,0 +1,6 @@
+<!-- Copyright (c) the project owner -->
+# Notice
+
+`@open-instinct/finance-fixtures` contains original, locally authored synthetic test data. It includes no upstream source code, source datasets, live market data, provider implementation, or real account information. See [`docs/VENDORING.md`](../../docs/VENDORING.md#round-15-part-f-synthetic-finance-fixtures) for the bounded source review and dispositions.
+
+Every numeric price, quote, balance, fee, and fill in this package is fictional and expressed in arbitrary units. These records are for offline software tests and examples only; they are not financial advice, investment research, trading signals, or evidence of strategy performance.

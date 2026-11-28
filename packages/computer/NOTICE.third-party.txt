@@ -1,0 +1,9 @@
+# Third-party attribution for inert Round 17 fixtures
+
+The data-only action contracts in `fixtures/round-17/action-contracts.json` are marked “Modified for open-instinct” and were adapted from the following licensed sources:
+
+- `trycua/cua`, MIT, commit `5723626d5c86fa41d39e0be9ed6e122a0d8ed6e8`; selected contract manifest. License and hash record: `third_party/trycua-cua/`.
+- `vercel-labs/agent-desktop`, Apache-2.0, commit `ce2ddf07226346818de2a1c6bae9869cfad142df`; action enum and CLI reference docs. License and hash record: `third_party/agent-desktop/`.
+- `simular-ai/Agent-S`, Apache-2.0, commit `4d0ea23881959656c92dcf1ff90019ff83f75455`; only documented method signatures and screenshot observation shape. License and hash record: `third_party/agent-s/`.
+
+The Round 17 package fixture tests use a recording fake only. No upstream driver, OS automation implementation, screenshot capture, network client, or input-injection code is included or executed. See `fixtures/round-17/README.md`, `THIRD_PARTY_NOTICES.md`, and `docs/VENDORING.md` for file-level dispositions and hashes.

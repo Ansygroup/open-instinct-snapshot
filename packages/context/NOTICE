@@ -1,0 +1,3 @@
+Copyright (c) the project owner.
+
+The bounded output helper in `src/output-limit.ts` is original Open Instinct code and is marked “Modified for open-instinct.” Headroom is acknowledged as a conceptual output-shaping reference only. No Headroom code or dependency is included; the pinned Apache-2.0 review snapshot and license are retained in the repository at `third_party/headroom/`.
