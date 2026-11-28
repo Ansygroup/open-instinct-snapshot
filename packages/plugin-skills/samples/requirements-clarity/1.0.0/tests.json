@@ -1,0 +1,21 @@
+[
+  {
+    "id": "requirements-clarity-synthetic",
+    "tools": {
+      "fixture.requirements.gaps": [
+        {
+          "request": "fictional team asks for a saved report shortcut",
+          "why": "reduce repeated navigation in an invented workflow",
+          "simpler_option": "remember the last-used report locally before adding a new dashboard",
+          "acceptance_criteria": "sample workspace opens its saved report in two synthetic steps",
+          "status": "illustrative draft; no user requirement was gathered"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic requirement gaps",
+      "remember the last-used report locally",
+      "no user requirement was gathered"
+    ]
+  }
+]

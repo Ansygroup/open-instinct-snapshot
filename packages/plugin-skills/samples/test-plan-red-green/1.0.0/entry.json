@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Red-Green Test Plan (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic red-green test plan",
+      "tool": "fixture.tdd.cases",
+      "fields": [
+        "case_id",
+        "phase",
+        "precondition",
+        "action",
+        "expected",
+        "provenance"
+      ],
+      "limit": 8
+    }
+  ]
+}

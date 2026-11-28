@@ -1,0 +1,20 @@
+{
+  "format": "oi-skill-v1",
+  "id": "seo-blog-intro",
+  "version": "1.0.0",
+  "entry": "entry.json",
+  "tests": "tests.json",
+  "needs": {
+    "tools": [
+      "fixture.seo.content-brief"
+    ],
+    "policy": [
+      "fixture.read"
+    ]
+  },
+  "signature": {
+    "algorithm": "placeholder",
+    "keyId": "UNSIGNED_LOCAL_FIXTURE",
+    "value": null
+  }
+}

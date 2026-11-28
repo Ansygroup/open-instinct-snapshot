@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Seo Blog Intro Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic editorial brief",
+      "tool": "fixture.seo.content-brief",
+      "fields": [
+        "topic",
+        "intent",
+        "reader",
+        "practical_stakes",
+        "journey_teaser",
+        "claim_limit"
+      ],
+      "limit": 8
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "YouTube Analytics Draft (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic analytics",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "sample_size",
+        "observation",
+        "hypothesis",
+        "caveat"
+      ],
+      "limit": 8
+    }
+  ]
+}

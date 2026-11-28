@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ui-assert-fixture",
+    "tools": { "fixture.ui.assertions": [
+      { "name": "Settings heading", "result": "pass", "detail": "Heading is present" },
+      { "name": "Save button", "result": "pass", "detail": "Button is enabled" },
+      { "name": "Legacy control", "result": "fail", "detail": "Not present in snapshot" }
+    ] },
+    "expectContains": ["Read-only UI Assertion Review", "Settings heading", "pass", "Legacy control"]
+  }
+]

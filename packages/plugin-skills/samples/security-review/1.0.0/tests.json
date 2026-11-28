@@ -1,0 +1,22 @@
+[
+  {
+    "id": "security-review-synthetic",
+    "tools": {
+      "fixture.security.boundaries": [
+        {
+          "asset": "Uploaded document",
+          "trust_boundary": "Untrusted file bytes enter parser",
+          "abuse_case": "Oversized or malformed file attempts resource exhaustion.",
+          "impact": "Synthetic risk: the import job may fail or consume excess resources.",
+          "control": "Validate type and size before parsing; enforce a bounded parse budget.",
+          "verification": "Fake test: reject an input above the configured byte ceiling without a network call."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic threat-model rows",
+      "Untrusted file bytes enter parser",
+      "bounded parse budget"
+    ]
+  }
+]

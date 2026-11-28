@@ -1,0 +1,11 @@
+[
+  {
+    "id": "run-trace-fixture",
+    "tools": { "fixture.trace.spans": [
+      { "name": "Run", "status": "ok", "duration_ms": "42", "parent": "none" },
+      { "name": "Tool docs.lookup", "status": "ok", "duration_ms": "8", "parent": "Run" },
+      { "name": "Agent researcher", "status": "ok", "duration_ms": "24", "parent": "Run" }
+    ] },
+    "expectContains": ["Replayable Run Trace Summary", "Tool docs.lookup", "42"]
+  }
+]

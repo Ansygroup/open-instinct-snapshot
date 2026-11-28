@@ -1,0 +1,19 @@
+[
+  {
+    "id": "r19-youtube-hook-script",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "hook_option": "Synthetic hook: What did the local test actually prove?",
+          "beat": "State the observed result, then one limitation.",
+          "evidence": "Fixture output only.",
+          "unknowns": "No external audience or channel data."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic hook: What did the local test actually prove?",
+      "Fixture output only."
+    ]
+  }
+]

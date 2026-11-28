@@ -1,0 +1,20 @@
+{
+  "format": "oi-skill-v1",
+  "id": "security-review-ecc",
+  "version": "1.0.0",
+  "entry": "entry.json",
+  "tests": "tests.json",
+  "needs": {
+    "tools": [
+      "fixture.round19.rows"
+    ],
+    "policy": [
+      "fixture.read"
+    ]
+  },
+  "signature": {
+    "algorithm": "placeholder",
+    "keyId": "UNSIGNED_LOCAL_FIXTURE",
+    "value": null
+  }
+}

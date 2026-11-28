@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-verification-loop",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "package": "@open-instinct/task-agents",
+          "tests": "Synthetic pass count: 1; failures: 0.",
+          "target_status": "Not applicable; local-only."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic pass count: 1; failures: 0.",
+      "Not applicable; local-only."
+    ]
+  }
+]

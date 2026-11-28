@@ -1,0 +1,22 @@
+[
+  {
+    "id": "seo-fact-check-synthetic",
+    "tools": {
+      "fixture.seo.claim-review": [
+        {
+          "claim": "The sample export runs in one second.",
+          "evidence": "No timing measurement was supplied.",
+          "source": "none in fixture",
+          "first_answer": "Move the answer to the opening and state only verified mechanics.",
+          "decision": "remove or mark [NEEDS FACT]; do not publish as measured",
+          "rewrite": "The export creates a file from the selected sample rows; timing was not measured."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic claim-grounding review",
+      "[NEEDS FACT]",
+      "timing was not measured"
+    ]
+  }
+]

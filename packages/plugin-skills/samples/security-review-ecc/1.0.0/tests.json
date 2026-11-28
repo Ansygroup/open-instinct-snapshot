@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-security-review-ecc",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "severity": "medium",
+          "evidence": "Fixture only: input bound was not checked.",
+          "fix": "Add a bounded validation and a fake regression test."
+        }
+      ]
+    },
+    "expectContains": [
+      "Fixture only: input bound was not checked.",
+      "Add a bounded validation and a fake regression test."
+    ]
+  }
+]

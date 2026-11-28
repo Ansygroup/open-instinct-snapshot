@@ -1,0 +1,39 @@
+[
+  {
+    "id": "r20-skill-lifecycle",
+    "tools": {
+      "fixture.round20.rows": [
+        {
+          "kind": "stage",
+          "stage": "Define",
+          "check": "Owner-approved reusable need and explicit boundary.",
+          "result": "Synthetic fixture scope recorded."
+        },
+        {
+          "kind": "stage",
+          "stage": "Validate",
+          "check": "Schema, source digest, and expected output use local fake rows.",
+          "result": "No real-agent behavior is inferred."
+        },
+        {
+          "kind": "boundary",
+          "gate": "Owner policy",
+          "evidence": "Unsigned packages remain fixture-only; trusted loading needs an approved key.",
+          "state": "Policy checked."
+        },
+        {
+          "kind": "boundary",
+          "gate": "Outcome ledger",
+          "evidence": "Deterministic test_output is recorded and verified.",
+          "state": "Local evidence only."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic fixture scope recorded.",
+      "No real-agent behavior is inferred.",
+      "Policy checked.",
+      "Deterministic test_output is recorded and verified."
+    ]
+  }
+]

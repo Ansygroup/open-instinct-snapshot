@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Unhappy Paths Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic flow failure matrix",
+      "tool": "fixture.product.failure-matrix",
+      "fields": [
+        "flow_step",
+        "failure_state",
+        "status",
+        "user_next_action",
+        "recovery_cost",
+        "test_case"
+      ],
+      "limit": 8
+    }
+  ]
+}

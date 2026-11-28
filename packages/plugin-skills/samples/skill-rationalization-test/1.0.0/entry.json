@@ -1,0 +1,30 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Synthetic Skill Failure-Hypothesis Review (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Invented review scenario",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "pressure",
+        "failure_hypothesis",
+        "owner_rule"
+      ],
+      "limit": 4
+    },
+    {
+      "heading": "Evidence status",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "status",
+        "limitation",
+        "next_step"
+      ],
+      "limit": 4,
+      "where": {
+        "field": "kind",
+        "equals": "evidence"
+      }
+    }
+  ]
+}

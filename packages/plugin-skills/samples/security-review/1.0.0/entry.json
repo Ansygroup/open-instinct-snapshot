@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Security Review Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic threat-model rows",
+      "tool": "fixture.security.boundaries",
+      "fields": [
+        "asset",
+        "trust_boundary",
+        "abuse_case",
+        "impact",
+        "control",
+        "verification"
+      ],
+      "limit": 8
+    }
+  ]
+}

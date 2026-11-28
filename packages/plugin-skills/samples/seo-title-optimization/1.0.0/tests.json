@@ -1,0 +1,22 @@
+[
+  {
+    "id": "seo-title-optimization-synthetic",
+    "tools": {
+      "fixture.seo.title-reviews": [
+        {
+          "page": "/fixtures/report-help",
+          "query": "sample report template",
+          "current_title": "Report page",
+          "suggested_title": "Sample Report Template: A Short Guide",
+          "intent": "fictional informational query",
+          "evidence": "invented page and query; no SERP or search data fetched"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic title review",
+      "Sample Report Template: A Short Guide",
+      "no SERP or search data fetched"
+    ]
+  }
+]

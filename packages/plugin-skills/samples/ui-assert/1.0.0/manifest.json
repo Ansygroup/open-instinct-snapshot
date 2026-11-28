@@ -1,0 +1,9 @@
+{
+  "format": "oi-skill-v1",
+  "id": "ui-assert",
+  "version": "1.0.0",
+  "entry": "entry.json",
+  "tests": "tests.json",
+  "needs": { "tools": ["fixture.ui.assertions"], "policy": ["fixture.read"] },
+  "signature": { "algorithm": "placeholder", "keyId": "UNSIGNED_LOCAL_FIXTURE", "value": null }
+}

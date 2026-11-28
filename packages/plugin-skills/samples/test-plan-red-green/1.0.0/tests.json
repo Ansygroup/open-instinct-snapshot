@@ -1,0 +1,29 @@
+[
+  {
+    "id": "test-plan-red-green-synthetic",
+    "tools": {
+      "fixture.tdd.cases": [
+        {
+          "case_id": "TDD-SIM-01",
+          "phase": "red",
+          "precondition": "Synthetic bar contains a non-finite value at relative step 2.",
+          "action": "Run the validator against the isolated fixture.",
+          "expected": "Fail with invalid bar at step 2.",
+          "provenance": "Synthetic input; no test runner or network is called."
+        },
+        {
+          "case_id": "TDD-SIM-01",
+          "phase": "green",
+          "precondition": "Replace the non-finite field with a finite synthetic value.",
+          "action": "Repeat the focused in-memory check.",
+          "expected": "Pass with the same fixture and no external calls.",
+          "provenance": "Synthetic input only."
+        }
+      ]
+    },
+    "expectContains": [
+      "TDD-SIM-01",
+      "Fail with invalid bar at step 2"
+    ]
+  }
+]

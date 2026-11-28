@@ -1,0 +1,19 @@
+[
+  {
+    "id": "r19-youtube-analytics",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "sample_size": "Synthetic observations: 3",
+          "observation": "Two rows show a similar decline.",
+          "hypothesis": "The opening may need a clearer promise; low confidence.",
+          "caveat": "Fixture-only, not channel data."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic observations: 3",
+      "Fixture-only, not channel data."
+    ]
+  }
+]

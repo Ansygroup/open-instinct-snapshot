@@ -1,0 +1,9 @@
+{
+  "format": "oi-skill-v1",
+  "id": "run-trace-summary",
+  "version": "1.0.0",
+  "entry": "entry.json",
+  "tests": "tests.json",
+  "needs": { "tools": ["fixture.trace.spans"], "policy": ["fixture.read"] },
+  "signature": { "algorithm": "placeholder", "keyId": "UNSIGNED_LOCAL_FIXTURE", "value": null }
+}

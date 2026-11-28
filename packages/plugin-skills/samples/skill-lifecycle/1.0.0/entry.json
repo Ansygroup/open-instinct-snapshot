@@ -1,0 +1,30 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Local Skill Lifecycle (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic lifecycle checks",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "stage",
+        "check",
+        "result"
+      ],
+      "limit": 8
+    },
+    {
+      "heading": "Owner-policy and ledger boundary",
+      "tool": "fixture.round20.rows",
+      "fields": [
+        "gate",
+        "evidence",
+        "state"
+      ],
+      "limit": 4,
+      "where": {
+        "field": "kind",
+        "equals": "boundary"
+      }
+    }
+  ]
+}

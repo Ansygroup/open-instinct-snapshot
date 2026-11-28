@@ -1,0 +1,22 @@
+[
+  {
+    "id": "seo-blog-intro-synthetic",
+    "tools": {
+      "fixture.seo.content-brief": [
+        {
+          "topic": "Organizing local project notes",
+          "intent": "how-to",
+          "reader": "fictional developer maintaining a small project",
+          "practical_stakes": "A clear structure makes the next lookup predictable.",
+          "journey_teaser": "The guide covers naming, grouping, and a short review checklist.",
+          "claim_limit": "No traffic, ranking, market-size, or legal claim is supplied by this fixture."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic editorial brief",
+      "how-to",
+      "No traffic, ranking, market-size, or legal claim"
+    ]
+  }
+]

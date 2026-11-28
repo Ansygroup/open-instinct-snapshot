@@ -1,0 +1,19 @@
+[
+  {
+    "id": "r19-youtube-calendar",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "slot": "Synthetic week slot 1",
+          "working_title": "A small workflow lesson",
+          "promise": "Explain one verified local change.",
+          "status": "draft only; owner approval required"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic week slot 1",
+      "draft only; owner approval required"
+    ]
+  }
+]

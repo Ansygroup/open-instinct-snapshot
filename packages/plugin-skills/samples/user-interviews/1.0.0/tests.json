@@ -1,0 +1,22 @@
+[
+  {
+    "id": "user-interviews-synthetic",
+    "tools": {
+      "fixture.product.research": [
+        {
+          "participant_id": "P1",
+          "segment": "fictional returning user",
+          "recent_behavior": "Last week, manually copied a sample report URL into a private note.",
+          "pain": "Could not find the report again during a later review.",
+          "workaround": "Used a local note; no real user data or recording exists.",
+          "evidence_strength": "Synthetic example of recalled behavior; not research evidence."
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic behavior-based interview notes",
+      "P1",
+      "not research evidence"
+    ]
+  }
+]

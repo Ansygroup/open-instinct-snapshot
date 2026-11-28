@@ -1,0 +1,17 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "YouTube Hook and Script (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic script outline",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "hook_option",
+        "beat",
+        "evidence",
+        "unknowns"
+      ],
+      "limit": 8
+    }
+  ]
+}

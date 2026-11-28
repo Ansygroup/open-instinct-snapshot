@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Seo Fact Check Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic claim-grounding review",
+      "tool": "fixture.seo.claim-review",
+      "fields": [
+        "claim",
+        "evidence",
+        "source",
+        "first_answer",
+        "decision",
+        "rewrite"
+      ],
+      "limit": 8
+    }
+  ]
+}

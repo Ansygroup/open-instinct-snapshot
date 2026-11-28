@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r19-session-memory",
+    "tools": {
+      "fixture.round19.rows": [
+        {
+          "verified": "Fixture check passed; evidence ref is local.",
+          "unresolved": "No live target was checked.",
+          "next_step": "Owner may choose another local package."
+        }
+      ]
+    },
+    "expectContains": [
+      "Fixture check passed; evidence ref is local.",
+      "Owner may choose another local package."
+    ]
+  }
+]

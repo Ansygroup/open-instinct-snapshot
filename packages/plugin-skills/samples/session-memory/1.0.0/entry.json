@@ -1,0 +1,16 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Session Memory (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic session note",
+      "tool": "fixture.round19.rows",
+      "fields": [
+        "verified",
+        "unresolved",
+        "next_step"
+      ],
+      "limit": 8
+    }
+  ]
+}

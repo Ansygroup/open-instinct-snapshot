@@ -1,0 +1,7 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "Replayable Run Trace Summary",
+  "sections": [
+    { "heading": "Span outcomes", "tool": "fixture.trace.spans", "fields": ["name", "status", "duration_ms", "parent"], "limit": 30 }
+  ]
+}

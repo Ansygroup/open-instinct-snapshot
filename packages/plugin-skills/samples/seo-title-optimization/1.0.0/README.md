@@ -1,0 +1,5 @@
+# seo-title-optimization — Modified for open-instinct
+
+This inert `oi-skill-v1` package adapts a small workflow/report shape from `Illyism/seo-skills` at commit `543ec5df0045883dabc0250187975143a673a696` (`seo/seo-title-optimization/SKILL.md`), under MIT; upstream author attribution: Ilias Ism. The exact upstream bytes are retained at `third_party/seo-skills/seo/seo-title-optimization/SKILL.md` (SHA-256 `c50bb7d1c675c4dc7c374cb6b935c2b851c760334b163f9fe44d6b70c3032be7`), and the source license is retained at `third_party/seo-skills/LICENSE.md`.
+
+Retains query/intent/title-alignment fields as invented metadata; no external search, ranking check, site crawl or actual page edit is performed. All values are synthetic examples only. The package contains bounded JSON data and no executable code, external requests, credentials, real user or market data, filesystem side effects, browser activity, or live integration. Its unsigned placeholder is allowed only in fixture mode under owner policy; the declared `fixture.read` permission is required to render the example.

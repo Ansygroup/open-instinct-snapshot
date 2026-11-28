@@ -1,0 +1,30 @@
+[
+  {
+    "id": "unhappy-paths-synthetic",
+    "tools": {
+      "fixture.product.failure-matrix": [
+        {
+          "flow_step": "Save report",
+          "failure_state": "offline during submission",
+          "status": "missing in synthetic fixture",
+          "user_next_action": "Show a clear retry action and preserve the entered title.",
+          "recovery_cost": "one retry; zero re-entry",
+          "test_case": "FLOW-OFFLINE-001"
+        },
+        {
+          "flow_step": "Open report",
+          "failure_state": "permission denied",
+          "status": "handled in synthetic fixture",
+          "user_next_action": "Explain the missing access and how to request it.",
+          "recovery_cost": "no repeated submit",
+          "test_case": "FLOW-PERMISSION-002"
+        }
+      ]
+    },
+    "expectContains": [
+      "Synthetic flow failure matrix",
+      "offline during submission",
+      "FLOW-OFFLINE-001"
+    ]
+  }
+]

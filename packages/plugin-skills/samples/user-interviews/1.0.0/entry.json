@@ -1,0 +1,19 @@
+{
+  "format": "oi-skill-entry-v1",
+  "title": "User Interviews Fixture (Modified for open-instinct)",
+  "sections": [
+    {
+      "heading": "Synthetic behavior-based interview notes",
+      "tool": "fixture.product.research",
+      "fields": [
+        "participant_id",
+        "segment",
+        "recent_behavior",
+        "pain",
+        "workaround",
+        "evidence_strength"
+      ],
+      "limit": 8
+    }
+  ]
+}
