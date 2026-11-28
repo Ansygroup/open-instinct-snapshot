@@ -1,0 +1,9 @@
+Portions of this package are derived from obra/superpowers, copyright (c) 2025 Jesse Vincent, under the MIT License. The complete upstream license is retained in `LICENSE`.
+
+Pinned upstream commit: `22f0b463e7a5e579904dd6211a520321035526f7`.
+
+Verbatim source snapshots retained for review:
+- `skills/writing-skills/SKILL.md`
+- `skills/writing-skills/references/bulletproofing.md`
+
+Local adaptations are separately identified as **Modified for open-instinct** in `adapted/` and the plugin-skill sample READMEs. No upstream scripts, hooks, plugins, telemetry, or runtime were copied or executed.

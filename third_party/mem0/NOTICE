@@ -1,0 +1,9 @@
+This product includes selected API type and in-memory history source files from mem0ai/mem0, licensed under Apache License 2.0. The complete pinned upstream root license is retained in `LICENSE`.
+
+Pinned upstream commit: `cae3d8cda89437863e047a311688d7f44cceef60`. The upstream tree has no root `NOTICE`; its integration-specific `integrations/mem0-strands/NOTICE` is out of scope and is not included.
+
+Verbatim source snapshots retained for provenance:
+- `mem0-ts/src/oss/src/memory/memory.types.ts`
+- `mem0-ts/src/oss/src/storage/MemoryHistoryManager.ts`
+
+The local rewrites under `adapted/` and plugin samples are **Modified for open-instinct**. No Mem0 SDK, telemetry client, hosted endpoint, hosted API-key workflow, integration runtime, or third-party code was copied or executed.
