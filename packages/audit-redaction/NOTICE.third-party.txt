@@ -1,0 +1,18 @@
+OpenMausBot
+Copyright 2026 Milind Soni and OpenMausBot contributors
+https://github.com/milind-soni/OpenMausBot
+Commit: 95f3c9f1628ce72b8b83373af7bfa46400f1c187
+
+This package adapts the following Apache-2.0-licensed portions:
+
+- `shared/redact.ts`: credential-shaped text redaction patterns, adapted in
+  `packages/audit-redaction/src/index.ts`.
+- `server/redact.ts`: generic sensitive-field-name classification only. This
+  source was inspected at the revision above but was not copied as a complete
+  file; product-specific field names and other server code were excluded.
+
+The adapted source is marked “Modified for open-instinct.” OpenMausBot's full
+root LICENSE and NOTICE files, and the retained `shared/redact.ts` snapshot,
+are available in the repository under `third_party/secret-redaction/`. The
+complete upstream NOTICE also describes unrelated OpenMausBot components; those
+components are not part of this package.
