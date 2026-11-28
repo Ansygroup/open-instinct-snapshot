@@ -1,0 +1,7 @@
+{
+  "format": "oi-owner-review-scope-v1",
+  "ownerId": "owner-fixture",
+  "paths": [
+    "packages/owner-review/fixtures/security-review/weak-query.ts"
+  ]
+}

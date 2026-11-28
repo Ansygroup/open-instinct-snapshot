@@ -1,0 +1,33 @@
+{
+  "format": "oi-personal-assistant-demo-v2-eval-v1",
+  "runLabel": "personal-assistant-round25-v2",
+  "provider": "local-fake-adapters",
+  "fixtures": [
+    {
+      "id": "integrated-proactive-briefing",
+      "title": "One fixed-clock briefing run supersedes memory, reports instruction and skill-trigger conflicts, selects a skill, and prints its audit trail",
+      "assertions": [
+        { "id": "proactive-wake-completes", "field": "proactiveWakeCompleted", "operator": "equals", "expected": true },
+        { "id": "one-fake-notification", "field": "fakeNotificationCount", "operator": "equals", "expected": 1 },
+        { "id": "daily-briefing-generated", "field": "dailyBriefingGenerated", "operator": "equals", "expected": true },
+        { "id": "open-task-in-briefing", "field": "briefingIncludesOpenTask", "operator": "equals", "expected": true },
+        { "id": "briefing-uses-current-memory", "field": "briefingUsesSupersedingMemory", "operator": "equals", "expected": true },
+        { "id": "briefing-hides-superseded-memory", "field": "briefingExcludesSupersededMemory", "operator": "equals", "expected": true },
+        { "id": "memory-history-retained", "field": "memorySupersedeHistoryPreserved", "operator": "equals", "expected": true },
+        { "id": "instruction-conflict-reported", "field": "standingInstructionConflictReported", "operator": "equals", "expected": true },
+        { "id": "conflict-visible-in-briefing", "field": "standingInstructionConflictVisible", "operator": "equals", "expected": true },
+        { "id": "conflict-use-audited", "field": "standingInstructionUseAudited", "operator": "equals", "expected": true },
+        { "id": "selector-repeatable", "field": "selectorRepeatable", "operator": "equals", "expected": true },
+        { "id": "skill-trigger-conflict-reported", "field": "skillTriggerConflictReported", "operator": "equals", "expected": true },
+        { "id": "recent-skill-selected", "field": "selectedSkillId", "operator": "equals", "expected": "briefing-review" },
+        { "id": "selected-version", "field": "selectedSkillVersion", "operator": "equals", "expected": 1 },
+        { "id": "skill-use-recorded", "field": "skillUseRecorded", "operator": "equals", "expected": true },
+        { "id": "journal-chain-valid", "field": "auditValid", "operator": "equals", "expected": true },
+        { "id": "redacted-export-chain-valid", "field": "auditExportValid", "operator": "equals", "expected": true },
+        { "id": "scheduler-event-in-printed-trail", "field": "auditTrailIncludesSchedulerCompletion", "operator": "equals", "expected": true },
+        { "id": "skill-event-in-printed-trail", "field": "auditTrailIncludesSkillUse", "operator": "equals", "expected": true },
+        { "id": "audit-trail-has-events", "field": "auditEventCount", "operator": "atLeast", "expected": 10 }
+      ]
+    }
+  ]
+}

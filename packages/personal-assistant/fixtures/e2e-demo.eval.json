@@ -1,0 +1,81 @@
+{
+  "format": "oi-personal-assistant-demo-eval-v1",
+  "runLabel": "personal-assistant-round23-fake-e2e",
+  "provider": "local-fake-adapters",
+  "fixtures": [
+    {
+      "id": "cross-channel-ingress",
+      "title": "Email and chat messages enter the shared owner state",
+      "assertions": [
+        { "id": "two-inbound-messages", "field": "inboundMessages", "operator": "equals", "expected": 2 }
+      ]
+    },
+    {
+      "id": "owner-approval-gate",
+      "title": "The exact outbound action waits for explicit owner approval",
+      "assertions": [
+        { "id": "no-effect-while-pending", "field": "approvalGateHeld", "operator": "equals", "expected": true },
+        { "id": "approval-eventually-executed", "field": "approvalStatus", "operator": "equals", "expected": "executed" },
+        { "id": "one-fake-delivery", "field": "fakeSendCalls", "operator": "equals", "expected": 1 },
+        { "id": "repeat-execution-is-idempotent", "field": "duplicateEffectSuppressed", "operator": "equals", "expected": true }
+      ]
+    },
+    {
+      "id": "follow-up-gating",
+      "title": "The follow-up waits for todo completion and notifies once",
+      "assertions": [
+        { "id": "not-fired-early", "field": "followUpDeferredBeforeCompletion", "operator": "equals", "expected": true },
+        { "id": "one-follow-up-notification", "field": "followUpNotifications", "operator": "equals", "expected": 1 }
+      ]
+    },
+    {
+      "id": "audit-integrity",
+      "title": "Private journal and redacted audit export verify",
+      "assertions": [
+        { "id": "journal-chain-valid", "field": "auditValid", "operator": "equals", "expected": true },
+        { "id": "redacted-export-valid", "field": "auditExportValid", "operator": "equals", "expected": true },
+        { "id": "audit-has-evidence", "field": "auditEvents", "operator": "atLeast", "expected": 11 }
+      ]
+    },
+    {
+      "id": "proactive-briefing",
+      "title": "One-shot and recurring briefings use fake memory/tasks and respect quiet hours",
+      "assertions": [
+        { "id": "one-shot-briefing-runs", "field": "proactiveOneShotCalls", "operator": "equals", "expected": 2 },
+        { "id": "recurring-briefing-repeats", "field": "proactiveRecurringCalls", "operator": "equals", "expected": 2 },
+        { "id": "quiet-hours-defer-delivery", "field": "quietHoursDeferred", "operator": "equals", "expected": true },
+        { "id": "briefing-uses-fake-memory", "field": "briefingUsesFakeMemory", "operator": "equals", "expected": true },
+        { "id": "briefing-includes-open-task", "field": "briefingIncludesOpenTask", "operator": "equals", "expected": true }
+      ]
+    },
+    {
+      "id": "standing-instructions",
+      "title": "Scoped instructions expire, conflict visibly, and record every use",
+      "assertions": [
+        { "id": "conflict-is-reported", "field": "standingInstructionConflictDetected", "operator": "equals", "expected": true },
+        { "id": "use-is-audited", "field": "standingInstructionUseAudited", "operator": "equals", "expected": true },
+        { "id": "expired-rule-is-excluded", "field": "expiredInstructionExcluded", "operator": "equals", "expected": true }
+      ]
+    },
+    {
+      "id": "typed-owner-memory",
+      "title": "Owner memory deduplicates, preserves corrections, provenance, and deterministic scores",
+      "assertions": [
+        { "id": "all-memory-kinds", "field": "ownerMemoryKindsCovered", "operator": "equals", "expected": true },
+        { "id": "duplicate-suppressed", "field": "ownerMemoryDeduplicated", "operator": "equals", "expected": true },
+        { "id": "provenance-is-retained", "field": "ownerMemoryProvenanceTracked", "operator": "equals", "expected": true },
+        { "id": "supersede-history-retained", "field": "ownerMemorySupersedeHistoryPreserved", "operator": "equals", "expected": true },
+        { "id": "scores-repeat-deterministically", "field": "ownerMemoryRetrievalDeterministic", "operator": "equals", "expected": true },
+        { "id": "standing-rule-linked", "field": "standingInstructionMemoryLinked", "operator": "equals", "expected": true },
+        { "id": "briefing-carries-typed-memory", "field": "briefingUsesTypedMemory", "operator": "equals", "expected": true }
+      ]
+    },
+    {
+      "id": "task-result",
+      "title": "The synthetic vendor task keeps its stable fixture ID",
+      "assertions": [
+        { "id": "expected-todo-id", "field": "todoId", "operator": "equals", "expected": "demo-vendor-update" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Copyright (c) the project owner. All rights reserved.
+
+This package (@open-instinct/perf) is proprietary ("UNLICENSED") and was authored
+from scratch for Open Instinct without copying code from external repositories.
+Benchmark runner API concepts reference tinybench (https://github.com/tinylibs/tinybench, MIT).

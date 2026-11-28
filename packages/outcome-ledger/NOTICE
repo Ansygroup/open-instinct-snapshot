@@ -1,0 +1,7 @@
+Copyright (c) the project owner. All rights reserved.
+
+This package (@open-instinct/outcome-ledger) is proprietary ("UNLICENSED") and was authored
+from scratch for Open Instinct without copying code from external repositories.
+
+Architectural ideas for durable task state transitions and follow-up wake scheduling
+were studied from temporalio/temporal (https://github.com/temporalio/temporal, MIT).

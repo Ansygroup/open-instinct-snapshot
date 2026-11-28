@@ -1,0 +1,1 @@
+OUT OF SCOPE: this file exists only to assert that unlisted paths are never read or reported.
