@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "categories": {
+    "communication": "Read, summarize, draft, or deliver information with clear audience and consent boundaries.",
+    "coordination": "Plan time, places, and logistics while keeping owner approval gates explicit.",
+    "commerce": "Compare or acquire goods and services without bypassing consent or payment controls.",
+    "operations": "Work with files, devices, software, or hosting systems within defined local and publishing limits.",
+    "research-and-discovery": "Find, evaluate, and summarize public or owner-authorized information.",
+    "trust-and-setup": "Establish identity, permissions, and safe behavior during onboarding or non-owner interactions."
+  },
+  "skills": {
+    "daily-brief": "communication",
+    "dining": "coordination",
+    "email-triage": "communication",
+    "files": "operations",
+    "maritime-computer": "operations",
+    "maritime": "operations",
+    "nandaindex": "research-and-discovery",
+    "onboarding": "trust-and-setup",
+    "purchases": "commerce",
+    "research": "research-and-discovery",
+    "rides": "coordination",
+    "scheduling": "coordination",
+    "travel": "coordination",
+    "trusted-network": "trust-and-setup",
+    "web-apps": "operations"
+  }
+}
