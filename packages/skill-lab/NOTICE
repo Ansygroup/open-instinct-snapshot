@@ -1,0 +1,22 @@
+Copyright (c) the project owner. All rights reserved.
+
+This package (@open-instinct/skill-lab) is proprietary ("UNLICENSED") and was authored
+from scratch for Open Instinct without copying code from external repositories.
+
+Architectural ideas for systematic prompt/skill compilation and task/scorer evaluation
+were studied from permissively licensed projects:
+- stanfordnlp/dspy (https://github.com/stanfordnlp/dspy, MIT)
+- UKGovernmentBEIS/inspect_ai (https://github.com/UKGovernmentBEIS/inspect_ai, MIT)
+- getzep/graphiti (https://github.com/getzep/graphiti, Apache-2.0)
+- temporalio/temporal (https://github.com/temporalio/temporal, MIT)
+- cline/cline (https://github.com/cline/cline, Apache-2.0)
+- continuedev/continue (https://github.com/continuedev/continue, Apache-2.0)
+- OpenInterpreter/open-interpreter (https://github.com/OpenInterpreter/open-interpreter, Apache-2.0)
+
+Round 29 documentation uses only high-level skill-quality and evaluation ideas associated with Addy Osmani's
+`agent-skills` project (MIT; snapshot `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74`, license and source under
+`third_party/agent-skills/`). No source text or executable code from that project was copied or adapted in Round 29.
+
+Explicitly never depended upon or copied due to NOASSERTION / unclear licensing
+(noted as high-level concepts only):
+- langfuse/langfuse, BerriAI/litellm, modelcontextprotocol/servers.

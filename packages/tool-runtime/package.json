@@ -1,0 +1,34 @@
+{
+  "name": "@open-instinct/tool-runtime",
+  "version": "0.1.0",
+  "description": "Policy-gated tool runtime ports (BrowserPort, ExecPort), ToolSpec contracts, audit logging, and in-memory mock adapters with stale-ref self-healing and sandboxed exec constraints",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "NOTICE", "NOTICE.third-party.txt", "LICENSES"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@open-instinct/audit-redaction": "workspace:*",
+    "@open-instinct/owner-policy": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

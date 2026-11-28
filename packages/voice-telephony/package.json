@@ -1,0 +1,34 @@
+{
+  "name": "@open-instinct/voice-telephony",
+  "version": "0.1.0",
+  "description": "Strict-gated voice & telephony hexagonal ports, CallSession state machine, token-bound owner approval, caller ID & per-locale recording consent, DNC & callee quiet hours, emergency/payment blocks, redacted audit log, kill switch, and fake-clock turn-taking/barge-in latency tests",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "NOTICE"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@open-instinct/language-ux": "workspace:*",
+    "@open-instinct/owner-policy": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

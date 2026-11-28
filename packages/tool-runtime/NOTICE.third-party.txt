@@ -1,0 +1,17 @@
+OpenSEO
+Copyright (c) 2026 Ben Senescu
+https://github.com/every-app/open-seo
+Commit: 6f68494e92a695db17f4b22da25e84b9bf1e582c
+License: MIT (see `LICENSES/OpenSEO-MIT.txt`; exact repository copy at `third_party/open-seo/LICENSE`)
+
+The fixture-only adapter in `src/seo-fixtures.ts` is marked “Modified for
+open-instinct.” It distills the per-seed keyword result projection from
+`src/server/mcp/tools/research-keywords.ts` and grouped, severity-ordered,
+sampled, paged site-audit issue output from
+`src/server/mcp/tools/site-audit-tools.ts`. It reads caller-supplied synthetic
+fixtures only; it does not call OpenSEO services, paid keyword providers,
+project authorization, billing, repositories, storage, Cloudflare Workflows,
+Lighthouse, or a crawler.
+
+Exact reviewed source and test snapshots, with the upstream MIT LICENSE, are
+retained under `third_party/open-seo/`.

@@ -1,0 +1,140 @@
+{
+  "format": "oi-skill-design-round24-eval-v1",
+  "provider": "local-fake-fixtures",
+  "skillLifecycle": {
+    "skills": [
+      {
+        "skillId": "daily-brief",
+        "version": 1,
+        "title": "Daily briefing v1",
+        "summary": "Produce a concise owner briefing.",
+        "instructions": "Collect local fixture facts and summarize them.",
+        "tags": ["briefing", "owner"],
+        "createdAtMs": 100,
+        "checksAtMs": 105,
+        "reviewedAtMs": 110,
+        "activatedAtMs": 120,
+        "usedAtMs": 180
+      },
+      {
+        "skillId": "arabic-layout",
+        "version": 1,
+        "title": "Arabic layout helper",
+        "summary": "Apply RTL-aware layout guidance.",
+        "instructions": "Keep reading order and logical alignment intact.",
+        "tags": ["briefing", "arabic"],
+        "createdAtMs": 130,
+        "checksAtMs": 135,
+        "reviewedAtMs": 140,
+        "activatedAtMs": 150,
+        "usedAtMs": 170
+      },
+      {
+        "skillId": "quick-summary",
+        "version": 1,
+        "title": "Quick summary",
+        "summary": "Summarize a fixture with the most recent style.",
+        "instructions": "Return a short, factual summary.",
+        "tags": ["briefing"],
+        "createdAtMs": 160,
+        "checksAtMs": 165,
+        "reviewedAtMs": 170,
+        "activatedAtMs": 180,
+        "usedAtMs": 225
+      },
+      {
+        "skillId": "daily-brief",
+        "version": 2,
+        "title": "Daily briefing v2",
+        "summary": "Produce a corrected concise owner briefing.",
+        "instructions": "Use the current local fixture and state uncertainties.",
+        "tags": ["briefing", "owner"],
+        "createdAtMs": 200,
+        "checksAtMs": 205,
+        "reviewedAtMs": 210,
+        "activatedAtMs": 220
+      }
+    ],
+    "selectionAtMs": 230,
+    "tagTaskTags": ["briefing", "arabic"],
+    "recencyTaskTags": ["briefing"],
+    "expected": {
+      "oldDailyBriefState": "retired",
+      "currentDailyBriefState": "active",
+      "tagWinner": "arabic-layout",
+      "recencyWinner": "quick-summary",
+      "dailyBriefVersions": [1, 2]
+    }
+  },
+  "designBriefCases": [
+    {
+      "id": "valid-rtl-arabic",
+      "brief": {
+        "audience": "Arabic-speaking owners using a compact phone screen",
+        "tone": "calm, direct, and reassuring",
+        "layoutRules": ["columns: 1", "Keep primary actions above supporting details"],
+        "accessibilityNotes": ["Maintain visible keyboard focus and sufficient contrast", "Support RTL/Arabic reading order and mirrored navigation"],
+        "rtlArabicSupport": "required"
+      },
+      "expectedValid": true,
+      "expectedIssueCodes": []
+    },
+    {
+      "id": "empty-required-fields",
+      "brief": {
+        "audience": "   ",
+        "tone": "",
+        "layoutRules": [],
+        "accessibilityNotes": []
+      },
+      "expectedValid": false,
+      "expectedIssueCodes": ["empty"]
+    },
+    {
+      "id": "contradictory-layout-values",
+      "brief": {
+        "audience": "Owners reviewing a dashboard",
+        "tone": "neutral and clear",
+        "layoutRules": ["columns: 1", "columns: 3"],
+        "accessibilityNotes": ["Keep focus order logical"]
+      },
+      "expectedValid": false,
+      "expectedIssueCodes": ["contradiction"]
+    },
+    {
+      "id": "contradictory-keyboard-accessibility",
+      "brief": {
+        "audience": "Keyboard-only users",
+        "tone": "plain and helpful",
+        "layoutRules": ["Use a single-column layout"],
+        "accessibilityNotes": ["Must support keyboard navigation", "Must not support keyboard navigation"]
+      },
+      "expectedValid": false,
+      "expectedIssueCodes": ["contradiction"]
+    },
+    {
+      "id": "rtl-option-needs-accessibility-note",
+      "brief": {
+        "audience": "Owners in multiple locales",
+        "tone": "friendly and clear",
+        "layoutRules": ["Use a single-column layout"],
+        "accessibilityNotes": ["Keep a visible focus ring"],
+        "rtlArabicSupport": "optional"
+      },
+      "expectedValid": false,
+      "expectedIssueCodes": ["rtl_arabic_note"]
+    },
+    {
+      "id": "valid-rtl-option",
+      "brief": {
+        "audience": "People choosing a language",
+        "tone": "concise and welcoming",
+        "layoutRules": ["columns: 1"],
+        "accessibilityNotes": ["Expose an optional RTL/Arabic reading mode with logical focus order"],
+        "rtlArabicSupport": "optional"
+      },
+      "expectedValid": true,
+      "expectedIssueCodes": []
+    }
+  ]
+}

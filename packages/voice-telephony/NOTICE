@@ -1,0 +1,22 @@
+Copyright (c) the project owner. All rights reserved.
+
+This package (@open-instinct/voice-telephony) is proprietary ("UNLICENSED") and was authored
+from scratch for Open Instinct without copying code from external repositories.
+
+Architectural ideas and real-time voice/SIP interface separation were studied from
+permissively licensed projects only:
+- ggml-org/whisper.cpp (https://github.com/ggml-org/whisper.cpp, MIT)
+- SYSTRAN/faster-whisper (https://github.com/SYSTRAN/faster-whisper, MIT)
+- alphacep/vosk-api (https://github.com/alphacep/vosk-api, Apache-2.0)
+- snakers4/silero-vad (https://github.com/snakers4/silero-vad, MIT)
+- hexgrad/kokoro (https://github.com/hexgrad/kokoro, Apache-2.0)
+- pipecat-ai/pipecat (https://github.com/pipecat-ai/pipecat, BSD-2-Clause)
+- livekit/agents (https://github.com/livekit/agents, Apache-2.0) & livekit/sip (https://github.com/livekit/sip, Apache-2.0)
+- drachtio/drachtio-server (https://github.com/drachtio/drachtio-server, MIT)
+- jambonz/jambonz-feature-server (https://github.com/jambonz, MIT)
+
+Explicitly excluded / never used or depended upon due to GPL/AGPL/copyleft or unclear licensing:
+- OHF-Voice/piper1-gpl (GPL-3.0)
+- pjsip/pjproject (GPL-2.0+)
+- asterisk/asterisk (GPL-2.0)
+- signalwire/freeswitch (MPL-1.1 / commercial complexities)
